@@ -53,6 +53,8 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
 .nav{display:flex;align-items:center;gap:30px}
 .nav a{text-decoration:none;color:var(--ink);font-weight:600;font-size:.95rem}
 .nav a:hover{color:var(--accent)}
+.nav a.btn--primary,.nav a.btn--primary:hover{color:var(--accent-ink)}
+.nav a.btn--primary:hover{background:var(--accent-dark)}
 .nav__item{position:static}
 .nav__trigger{background:none;border:0;padding:0;font:inherit;font-weight:600;font-size:.95rem;color:var(--ink);cursor:pointer;display:flex;align-items:center;gap:7px}
 .nav__trigger::after{content:"";width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .2s}
@@ -73,7 +75,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
   .burger{display:block}
   .nav{position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--surface);border-bottom:1px solid var(--line);padding:8px 24px 24px;display:none;max-height:calc(100vh - 80px);overflow-y:auto;box-shadow:0 20px 40px rgba(6,34,61,.12)}
   .nav[data-open="true"]{display:flex}
-  .nav>a{padding:14px 0;border-bottom:1px solid var(--line)}
+  .nav>a:not(.btn){padding:14px 0;border-bottom:1px solid var(--line)}
   .nav .btn{margin-top:16px;justify-content:center}
   .nav__trigger{width:100%;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--line)}
   .nav__item[data-open="true"]>.nav__trigger::after{transform:rotate(225deg)}

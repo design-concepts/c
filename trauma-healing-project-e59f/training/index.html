@@ -193,6 +193,8 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-off
 .field--tall{min-height:110px}
 .amounts{display:flex;gap:10px;flex-wrap:wrap}
 a.btn{cursor:pointer}
+.nav__start{display:none}
+@media(max-width:1180px){.nav .nav__start{display:block;padding:14px 0;border-bottom:1px solid var(--line)}}
 .amounts span{flex:1;min-width:90px;text-align:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;font-weight:600}
 </style>
 </head>
@@ -223,6 +225,7 @@ a.btn{cursor:pointer}
         </div>
       </div>
       <a href="../contact/">Contact</a>
+      <a class="nav__start" href="../start/">Find where to start</a>
       <a class="btn btn--primary" href="../donate/" style="color:#fff">Donate</a>
     </nav>
   </div>
@@ -233,7 +236,7 @@ a.btn{cursor:pointer}
   <div class="wrap">
     <div class="ftr__cols">
       <div><h3>The Trauma Healing Project</h3><p>Improving individual and community health and wellbeing.</p></div>
-      <div><h3>Find your way</h3><ul><li><a href="../center/">Our Center</a></li><li><a href="../training/">Training and workforce support</a></li><li><a href="../events/">Upcoming at THP</a></li><li><a href="../donate/">Donate</a></li></ul></div>
+      <div><h3>Find your way</h3><ul><li><a href="../start/">Find where to start</a></li><li><a href="../center/">Our Center</a></li><li><a href="../training/">Training and workforce support</a></li><li><a href="../events/">Upcoming at THP</a></li><li><a href="../donate/">Donate</a></li></ul></div>
       <div><h3>About</h3><ul><li><a href="../about/">Our story</a></li><li><a href="../staff/">Our staff</a></li><li><a href="../board/">Board of Directors</a></li><li><a href="../partners/">Our partners</a></li></ul></div>
       <div><h3>Visit or call</h3><ul><li>631 E. 19th Ave. Building B</li><li>Eugene, OR 97401</li><li>(541) 687-9447</li><li><a href="../contact/">Contact us</a></li></ul></div>
     </div>

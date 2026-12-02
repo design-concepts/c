@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Board of Directors | The Trauma Healing Project | Concept</title>
+<meta name="description" content="Illustrative website concept. Not a live website.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%23f3e6d6%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2210%22 fill=%22none%22 stroke=%22%23a3481d%22 stroke-width=%222.5%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%224%22 fill=%22%23a3481d%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#2f2420;
+  --ink-soft:#5b4c44;
+  --surface:#fbf7f1;
+  --surface-alt:#f3eadf;
+  --card:#fffdf9;
+  --line:#e6d9c9;
+  --accent:#a3481d;
+  --accent-ink:#ffffff;
+  --accent-soft:#f6e3d3;
+  --sage:#56705a;
+  --sage-soft:#e3ebe1;
+  --radius:18px;
+  --wrap:1120px;
+  --font:"Figtree",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --font-display:"Newsreader",Georgia,"Times New Roman",serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--font);color:var(--ink);background:var(--surface);line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{font-family:var(--font-display);font-weight:400;line-height:1.12;margin:0 0 .5em;letter-spacing:-0.01em}
+h1{font-size:clamp(2.4rem,5.6vw,4.2rem)}
+h2{font-size:clamp(1.8rem,3.4vw,2.6rem)}
+h3{font-size:1.4rem;font-weight:500}
+p{margin:0 0 1em;color:var(--ink-soft)}
+a{color:var(--accent)}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+.section{padding:clamp(64px,9vw,112px) 0}
+.section--alt{background:var(--surface-alt)}
+.lede{font-size:1.2rem;max-width:54ch}
+.intro{max-width:60ch}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:16px;top:16px;z-index:200;background:var(--card);padding:12px 18px;border-radius:12px;box-shadow:0 4px 20px rgba(0,0,0,.15)}
+
+.btn{display:inline-block;padding:14px 26px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;cursor:default;font-size:1rem;font-family:inherit;line-height:1.3}
+.btn--primary{background:var(--accent);color:var(--accent-ink)}
+.btn--ghost{border-color:#cdb9a4;color:var(--ink);background:transparent}
+.btn--sage{background:var(--sage);color:#fff}
+
+.hdr{position:sticky;top:0;z-index:100;background:rgba(251,247,241,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hdr__in{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:78px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.brand img{width:46px;height:46px;border-radius:50%;object-fit:cover}
+.brand span{font-family:var(--font-display);font-size:1.3rem;line-height:1.1}
+.nav{display:flex;align-items:center;gap:22px}
+.nav a,.dd__btn{text-decoration:none;color:var(--ink);font-size:.95rem;font-family:inherit}
+.nav > a:hover,.dd__btn:hover{color:var(--accent)}
+.dd{position:relative}
+.dd__btn{background:none;border:0;padding:0;cursor:pointer;display:flex;align-items:center;gap:6px;line-height:1.6}
+.dd__btn svg{transition:transform .2s}
+.dd__menu{position:absolute;top:calc(100% + 14px);left:-16px;min-width:240px;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 12px 32px rgba(47,36,32,.12);padding:8px;display:none}
+.dd__menu::before{content:"";position:absolute;left:0;right:0;top:-16px;height:16px}
+.dd__menu a{display:block;padding:10px 14px;border-radius:10px;white-space:nowrap}
+.dd__menu a:hover{background:var(--accent-soft);color:var(--ink)}
+.dd:hover .dd__menu,.dd:focus-within .dd__menu,.dd[data-open="true"] .dd__menu{display:block}
+.dd:hover .dd__btn svg,.dd[data-open="true"] .dd__btn svg{transform:rotate(180deg)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:9px 11px;cursor:pointer}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);margin:4px 0}
+@media(max-width:1180px){
+  .burger{display:block}
+  .nav{position:fixed;inset:78px 0 auto 0;max-height:calc(100vh - 78px);overflow-y:auto;flex-direction:column;align-items:stretch;gap:0;background:var(--surface);border-bottom:1px solid var(--line);padding:8px 24px 24px;display:none}
+  .nav[data-open="true"]{display:flex}
+  .nav > a,.dd__btn{padding:14px 0;border-bottom:1px solid var(--line);width:100%;justify-content:space-between;text-align:left}
+  .dd:hover .dd__menu,.dd:focus-within .dd__menu{display:none}
+  .dd:hover .dd__btn svg{transform:none}
+  .dd[data-open="true"] .dd__menu{display:block}
+  .dd[data-open="true"] .dd__btn svg{transform:rotate(180deg)}
+  .dd__menu{position:static;box-shadow:none;border:0;border-radius:0;background:none;padding:4px 0 8px 14px;min-width:0}
+  .dd__menu::before{display:none}
+  .dd__menu a{white-space:normal;padding:10px 0;color:var(--ink-soft)}
+  .nav .btn{margin-top:16px;text-align:center}
+}
+
+.hero{padding:clamp(56px,8vw,104px) 0 clamp(64px,8vw,96px);overflow:hidden}
+.hero__grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.hero__place{font-size:1rem;color:var(--sage);margin:0 0 1.2em;font-weight:700}
+.hero__cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.rings{position:relative;aspect-ratio:1;max-width:440px;width:100%;justify-self:center}
+.rings svg{width:100%;height:100%}
+.ring{transform-origin:50% 50%;animation:breathe 9s ease-in-out infinite}
+.ring:nth-child(2){animation-delay:.6s}.ring:nth-child(3){animation-delay:1.2s}.ring:nth-child(4){animation-delay:1.8s}
+@keyframes breathe{0%,100%{transform:scale(1);opacity:.9}50%{transform:scale(1.05);opacity:1}}
+@media (prefers-reduced-motion:reduce){.ring{animation:none}html{scroll-behavior:auto}}
+.rings__note{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center;width:46%}
+.rings__note p{font-family:var(--font-display);font-size:clamp(1rem,1.8vw,1.2rem);color:var(--ink);margin:0;line-height:1.3}
+@media(max-width:860px){.hero__grid{grid-template-columns:1fr}.rings{max-width:320px}}
+
+.chapter{margin-top:clamp(48px,7vw,80px);background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(24px,4vw,36px);display:grid;grid-template-columns:auto 1fr auto;gap:24px;align-items:center}
+.chapter__mark{width:54px;height:54px;border-radius:50%;background:var(--sage-soft);display:grid;place-items:center}
+.chapter h2{font-size:1.5rem;margin:0 0 .3em}
+.chapter p{margin:0}
+@media(max-width:760px){.chapter{grid-template-columns:1fr}}
+
+.paths{display:grid;gap:22px;grid-template-columns:repeat(3,1fr);margin-top:40px}
+@media(max-width:900px){.paths{grid-template-columns:1fr}}
+.path{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:30px 28px;display:flex;flex-direction:column}
+.path__q{font-family:var(--font-display);font-size:1.45rem;line-height:1.2;color:var(--ink);margin:0 0 .7em}
+.path ul{list-style:none;margin:0 0 1.4em;padding:0}
+.path li{padding:9px 0;border-top:1px solid var(--line);color:var(--ink-soft);font-size:.98rem}
+.path li strong{color:var(--ink);font-weight:700;display:block}
+.path .btn{margin-top:auto;align-self:flex-start}
+.path--support{border-top:6px solid var(--sage)}
+.path--train{border-top:6px solid var(--accent)}
+.path--give{border-top:6px solid #c08a3e}
+
+.events{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:start}
+@media(max-width:860px){.events{grid-template-columns:1fr}}
+.hours{background:var(--sage-soft);border-radius:var(--radius);padding:28px;margin-top:20px}
+.hours h3{margin-bottom:.3em}
+.hours p{margin:0;color:#3d4f40}
+.elist{list-style:none;margin:0;padding:0}
+.ev{display:grid;grid-template-columns:78px 1fr;gap:20px;padding:20px 0;border-top:1px solid var(--line)}
+.ev:last-child{border-bottom:1px solid var(--line)}
+.ev__date{background:var(--card);border:1px solid var(--line);border-radius:14px;text-align:center;padding:10px 6px;line-height:1.1}
+.ev__date b{display:block;font-family:var(--font-display);font-size:1.7rem;font-weight:500;color:var(--ink)}
+.ev__date span{font-size:.85rem;color:var(--ink-soft)}
+.ev h3{font-size:1.25rem;margin:0 0 .2em}
+.ev p{margin:0;font-size:.96rem}
+.ev--feature .ev__date{background:var(--accent);border-color:var(--accent)}
+.ev--feature .ev__date b,.ev--feature .ev__date span{color:#fff}
+
+.trainings{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:36px}
+.tr{display:flex;justify-content:space-between;gap:16px;align-items:baseline;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 22px}
+.tr span{color:var(--ink);font-weight:700;font-size:1rem}
+.tr em{font-style:normal;color:var(--ink-soft);font-size:.92rem;white-space:nowrap}
+@media(max-width:760px){.trainings{grid-template-columns:1fr}}
+.tr-foot{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;margin-top:30px}
+.tr-foot p{margin:0;max-width:60ch}
+
+.cta{background:#3a2c26;color:#fff;border-radius:28px;padding:clamp(40px,6vw,72px);display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.86)}
+.cta address{font-style:normal;color:#fff;line-height:1.8;background:rgba(255,255,255,.08);border-radius:18px;padding:24px}
+.cta .btn--ghost{color:#fff;border-color:rgba(255,255,255,.5)}
+@media(max-width:860px){.cta{grid-template-columns:1fr}}
+
+.ftr{background:var(--surface-alt);border-top:1px solid var(--line);padding:56px 0 0}
+.ftr__cols{display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));padding-bottom:36px}
+.ftr h3{font-family:var(--font);font-size:.95rem;font-weight:700;color:var(--ink);margin-bottom:.8em}
+.ftr ul{list-style:none;margin:0;padding:0}
+.ftr li{margin-bottom:8px;color:var(--ink-soft)}
+.ftr a{color:var(--ink);text-decoration:none}
+.ftr a:hover{text-decoration:underline}
+.disclosure{border-top:1px solid var(--line);padding:22px 0 30px;font-size:.92rem;color:var(--ink-soft)}
+
+.nav a[aria-current="page"],.dd__menu a[aria-current="page"]{color:var(--accent);font-weight:600}
+.phero{padding:clamp(48px,7vw,88px) 0 clamp(40px,5vw,64px);border-bottom:1px solid var(--line)}
+.crumb{font-size:.92rem;color:var(--ink-soft);margin:0 0 1em}
+.crumb a{color:var(--ink-soft)}
+.prose{max-width:68ch}
+.prose p{font-size:1.05rem}
+.prose h2{margin-top:1.4em}
+.cards{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin-top:36px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+.card h3{margin-bottom:.35em}
+.person{display:grid;grid-template-columns:72px 1fr;gap:22px;align-items:start}
+.avatar{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;font-family:var(--font-display);font-size:1.6rem;color:var(--ink);background:var(--accent-soft)}
+.person:nth-child(3n+2) .avatar{background:var(--sage-soft)}
+.person:nth-child(3n) .avatar{background:#f0e0c4}
+.role{color:var(--accent);font-weight:600;font-size:.95rem;margin:0 0 .6em}
+.timeline{list-style:none;margin:36px 0 0;padding:0;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 28px 28px}
+.timeline li::before{content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--surface);border:2px solid var(--accent)}
+.timeline .yr{font-weight:700;color:var(--ink);display:block}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.chip{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-size:.95rem;color:var(--ink)}
+.quote{font-family:var(--font-display);font-size:clamp(1.3rem,2.4vw,1.7rem);line-height:1.35;color:var(--ink);max-width:40ch;margin:0}
+.quote-by{margin-top:14px;color:var(--ink-soft)}
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:start}
+@media(max-width:860px){.split{grid-template-columns:1fr}}
+.panel{background:var(--sage-soft);border-radius:var(--radius);padding:30px}
+.panel p{color:#3d4f40}
+.panel h3{color:#2f3d31}
+.note{background:var(--accent-soft);border-radius:var(--radius);padding:26px 28px}
+.note p{color:#5a3a26;margin:0}
+.form{display:grid;gap:14px}
+.field{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;color:var(--ink-soft);font-size:.96rem}
+.field--tall{min-height:110px}
+.amounts{display:flex;gap:10px;flex-wrap:wrap}
+a.btn{cursor:pointer}
+.amounts span{flex:1;min-width:90px;text-align:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;font-weight:600}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="hdr">
+  <div class="wrap hdr__in">
+    <a class="brand" href=".././"><img src="data:image/jpeg;base64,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" alt="The Trauma Healing Project logo" width="46" height="46"><span>The Trauma Healing Project</span></a>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href=".././">Home</a>
+      <div class="dd">
+        <button class="dd__btn" aria-expanded="false" aria-controls="dd-about">About Us<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+        <div class="dd__menu" id="dd-about">
+          <a href="../about/">About Us</a>
+          <a href="../board/" aria-current="page">Board of Directors</a>
+          <a href="../staff/">Our Staff</a>
+          <a href="../partners/">Our Partners</a>
+          <a href="../center/">Our Center</a>
+        </div>
+      </div>
+      <a href="../events/">Upcoming @ THP</a>
+      <div class="dd">
+        <button class="dd__btn" aria-expanded="false" aria-controls="dd-training">Training and Workforce Support<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+        <div class="dd__menu" id="dd-training">
+          <a href="../training/">Training and Workforce Support</a>
+          <a href="../service-learning/">Service Learning Program</a>
+        </div>
+      </div>
+      <a href="../contact/">Contact</a>
+      <a class="btn btn--primary" href="../donate/" style="color:#fff">Donate</a>
+    </nav>
+  </div>
+</header>
+<section class="phero"><div class="wrap"><p class="crumb"><a href=".././">Home</a> / About Us / Board of Directors</p><h1>Board of Directors</h1><p class="lede">Community members from social services, health care, the courts and local business who guide the Trauma Healing Project.</p></div></section><section class="section"><div class="wrap"><div class="cards" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr))"><article class="card person"><div class="avatar" aria-hidden="true">BD</div><div><h3>Britni D’Eliso</h3><p class="role">President</p><p>Fifteen years in local social service and behavioral health care, from direct therapy to system coordination. Britni regularly leads Trauma Informed Care 101 trainings in her role at Lane County Health and Human Services.</p></div></article><article class="card person"><div class="avatar" aria-hidden="true">TD</div><div><h3>Toni Doveri</h3><p class="role">Treasurer</p><p>A native Oregonian with more than 15 years of senior experience in finance, operations and business leadership. President Emeritus of the Board for the Positive Community Kitchen and co-founder of the Urban Wholistics Wellness Collective.</p></div></article><article class="card person"><div class="avatar" aria-hidden="true">SW</div><div><h3>Susan Walters</h3><p class="role">Secretary</p><p>A Registered Nurse since 1989 who moved into public and community health in 2006. Susan is assistant manager of Home Health services at PeaceHealth and is passionate about health literacy across the lifespan.</p></div></article><article class="card person"><div class="avatar" aria-hidden="true">RA</div><div><h3>Ruth Acheinegeh</h3><p class="role">Member</p><p>Founder of the Northwest Association for Women with Disabilities in Cameroon. In Eugene, Ruth supervises volunteers at NextStep, a computer recycling center.</p></div></article><article class="card person"><div class="avatar" aria-hidden="true">KC</div><div><h3>Karlene Clark</h3><p class="role">Member</p><p>Operations Manager with the Oregon Department of Human Services, ordained United Methodist minister and former Hospice Chaplain, certified in trauma-informed personal training.</p></div></article><article class="card person"><div class="avatar" aria-hidden="true">IR</div><div><h3>Ilisa Rooke-Ley</h3><p class="role">Advisor, Member at Large</p><p>A former public defender and Lane County Circuit Court judge who presided over Lane County’s Treatment Courts and Juvenile Treatment Court.</p></div></article><article class="card person"><div class="avatar" aria-hidden="true">AD</div><div><h3>Ana Maria Dudley</h3><p class="role">Member (on temporary leave)</p><p>A Community Health Worker and Program Coordinator at the Family Resource Center in Cottage Grove until 2022, honored as the Minalee Saks’ Champion of Children.</p></div></article></div></div></section><section class="section section--alt"><div class="wrap split"><div class="prose"><h2 style="margin-top:0">Current opportunities</h2><p>We are seeking members with fundraising and development skills and experience bringing products to market. The board meets monthly, with occasional special meetings and an annual planning retreat.</p></div><div class="panel"><h3>Interested?</h3><p>Email Elaine Walters at ewalters@healingattention.org or call (541) 687-9447.</p></div></div></section>
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr__cols">
+      <div><h3>The Trauma Healing Project</h3><p>Improving individual and community health and wellbeing.</p></div>
+      <div><h3>Find your way</h3><ul><li><a href="../center/">Our Center</a></li><li><a href="../training/">Training and workforce support</a></li><li><a href="../events/">Upcoming at THP</a></li><li><a href="../donate/">Donate</a></li></ul></div>
+      <div><h3>About</h3><ul><li><a href="../about/">Our story</a></li><li><a href="../staff/">Our staff</a></li><li><a href="../board/">Board of Directors</a></li><li><a href="../partners/">Our partners</a></li></ul></div>
+      <div><h3>Visit or call</h3><ul><li>631 E. 19th Ave. Building B</li><li>Eugene, OR 97401</li><li>(541) 687-9447</li><li><a href="../contact/">Contact us</a></li></ul></div>
+    </div>
+    <div class="disclosure">Website concept prepared by Quix Sites for The Trauma Healing Project. Illustrative preview only, not a live website. Not affiliated with or endorsed by The Trauma Healing Project. Forms and buttons are for illustration and do not submit or send anything.</div>
+  </div>
+</footer>
+<script>
+(function(){
+  var b=document.getElementById('burger'), n=document.getElementById('nav');
+  function closeAll(){n.querySelectorAll('.dd').forEach(function(d){d.setAttribute('data-open','false');d.querySelector('.dd__btn').setAttribute('aria-expanded','false');});}
+  b.addEventListener('click',function(){
+    var open=n.getAttribute('data-open')==='true';
+    n.setAttribute('data-open',String(!open));
+    b.setAttribute('aria-expanded',String(!open));
+    if(open) closeAll();
+  });
+  n.querySelectorAll('.dd__btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var d=btn.parentNode, open=d.getAttribute('data-open')==='true';
+      closeAll();
+      d.setAttribute('data-open',String(!open));
+      btn.setAttribute('aria-expanded',String(!open));
+    });
+  });
+  n.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){n.setAttribute('data-open','false');b.setAttribute('aria-expanded','false');closeAll();}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll();});
+  document.addEventListener('click',function(e){if(!n.contains(e.target))closeAll();});
+})();
+</script>
+</body>
+</html>

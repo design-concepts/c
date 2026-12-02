@@ -22,7 +22,7 @@
   --display:"Unbounded",system-ui,sans-serif; --script:"Yellowtail",cursive; --body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif; --mono:"Space Mono",ui-monospace,monospace;
 }
 *,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;overflow-x:clip}
+html{scroll-behavior:smooth;overflow-x:clip;scroll-padding-top:90px}
 body{margin:0;font-family:var(--body);background:var(--night);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip}
 img{max-width:100%;display:block}
 h1,h2,h3{font-family:var(--display);line-height:1.02;margin:0 0 .4em;letter-spacing:-.01em;text-transform:uppercase}
@@ -40,7 +40,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
 .skip:focus{left:16px;top:16px;z-index:200;background:var(--ink);color:var(--night);padding:12px 18px;border-radius:12px}
 
 /* Buttons (visual only) */
-.btn{display:inline-flex;align-items:center;gap:.55em;font-family:var(--display);font-weight:800;font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;padding:16px 26px;border-radius:999px;border:0;cursor:pointer;transition:transform .2s,box-shadow .2s;color:var(--night);background:var(--grad-sun);box-shadow:0 0 0 2px rgba(255,255,255,.08),0 10px 40px -10px rgba(255,79,163,.7)}
+.btn{text-decoration:none;display:inline-flex;align-items:center;gap:.55em;font-family:var(--display);font-weight:800;font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;padding:16px 26px;border-radius:999px;border:0;cursor:pointer;transition:transform .2s,box-shadow .2s;color:var(--night);background:var(--grad-sun);box-shadow:0 0 0 2px rgba(255,255,255,.08),0 10px 40px -10px rgba(255,79,163,.7)}
 .btn:hover{transform:translateY(-2px);box-shadow:0 0 0 2px rgba(255,255,255,.15),0 16px 50px -10px rgba(255,122,47,.9)}
 .btn--ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px rgba(251,246,238,.35)}
 .btn--ghost:hover{box-shadow:inset 0 0 0 2px var(--turq);color:var(--turq)}
@@ -295,7 +295,7 @@ footer{background:#06050b;padding:56px 0 110px;border-top:1px solid rgba(255,255
       <a href="#hotel">Host Hotel</a>
       <a href="#cause">Casa Q</a>
       <a href="#join">Join the List</a>
-      <button class="btn" type="button">Get Passes</button>
+      <a class="btn" href="#passes">Get Passes</a>
     </nav>
   </div>
 </header>
@@ -311,8 +311,8 @@ footer{background:#06050b;padding:56px 0 110px;border-top:1px solid rgba(255,255
       <h1><span class="grad-text">Turquoise</span><span class="script">Party</span></h1>
       <p class="hero-sub">New Mexico's premier circuit festival. <em>Music, connection, celebration and brotherhood</em> under the desert sun.</p>
       <div class="cta-row">
-        <button class="btn" type="button">Get your pass <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
-        <button class="btn btn--ghost" type="button">See the weekend</button>
+        <a class="btn" href="#passes">Get your pass <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+        <a class="btn btn--ghost" href="#weekend">See the weekend</a>
       </div>
       <div class="count" aria-label="Tier 1 pricing ends December 31st">
         <span class="cl">Tier 1 ends Dec 31</span>
@@ -488,7 +488,7 @@ footer{background:#06050b;padding:56px 0 110px;border-top:1px solid rgba(255,255
   </div>
 </footer>
 
-<div class="mbar"><span><b>Tier 1 on sale</b>Ends Dec 31</span><button class="btn" type="button">Get Passes</button></div>
+<div class="mbar"><span><b>Tier 1 on sale</b>Ends Dec 31</span><a class="btn" href="#passes">Get Passes</a></div>
 
 <script>
 (function(){

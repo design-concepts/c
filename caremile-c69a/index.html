@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>CareMile | Homepage concept</title>
+<meta name="description" content="Illustrative homepage concept. Not a live website.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%23b12865%22/%3E%3Cpath d=%22M16 25s-8-4.6-8-10.2A4.6 4.6 0 0 1 16 12a4.6 4.6 0 0 1 8 2.8C24 20.4 16 25 16 25z%22 fill=%22%23fff%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#24142b;
+  --ink-soft:#5b4d61;
+  --surface:#ffffff;
+  --surface-alt:#f7f2f8;
+  --lav:#efe6f3;
+  --line:#e8dcec;
+  --accent:#b12865;
+  --accent-dark:#8d1f50;
+  --plum:#4a1f5c;
+  --green:#8cc63f;
+  --accent-ink:#ffffff;
+  --radius:16px;
+  --wrap:1180px;
+  --font:"DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --font-display:"Fraunces",Georgia,serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--font);color:var(--ink);background:var(--surface);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{font-family:var(--font-display);font-weight:600;line-height:1.12;margin:0 0 .5em;letter-spacing:-0.015em}
+h1{font-size:clamp(2.3rem,5.2vw,4rem)}
+h2{font-size:clamp(1.8rem,3.4vw,2.7rem)}
+h3{font-size:1.2rem}
+p{margin:0 0 1em;color:var(--ink-soft)}
+a{color:var(--accent)}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+.section{padding:clamp(64px,8vw,112px) 0}
+.section--alt{background:var(--surface-alt)}
+.eyebrow{text-transform:uppercase;letter-spacing:.12em;font-size:.78rem;font-weight:700;color:var(--accent);margin:0 0 .9em}
+.lede{font-size:1.18rem;max-width:56ch}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:16px;top:16px;z-index:200;background:#fff;padding:12px 18px;border-radius:10px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid transparent;cursor:default;font-size:1rem;font-family:inherit;white-space:nowrap}
+.btn--primary{background:var(--accent);color:#fff;box-shadow:0 10px 24px rgba(177,40,101,.25)}
+.btn--ghost{border-color:var(--ink);color:var(--ink);background:transparent}
+.btn--light{background:#fff;color:var(--accent)}
+
+/* Header */
+.topbar{background:var(--plum);color:#fff;font-size:.86rem}
+.topbar .wrap{display:flex;justify-content:space-between;gap:16px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+.topbar span{color:rgba(255,255,255,.88)}
+.hdr{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hdr__in{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:82px}
+.brand img{height:50px;width:auto}
+.nav{display:flex;align-items:center;gap:30px}
+.nav>a,.nav__trigger{text-decoration:none;color:var(--ink);font-weight:500;font-size:.98rem}
+.nav>a:hover,.nav__trigger:hover{color:var(--accent)}
+.nav__item{position:relative}
+.nav__trigger{background:none;border:0;padding:0;font:inherit;font-weight:500;cursor:pointer;display:flex;align-items:center;gap:7px}
+.nav__trigger::after{content:"";width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .2s}
+.menu{position:absolute;top:calc(100% + 22px);left:50%;transform:translateX(-50%);background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 24px 60px rgba(74,31,92,.16);padding:26px;display:none;gap:30px;grid-auto-flow:column;grid-auto-columns:minmax(220px,250px);z-index:120}
+.menu::before{content:"";position:absolute;left:0;right:0;top:-24px;height:24px}
+.nav__item:hover>.menu,.nav__item:focus-within>.menu,.nav__item[data-open="true"]>.menu{display:grid}
+.menu__seg h4{margin:0 0 10px;font-size:.72rem;text-transform:uppercase;letter-spacing:.11em;color:var(--accent)}
+.menu__seg a{display:block;padding:9px 12px;margin:0 -12px;border-radius:10px;text-decoration:none;cursor:pointer}
+.menu__seg a:hover,.menu__seg a:focus-visible{background:var(--surface-alt)}
+.menu__seg a strong{display:block;color:var(--ink);font-weight:600;font-size:.95rem}
+.menu__seg a span{display:block;color:var(--ink-soft);font-size:.84rem;line-height:1.35}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);margin:4px 0}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#f6eff8 0%,#fbf8fc 100%)}
+.hero__grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:clamp(48px,7vw,96px) 0 clamp(56px,7vw,96px)}
+.hero h1 em{font-style:italic;color:var(--accent)}
+.hero__cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.hero__media{position:relative;justify-self:end;width:100%;max-width:520px;aspect-ratio:1/1}
+.blob{position:absolute;inset:0;border-radius:58% 42% 46% 54% / 52% 48% 52% 48%;overflow:hidden;background:var(--lav);box-shadow:0 30px 80px rgba(74,31,92,.18)}
+.blob img{width:100%;height:100%;object-fit:cover;object-position:78% 45%;transform:scale(1.9);transform-origin:80% 48%}
+.hero__badge{position:absolute;left:-18px;bottom:36px;background:#fff;border-radius:16px;padding:14px 18px;box-shadow:0 18px 40px rgba(74,31,92,.16);display:flex;gap:12px;align-items:center;max-width:250px}
+.hero__badge img{width:46px;height:46px}
+.hero__badge strong{display:block;font-size:.95rem}
+.hero__badge span{font-size:.82rem;color:var(--ink-soft)}
+.hero__dot{position:absolute;width:90px;height:90px;border-radius:50%;background:var(--green);opacity:.85;right:-10px;top:24px}
+.trust{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:34px;padding-top:26px;border-top:1px solid var(--line)}
+.trust div{display:flex;align-items:center;gap:10px;font-weight:600;font-size:.95rem;color:var(--ink)}
+.trust i{width:30px;height:30px;border-radius:50%;background:#fff;border:1px solid var(--line);display:grid;place-items:center;font-style:normal;color:var(--accent);font-size:.9rem}
+
+/* Services */
+.svc__head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+.svc__groups{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:44px}
+.group{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.group__img{aspect-ratio:16/10;overflow:hidden;background:var(--lav)}
+.group__img img{width:100%;height:100%;object-fit:cover}
+.group__body{padding:26px 26px 28px}
+.group__body h3{margin-bottom:.35em}
+.group ul{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:10px}
+.group li{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;background:var(--surface-alt);border-radius:12px}
+.group li img{width:30px;height:30px;flex:none;margin-top:2px}
+.group li strong{display:block;font-size:.95rem}
+.group li span{display:block;font-size:.85rem;color:var(--ink-soft);line-height:1.4}
+
+/* Split */
+.split{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.split__img{position:relative;max-width:480px}
+.split__img img{width:100%}
+.steps{display:grid;gap:16px;margin-top:28px}
+.step{display:flex;gap:18px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 22px}
+.step b{flex:none;width:42px;height:42px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-size:1rem}
+.step h3{font-family:var(--font);font-weight:700;font-size:1.05rem;margin:0 0 4px}
+.step p{margin:0;font-size:.95rem}
+
+/* Testimonials */
+.quotes{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:22px;margin-top:44px}
+.quote{background:#fff;border:1px solid var(--line);border-radius:22px;padding:30px;margin:0;display:flex;flex-direction:column;justify-content:space-between}
+.quote--feature{background:var(--plum);border-color:var(--plum)}
+.quote--feature p,.quote--feature footer{color:#fff}
+.quote p{color:var(--ink);font-size:1.04rem;line-height:1.6}
+.quote--feature p{font-family:var(--font-display);font-size:1.35rem;line-height:1.4}
+.quote footer{font-size:.9rem;color:var(--ink-soft);font-weight:700;margin-top:18px}
+.mark{font-family:var(--font-display);font-size:3.2rem;line-height:.6;color:var(--accent);display:block;margin-bottom:10px}
+.quote--feature .mark{color:var(--green)}
+.values{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px;justify-content:center}
+.values span{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);padding:10px 18px 10px 10px;border-radius:999px;font-weight:600}
+.values img{width:34px;height:34px}
+
+/* CTA */
+.cta{position:relative;overflow:hidden;background:linear-gradient(120deg,var(--accent) 0%,#7a2a77 100%);color:#fff;border-radius:28px;padding:clamp(40px,6vw,72px);display:grid;grid-template-columns:1.3fr .7fr;gap:30px;align-items:center}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.9);max-width:50ch}
+.cta__contact{display:grid;gap:12px}
+.cta__contact div{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:16px;padding:16px 18px}
+.cta__contact small{display:block;color:rgba(255,255,255,.75);font-size:.78rem;text-transform:uppercase;letter-spacing:.1em}
+.cta__contact strong{font-size:1.1rem}
+
+/* Footer */
+.ftr{background:#1e1024;color:#fff;padding:60px 0 0;margin-top:clamp(64px,8vw,112px)}
+.ftr__cols{display:grid;gap:30px;grid-template-columns:1.4fr 1fr 1fr 1fr;padding-bottom:40px}
+.ftr__logo{background:#fff;display:inline-block;padding:10px 14px;border-radius:12px;margin-bottom:16px}
+.ftr__logo img{height:40px}
+.ftr h3{font-family:var(--font);font-size:.78rem;text-transform:uppercase;letter-spacing:.12em;color:rgba(255,255,255,.6)}
+.ftr p,.ftr li{color:rgba(255,255,255,.82);font-size:.95rem}
+.ftr ul{list-style:none;margin:0;padding:0}
+.ftr li{margin-bottom:9px}
+.ftr a{color:#fff;text-decoration:none}
+.disclosure{border-top:1px solid rgba(255,255,255,.15);padding:22px 0 30px;font-size:.9rem;color:rgba(255,255,255,.75)}
+
+@media(max-width:980px){
+  .hero__grid,.split,.cta{grid-template-columns:1fr}
+  .hero__media{justify-self:center;max-width:420px}
+  .svc__groups{grid-template-columns:1fr}
+  .quotes{grid-template-columns:1fr}
+  .ftr__cols{grid-template-columns:1fr 1fr}
+  .split__img{margin:0 auto}
+}
+@media(max-width:880px){
+  .burger{display:block}
+  .nav{position:fixed;inset:82px 0 auto 0;flex-direction:column;align-items:stretch;gap:0;background:#fff;border-bottom:1px solid var(--line);padding:8px 24px 24px;display:none;max-height:calc(100vh - 82px);overflow-y:auto}
+  .nav[data-open="true"]{display:flex}
+  .nav>a{padding:14px 0;border-bottom:1px solid var(--line)}
+  .nav .btn{margin-top:16px;justify-content:center}
+  .nav__trigger{width:100%;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--line)}
+  .nav__item[data-open="true"]>.nav__trigger::after{transform:rotate(225deg)}
+  .menu{position:static;transform:none;box-shadow:none;border:0;padding:8px 0 12px 12px;grid-auto-flow:row;grid-auto-columns:auto;gap:16px}
+  .nav__item:hover>.menu,.nav__item:focus-within>.menu{display:none}
+  .nav__item[data-open="true"]>.menu{display:grid}
+  .topbar .wrap{justify-content:center}
+  .topbar .hide-sm{display:none}
+}
+@media(max-width:560px){
+  .ftr__cols{grid-template-columns:1fr}
+  .hero__badge{left:0}
+  .btn{white-space:normal}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>Disability support in Melbourne, for all ages and abilities</span>
+    <span class="hide-sm">Call 0434 326 053 &nbsp;·&nbsp; info@caremile.com.au</span>
+  </div>
+</div>
+
+<header class="hdr">
+  <div class="wrap hdr__in">
+    <a class="brand" href="#top" aria-label="CareMile home"><img src="https://www.caremile.com.au/wp-content/uploads/2022/08/web-logo-012.png" alt="CareMile, when care meets a smile" width="205" height="50"></a>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <div class="nav__item">
+        <button class="nav__trigger" aria-expanded="false" aria-haspopup="true">Services</button>
+        <div class="menu" role="group" aria-label="Services">
+          <div class="menu__seg">
+            <h4>Everyday living</h4>
+            <a tabindex="0"><strong>Personal &amp; home care</strong><span>Help with essential daily tasks</span></a>
+            <a tabindex="0"><strong>Cleaning &amp; gardening</strong><span>Keep your home and garden well kept</span></a>
+            <a tabindex="0"><strong>Supported independent living</strong><span>Support to live independently</span></a>
+            <a tabindex="0"><strong>Respite &amp; accommodation</strong><span>Short-term stays through partner providers</span></a>
+          </div>
+          <div class="menu__seg">
+            <h4>Community &amp; connection</h4>
+            <a tabindex="0"><strong>Out and about</strong><span>Classes, outings and activities you enjoy</span></a>
+            <a tabindex="0"><strong>Group &amp; centre-based activities</strong><span>Meet people who share your experiences</span></a>
+            <a tabindex="0"><strong>Transport</strong><span>Getting to where you need to be</span></a>
+          </div>
+          <div class="menu__seg">
+            <h4>Children &amp; planning</h4>
+            <a tabindex="0"><strong>Care for children</strong><span>Daily living skills, education and play</span></a>
+            <a tabindex="0"><strong>Support coordination</strong><span>Navigate the system, maximise your plan</span></a>
+            <a tabindex="0"><strong>Positive behaviour support</strong><span>Support tailored to the individual</span></a>
+          </div>
+        </div>
+      </div>
+      <a href="#how">How it works</a>
+      <a href="#stories">Families</a>
+      <a href="#contact">Contact</a>
+      <span class="btn btn--primary" role="button" aria-disabled="true">Book a free consultation</span>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="wrap hero__grid">
+      <div>
+        <p class="eyebrow">Disability support · Gladstone Park, Melbourne</p>
+        <h1>Care that fits <em>your</em> life, not the other way around.</h1>
+        <p class="lede">CareMile is a local Melbourne team helping people of all ages and abilities thrive, with personalised support, a care plan built around your goals, and choice and control at every step.</p>
+        <div class="hero__cta">
+          <span class="btn btn--primary" role="button" aria-disabled="true">Book a free consultation</span>
+          <span class="btn btn--ghost" role="button" aria-disabled="true">Explore our services</span>
+        </div>
+        <div class="trust">
+          <div><i>✓</i>Free consultation</div>
+          <div><i>✓</i>Children to adults</div>
+          <div><i>✓</i>Support coordination</div>
+        </div>
+      </div>
+      <div class="hero__media">
+        <div class="hero__dot" aria-hidden="true"></div>
+        <div class="blob"><img src="https://www.caremile.com.au/wp-content/uploads/2022/08/caremile2-scaled-1.jpg" alt="A smiling young woman holding up paint-covered hands"></div>
+        <div class="hero__badge">
+          <img src="https://www.caremile.com.au/wp-content/uploads/2024/05/CareMile-Ndis-Logo-New-small-png-600x600-1.png" alt="" width="46" height="46">
+          <div><strong>Your goals, your plan</strong><span>We work with you to build support that fits</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="svc__head">
+        <div>
+          <p class="eyebrow">What we do</p>
+          <h2>Support for every part of life</h2>
+        </div>
+        <p style="max-width:44ch;margin:0">From help at home to getting out in the community, we tailor support to your needs, your routine and the goals that matter to you.</p>
+      </div>
+      <div class="svc__groups">
+        <article class="group">
+          <div class="group__img"><img src="https://www.caremile.com.au/wp-content/uploads/2022/08/frame-of-healthy-food-vegetables-and-beans-on-wooden-table-4223065.jpeg" alt="Fresh vegetables on a kitchen table" loading="lazy"></div>
+          <div class="group__body">
+            <h3>Everyday living</h3>
+            <p>Help with the essentials so you can enjoy home.</p>
+            <ul>
+              <li><img src="https://www.caremile.com.au/wp-content/uploads/2022/08/CARE1.png" alt=""><div><strong>Personal &amp; home care</strong><span>Experienced, qualified caregivers for daily tasks</span></div></li>
+              <li><img src="https://www.caremile.com.au/wp-content/uploads/2022/08/CLEANING-.png" alt=""><div><strong>Cleaning &amp; gardening</strong><span>Relax in a well kept home and garden</span></div></li>
+              <li><img src="https://www.caremile.com.au/wp-content/uploads/2022/08/RESPITE-.png" alt=""><div><strong>Respite &amp; accommodation</strong><span>Short-term stays when you need them</span></div></li>
+            </ul>
+          </div>
+        </article>
+        <article class="group">
+          <div class="group__img"><img src="https://www.caremile.com.au/wp-content/uploads/2022/08/portrait-of-girls-in-ballet-class-embracing-1660939.jpeg" alt="Girls smiling together in a dance class" loading="lazy"></div>
+          <div class="group__body">
+            <h3>Community &amp; connection</h3>
+            <p>Get out, try new things and meet new people.</p>
+            <ul>
+              <li><img src="https://www.caremile.com.au/wp-content/uploads/2022/08/SOCIAL-AND.png" alt=""><div><strong>Out and about</strong><span>Art classes, movies and outings you choose</span></div></li>
+              <li><img src="https://www.caremile.com.au/wp-content/uploads/2022/08/GROUP-s.png" alt=""><div><strong>Group &amp; centre-based</strong><span>Peer connection in a supportive place</span></div></li>
+              <li><img src="https://www.caremile.com.au/wp-content/uploads/2022/08/ANIMALS.png" alt=""><div><strong>Transport &amp; more</strong><span>Transport, assistance animals and social participation</span></div></li>
+            </ul>
+          </div>
+        </article>
+        <article class="group">
+          <div class="group__img"><img src="https://www.caremile.com.au/wp-content/uploads/2022/08/kids-on-pool-1437897.jpeg" alt="Children learning to swim with kickboards" loading="lazy"></div>
+          <div class="group__body">
+            <h3>Children &amp; planning</h3>
+            <p>Support for kids, and help making the most of your plan.</p>
+            <ul>
+              <li><img src="https://www.caremile.com.au/wp-content/uploads/2022/08/child-care.png" alt=""><div><strong>Care for children</strong><span>Daily living skills, education and social participation</span></div></li>
+              <li><img src="https://www.caremile.com.au/wp-content/uploads/2023/07/respect_24520921-e1688821848291.png" alt=""><div><strong>Support coordination</strong><span>Navigate the system and maximise your options</span></div></li>
+              <li><img src="https://www.caremile.com.au/wp-content/uploads/2022/08/CARE1.png" alt=""><div><strong>Supported independent living</strong><span>Support to live more independently</span></div></li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="how">
+    <div class="wrap split">
+      <div class="split__img"><img src="https://www.caremile.com.au/wp-content/uploads/2022/08/we23.png" alt="Two young boys hugging and smiling" loading="lazy"></div>
+      <div>
+        <p class="eyebrow">How it works</p>
+        <h2>Getting started is simple</h2>
+        <p class="lede">Everyone is different. We take the time to understand your needs and goals first, then build support around them.</p>
+        <div class="steps">
+          <div class="step"><b>1</b><div><h3>Free consultation</h3><p>A friendly chat about your needs, your goals and how we can help.</p></div></div>
+          <div class="step"><b>2</b><div><h3>Your care plan</h3><p>We work with you to develop a plan tailored to your specific requirements.</p></div></div>
+          <div class="step"><b>3</b><div><h3>Support that fits</h3><p>Your team starts, and you keep choice and control over the service you receive.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="stories">
+    <div class="wrap">
+      <div style="text-align:center;max-width:640px;margin:0 auto">
+        <p class="eyebrow">Families and participants</p>
+        <h2>"Always there to turn to"</h2>
+        <p>What the people we support say about working with CareMile.</p>
+      </div>
+      <div class="quotes">
+        <blockquote class="quote quote--feature"><span class="mark" aria-hidden="true">“</span><p>This service has made an extremely positive impact on myself and my family... would highly recommend this service as they are honest and were always there to turn to anytime I needed.</p><footer>Nariman A.</footer></blockquote>
+        <blockquote class="quote"><span class="mark" aria-hidden="true">“</span><p>Their knowledgeable team simplified complex processes, ensuring I received tailored support.</p><footer>Georgiana P.</footer></blockquote>
+        <blockquote class="quote"><span class="mark" aria-hidden="true">“</span><p>Very reliable, trustworthy family business.</p><footer>George S.</footer></blockquote>
+      </div>
+      <div class="values" aria-label="Our values">
+        <span><img src="https://www.caremile.com.au/wp-content/uploads/2022/08/Integrity1.png" alt="">Integrity</span>
+        <span><img src="https://www.caremile.com.au/wp-content/uploads/2022/08/Respect2.png" alt="">Respect</span>
+        <span><img src="https://www.caremile.com.au/wp-content/uploads/2022/08/Accountability-3.png" alt="">Accountability</span>
+        <span><img src="https://www.caremile.com.au/wp-content/uploads/2022/08/Equity-4.png" alt="">Equity</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>Let's talk about the support you need</h2>
+          <p>Book a free consultation with our Gladstone Park team. No pressure, just a conversation about your goals and how we can help.</p>
+          <p style="margin-top:26px;margin-bottom:0"><span class="btn btn--light" role="button" aria-disabled="true">Book a free consultation</span></p>
+        </div>
+        <div class="cta__contact">
+          <div><small>Call us</small><strong>0434 326 053</strong></div>
+          <div><small>Email</small><strong>info@caremile.com.au</strong></div>
+          <div><small>Visit</small><strong>224 Mickleham Rd, Gladstone Park</strong></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr__cols">
+      <div>
+        <span class="ftr__logo"><img src="https://www.caremile.com.au/wp-content/uploads/2022/08/web-logo-012.png" alt="CareMile"></span>
+        <p>A Melbourne disability support provider helping people of all ages and abilities live their best lives.</p>
+      </div>
+      <div>
+        <h3>Services</h3>
+        <ul><li><a href="#services">Personal &amp; home care</a></li><li><a href="#services">Support coordination</a></li><li><a href="#services">Care for children</a></li><li><a href="#services">Out and about</a></li></ul>
+      </div>
+      <div>
+        <h3>CareMile</h3>
+        <ul><li><a href="#how">How it works</a></li><li><a href="#stories">Families</a></li><li><a>Careers</a></li><li><a>Forms</a></li></ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul><li>0434 326 053</li><li>info@caremile.com.au</li><li>224 Mickleham Rd, Gladstone Park VIC 3043</li><li>Monday to Friday, 9am to 5pm</li></ul>
+      </div>
+    </div>
+    <div class="disclosure">
+      Homepage concept prepared by Fox &amp; Lee for CareMile. Illustrative preview only, not a live website. Not affiliated with or endorsed by CareMile.
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var b=document.getElementById('burger'), n=document.getElementById('nav');
+  b.addEventListener('click',function(){var o=n.getAttribute('data-open')==='true';n.setAttribute('data-open',String(!o));b.setAttribute('aria-expanded',String(!o));});
+  n.addEventListener('click',function(e){var a=e.target.closest('a');if(a&&a.getAttribute('href')){n.setAttribute('data-open','false');b.setAttribute('aria-expanded','false');}});
+  var items=n.querySelectorAll('.nav__item');
+  function closeAll(){items.forEach(function(o){o.setAttribute('data-open','false');o.querySelector('.nav__trigger').setAttribute('aria-expanded','false');});}
+  items.forEach(function(it){var t=it.querySelector('.nav__trigger');t.addEventListener('click',function(){var o=it.getAttribute('data-open')==='true';closeAll();it.setAttribute('data-open',String(!o));t.setAttribute('aria-expanded',String(!o));});});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll();});
+  document.addEventListener('click',function(e){if(!n.contains(e.target))closeAll();});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+import{t as e}from"./url.BL6-3hFc.js";var t=new URLSearchParams(location.search).get(`product`);try{t||=sessionStorage.getItem(`ctt-last-product`)}catch{}var n=JSON.parse(document.getElementById(`names`).textContent);if(t&&n[t]){let r=document.querySelector(`[data-back]`);r.href=e(`/products/${t}/`),r.querySelector(`[data-back-name]`).textContent=n[t],r.hidden=!1}

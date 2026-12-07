@@ -1,0 +1,1 @@
+function e(e){let t=document.documentElement.dataset.root;if(t===void 0||!e.startsWith(`/`))return e;let n=e.replace(/^\//,``),r=n===``||n.endsWith(`/`);return t+n+(r?`index.html`:``)}export{e as t};

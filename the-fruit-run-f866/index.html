@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Office Fruit Delivery Adelaide | The Fruit Run</title>
+<meta name="description" content="Fresh fruit and nuts delivered to Adelaide workplaces, packed the morning of delivery from local SA growers. Certified organic options and corporate gift baskets. No lock-in contracts.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2218%22 r=%2212%22 fill=%22%23e8772e%22/%3E%3Cpath d=%22M16 7c2-4 6-5 8-4-1 3-4 5-8 4z%22 fill=%22%232f6b3a%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"LocalBusiness",
+  "name":"The Fruit Run",
+  "url":"https://thefruitrun.com.au/",
+  "telephone":"+611300579124",
+  "email":"admin@thefruitrun.com.au",
+  "address":{"@type":"PostalAddress","streetAddress":"18 Cawthorne St","addressLocality":"Southwark","addressRegion":"SA","postalCode":"5031","addressCountry":"AU"},
+  "openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"16:00"}],
+  "makesOffer":[
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Office fruit and nut delivery"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Certified organic fruit"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Corporate gift baskets"}}
+  ]
+}
+</script>
+<style>
+:root{
+  --ink:#1c2a1f;
+  --ink-soft:#4b5a4e;
+  --surface:#fffdf8;
+  --surface-alt:#f6f0e3;
+  --line:#e6dcc8;
+  --green:#2f6b3a;
+  --green-dark:#1f4a28;
+  --accent:#b94a12;
+  --accent-ink:#ffffff;
+  --citrus:#f2a541;
+  --radius:16px;
+  --wrap:1180px;
+  --font:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --font-display:"Fraunces",Georgia,serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--font);color:var(--ink);background:var(--surface);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{font-family:var(--font-display);line-height:1.1;margin:0 0 .5em;letter-spacing:-0.01em;color:var(--ink)}
+h1{font-size:clamp(2.3rem,5.4vw,4rem)}
+h2{font-size:clamp(1.8rem,3.4vw,2.6rem)}
+h3{font-size:1.25rem}
+p{margin:0 0 1em;color:var(--ink-soft)}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+.section{padding:clamp(64px,8vw,112px) 0}
+.section--alt{background:var(--surface-alt)}
+.eyebrow{text-transform:uppercase;letter-spacing:.12em;font-size:.78rem;font-weight:700;color:var(--green);margin:0 0 1em}
+.lede{font-size:1.18rem;max-width:56ch}
+a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:16px;top:16px;z-index:200;background:var(--surface);padding:12px 18px;border-radius:12px}
+
+.btn{display:inline-block;padding:15px 28px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid transparent;cursor:default;font-size:1rem;font-family:inherit}
+.btn--primary{background:var(--accent);color:var(--accent-ink)}
+.btn--ghost{border-color:var(--green);color:var(--green);background:transparent}
+
+/* Header */
+.hdr{position:sticky;top:0;z-index:100;background:rgba(255,253,248,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hdr__in{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:78px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand img{height:48px;width:auto}
+.brand__word{font-family:var(--font-display);font-weight:700;font-size:1.45rem;color:var(--green-dark);display:none;align-items:center;gap:8px}
+.brand__word svg{width:28px;height:28px}
+.brand--fallback img{display:none}
+.brand--fallback .brand__word{display:flex}
+.nav{display:flex;align-items:center;gap:30px}
+.nav a{text-decoration:none;color:var(--ink);font-weight:500;font-size:.97rem}
+.nav a:hover{color:var(--accent)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:9px 11px;cursor:pointer}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);margin:4px 0}
+@media(max-width:880px){
+  .burger{display:block}
+  .nav{position:fixed;inset:78px 0 auto 0;flex-direction:column;align-items:stretch;gap:0;background:var(--surface);border-bottom:1px solid var(--line);padding:8px 24px 24px;display:none}
+  .nav[data-open="true"]{display:flex}
+  .nav a{padding:14px 0;border-bottom:1px solid var(--line)}
+  .nav .btn{margin-top:16px;text-align:center;border-bottom:none}
+}
+
+/* Hero */
+.hero{padding:clamp(48px,7vw,96px) 0 clamp(56px,7vw,96px);background:radial-gradient(1200px 500px at 85% 10%,#fde9c9 0%,rgba(253,233,201,0) 60%),var(--surface)}
+.hero__grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero__cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.hero__ticks{list-style:none;padding:0;margin:28px 0 0;display:flex;flex-wrap:wrap;gap:10px 22px}
+.hero__ticks li{display:flex;align-items:center;gap:8px;font-weight:600;font-size:.95rem;color:var(--ink)}
+.hero__ticks svg{flex:none}
+.hero__art{position:relative}
+.hero__art .bowl{width:100%;height:auto}
+.hero__photo{position:absolute;right:-6px;bottom:-18px;width:44%;border-radius:14px;border:6px solid #fff;box-shadow:0 18px 40px rgba(28,42,31,.18);background:#fff}
+.hero__badge{position:absolute;left:0;top:8%;background:#fff;border-radius:14px;padding:14px 18px;box-shadow:0 14px 34px rgba(28,42,31,.14);font-weight:700;font-size:.92rem;color:var(--green-dark);display:flex;align-items:center;gap:10px}
+.hero__badge small{display:block;font-weight:500;color:var(--ink-soft);font-size:.8rem}
+@media(max-width:880px){.hero__grid{grid-template-columns:1fr;gap:40px}.hero__badge{top:auto;bottom:-10px}}
+
+/* Value strip */
+.strip{background:var(--green-dark);color:#fff;padding:22px 0}
+.strip ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px 28px}
+.strip li{display:flex;align-items:center;gap:12px;font-weight:600}
+.strip li span{color:#d8e8d6;font-weight:400;font-size:.9rem;display:block}
+
+/* Why */
+.why{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.why__list{display:grid;gap:18px}
+.why__item{display:flex;gap:18px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px}
+.why__ico{flex:none;width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:#eef5ec}
+.why__item h3{font-size:1.12rem;margin-bottom:.3em;font-family:var(--font)}
+.why__item p{margin:0}
+@media(max-width:880px){.why{grid-template-columns:1fr;gap:32px}}
+
+/* Services */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+.svc__card{border-radius:var(--radius);overflow:hidden;background:#fff;border:1px solid var(--line);display:flex;flex-direction:column}
+.svc__art{height:180px;display:grid;place-items:center}
+.svc__art svg{height:120px;width:auto}
+.svc__body{padding:24px 26px 28px}
+.svc__body h3{font-family:var(--font);font-size:1.18rem}
+.svc__tag{display:inline-block;font-size:.76rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--green);margin-bottom:8px}
+@media(max-width:880px){.svc{grid-template-columns:1fr}}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:40px;counter-reset:s}
+.step{counter-increment:s;background:#fff;border-radius:var(--radius);padding:26px;border:1px solid var(--line);position:relative}
+.step::before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--citrus);color:var(--ink);font-weight:800;margin-bottom:14px}
+.step h3{font-family:var(--font);font-size:1.08rem}
+.step p{margin:0}
+@media(max-width:980px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.steps{grid-template-columns:1fr}}
+
+/* CTA */
+.cta{background:linear-gradient(135deg,var(--green-dark),var(--green));border-radius:24px;padding:clamp(40px,6vw,72px);display:grid;grid-template-columns:1.3fr .7fr;gap:32px;align-items:center;overflow:hidden;position:relative}
+.cta h2{color:#fff}
+.cta p{color:#e3efe1;max-width:50ch}
+.cta .btn--primary{background:var(--citrus);color:var(--ink)}
+.cta__meta{color:#e3efe1;font-size:.95rem;margin-top:18px}
+.cta__art svg{width:100%;height:auto;max-width:280px;margin-left:auto;display:block}
+@media(max-width:880px){.cta{grid-template-columns:1fr}.cta__art{display:none}}
+
+/* Footer */
+.ftr{background:var(--surface-alt);border-top:1px solid var(--line);padding:56px 0 0}
+.ftr__cols{display:grid;gap:28px;grid-template-columns:1.4fr 1fr 1fr 1fr;padding-bottom:36px}
+.ftr h3{font-family:var(--font);font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;color:var(--ink-soft)}
+.ftr ul{list-style:none;margin:0;padding:0}
+.ftr li{margin-bottom:8px;color:var(--ink)}
+.ftr a{color:var(--ink);text-decoration:none}
+.ftr a:hover{text-decoration:underline}
+@media(max-width:880px){.ftr__cols{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.ftr__cols{grid-template-columns:1fr}}
+.disclosure{border-top:1px solid var(--line);padding:20px 0 28px;font-size:.9rem;color:var(--ink-soft)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hdr">
+  <div class="wrap hdr__in">
+    <a class="brand" id="brand" href="#top" aria-label="The Fruit Run home">
+      <img src="https://thefruitrun.com.au/wp-content/uploads/2013/02/newlogo.png" alt="The Fruit Run" onerror="document.getElementById('brand').classList.add('brand--fallback')">
+      <span class="brand__word"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="18" r="12" fill="#e8772e"/><path d="M16 7c2-4 6-5 8-4-1 3-4 5-8 4z" fill="#2f6b3a"/></svg>The Fruit Run</span>
+    </a>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#services">Fruit boxes</a>
+      <a href="#how">How it works</a>
+      <a href="#why">Why fruit at work</a>
+      <a href="#contact">Contact</a>
+      <span class="btn btn--primary" role="button" aria-disabled="true">Get a fruit box quote</span>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  
+  <section class="hero" id="top">
+    <div class="wrap hero__grid">
+      <div>
+        <p class="eyebrow">Office fruit delivery, Adelaide</p>
+        <h1>Fresh fruit and nuts, delivered to your workplace.</h1>
+        <p class="lede">Office fruit boxes packed the morning of delivery with produce from local South Australian farmers. Ripe, ready to eat, and dropped to your lunch room or reception.</p>
+        <div class="hero__cta">
+          <span class="btn btn--primary" role="button" aria-disabled="true">Get a fruit box quote</span>
+          <span class="btn btn--ghost" role="button" aria-disabled="true">See how it works</span>
+        </div>
+        <ul class="hero__ticks">
+          <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#2f6b3a"/><path d="M6 10.5l2.5 2.5L14 7.5" stroke="#fff" stroke-width="2" fill="none"/></svg>No lock-in contracts</li>
+          <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#2f6b3a"/><path d="M6 10.5l2.5 2.5L14 7.5" stroke="#fff" stroke-width="2" fill="none"/></svg>No minimum order</li>
+          <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#2f6b3a"/><path d="M6 10.5l2.5 2.5L14 7.5" stroke="#fff" stroke-width="2" fill="none"/></svg>Certified organic available</li>
+        </ul>
+      </div>
+      <div class="hero__art">
+        <svg class="bowl" viewBox="0 0 520 440" role="img" aria-label="Illustration of a box of fresh fruit">
+          <circle cx="260" cy="220" r="200" fill="#fbe3bd"/>
+          
+          <circle cx="170" cy="200" r="62" fill="#f08a2a"/><circle cx="150" cy="180" r="10" fill="#f6a858"/>
+          <path d="M170 140c4-16 18-24 30-22-4 14-16 22-30 22z" fill="#2f6b3a"/>
+          <circle cx="300" cy="178" r="58" fill="#d8402b"/><path d="M300 122c2-12 10-18 18-18" stroke="#5b3a1e" stroke-width="5" fill="none"/>
+          <path d="M306 120c10-12 26-14 34-8-8 10-22 14-34 8z" fill="#3f8a4a"/><circle cx="282" cy="160" r="9" fill="#ea6a54"/>
+          <ellipse cx="380" cy="230" rx="44" ry="50" fill="#f2c14a"/><path d="M380 180c0-10 6-16 12-18" stroke="#5b3a1e" stroke-width="4" fill="none"/>
+          <path d="M215 250c40-60 140-60 170 -6" stroke="#f5d33d" stroke-width="34" stroke-linecap="round" fill="none"/>
+          <path d="M215 250c40-60 140-60 170 -6" stroke="#e9bf22" stroke-width="6" stroke-linecap="round" fill="none" opacity=".6"/>
+          <circle cx="240" cy="236" r="16" fill="#7a3f8f"/><circle cx="262" cy="244" r="16" fill="#8b4ba0"/><circle cx="250" cy="224" r="15" fill="#6c3580"/>
+          
+          <path d="M90 250h340l-28 140a20 20 0 0 1-20 16H138a20 20 0 0 1-20-16z" fill="#b9864f"/>
+          <path d="M90 250h340v26H90z" fill="#a37343"/>
+          <rect x="176" y="300" width="168" height="54" rx="10" fill="#fffdf8"/>
+          <text x="260" y="334" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="20" font-weight="700" fill="#1f4a28">The Fruit Run</text>
+          
+          <ellipse cx="420" cy="300" rx="16" ry="11" fill="#c08a52" transform="rotate(-20 420 300)"/>
+          <ellipse cx="444" cy="318" rx="16" ry="11" fill="#a8743f" transform="rotate(15 444 318)"/>
+          <ellipse cx="100" cy="320" rx="15" ry="10" fill="#c08a52" transform="rotate(25 100 320)"/>
+        </svg>
+        <img class="hero__photo" src="https://thefruitrun.com.au/wp-content/uploads/2013/02/boxresize.jpg" alt="A Fruit Run delivery box of fresh fruit" onerror="this.remove()">
+        <div class="hero__badge"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="#eef5ec"/><path d="M10 20c4-10 12-12 16-12-1 8-6 15-16 12z" fill="#2f6b3a"/></svg><span>Packed this morning<small>From local SA farmers</small></span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip" aria-label="Highlights">
+    <div class="wrap">
+      <ul>
+        <li><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="14" fill="#f2a541"/><path d="M14 7v7l5 3" stroke="#1c2a1f" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg><div>Delivered daily<span>To workplaces, Monday to Friday</span></div></li>
+        <li><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="14" fill="#f2a541"/><path d="M8 16c3-7 9-9 12-9-1 6-5 11-12 9z" fill="#1c2a1f"/></svg><div>Supporting SA farmers<span>Local produce, bought fresh</span></div></li>
+        <li><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="14" fill="#f2a541"/><path d="M9 14.5l3.5 3.5L19 10" stroke="#1c2a1f" stroke-width="2.6" fill="none"/></svg><div>Flexible by design<span>No contracts, no minimums</span></div></li>
+      </ul>
+    </div>
+  </div>
+
+  
+  <section class="section" id="services">
+    <div class="wrap">
+      <p class="eyebrow">What we deliver</p>
+      <h2>Fruit boxes for offices, plus gifts that impress.</h2>
+      <p class="lede">Pick what suits your team. Change it whenever you need to.</p>
+      <div class="svc">
+        <article class="svc__card">
+          <div class="svc__art" style="background:#fde9c9">
+            <svg viewBox="0 0 140 120" aria-hidden="true"><path d="M14 54h112l-10 56a8 8 0 0 1-8 6H32a8 8 0 0 1-8-6z" fill="#b9864f"/><circle cx="46" cy="44" r="22" fill="#f08a2a"/><circle cx="84" cy="40" r="20" fill="#d8402b"/><ellipse cx="108" cy="50" rx="14" ry="16" fill="#f2c14a"/><path d="M14 54h112v10H14z" fill="#a37343"/></svg>
+          </div>
+          <div class="svc__body">
+            <span class="svc__tag">Most popular</span>
+            <h3>Office fruit and nut boxes</h3>
+            <p>Fresh fruit and nuts delivered to your workplace daily. A healthy, cost-effective swap for vending machine snacks.</p>
+          </div>
+        </article>
+        <article class="svc__card">
+          <div class="svc__art" style="background:#e4f0e1">
+            <svg viewBox="0 0 140 120" aria-hidden="true"><circle cx="70" cy="66" r="40" fill="#5c9a4f"/><path d="M70 26c6-16 22-22 34-18-6 14-20 20-34 18z" fill="#2f6b3a"/><path d="M52 66l12 12 24-26" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round"/></svg>
+          </div>
+          <div class="svc__body">
+            <span class="svc__tag">Organic</span>
+            <h3>Certified organic fruit</h3>
+            <p>Prefer organic? Ask for certified organic fruit in your regular office delivery.</p>
+          </div>
+        </article>
+        <article class="svc__card">
+          <div class="svc__art" style="background:#f6dfd6">
+            <svg viewBox="0 0 140 120" aria-hidden="true"><path d="M24 58h92l-8 50a8 8 0 0 1-8 6H40a8 8 0 0 1-8-6z" fill="#c9965c"/><path d="M40 58c0-26 60-26 60 0" stroke="#8a5a2b" stroke-width="6" fill="none"/><circle cx="54" cy="52" r="14" fill="#d8402b"/><circle cx="78" cy="48" r="14" fill="#f08a2a"/><circle cx="96" cy="56" r="10" fill="#7a3f8f"/><path d="M60 86h20l-10 14z" fill="#b94a12"/><rect x="58" y="78" width="24" height="8" rx="2" fill="#b94a12"/></svg>
+          </div>
+          <div class="svc__body">
+            <span class="svc__tag">Gifting</span>
+            <h3>Corporate gift baskets</h3>
+            <p>Fruit gift baskets for clients and staff. A thoughtful thank-you that gets shared around the office.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="section section--alt" id="how">
+    <div class="wrap">
+      <p class="eyebrow">How it works</p>
+      <h2>Bought, packed and in your lunch room the same morning.</h2>
+      <div class="steps">
+        <div class="step"><h3>Choose your box</h3><p>Fruit, nuts, organic, or a mix. Tell us what your team likes.</p></div>
+        <div class="step"><h3>We buy and pack that morning</h3><p>Every delivery is bought and packed on the day, so it arrives fresh and ripe.</p></div>
+        <div class="step"><h3>Delivered to your door</h3><p>Straight to your lunch room or reception, ready to eat.</p></div>
+        <div class="step"><h3>Change it any time</h3><p>No lock-in contracts and no minimum buy quantities.</p></div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="section" id="why">
+    <div class="wrap why">
+      <div>
+        <p class="eyebrow">Why fruit at work</p>
+        <h2>A small investment your team will notice every day.</h2>
+        <p class="lede">Fresh fruit and nuts are a natural, healthy alternative to workplace junk food. It is a simple way to show staff and visitors you care about their wellbeing.</p>
+      </div>
+      <div class="why__list">
+        <div class="why__item">
+          <div class="why__ico"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><path d="M15 3L6 16h7l-2 9 9-13h-7z" fill="#2f6b3a"/></svg></div>
+          <div><h3>More energy, better mood</h3><p>Healthy snacks support an energetic, enthusiastic working spirit.</p></div>
+        </div>
+        <div class="why__item">
+          <div class="why__ico"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><path d="M14 24s-9-5.5-9-12a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 6.5-9 12-9 12z" fill="#b94a12"/></svg></div>
+          <div><h3>A healthier workplace</h3><p>Swap vending machine snacks and sugary drinks for fresh, natural food.</p></div>
+        </div>
+        <div class="why__item">
+          <div class="why__ico"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><path d="M4 22c4-12 12-16 20-16-2 10-8 18-20 16z" fill="#2f6b3a"/><path d="M6 22c4-4 8-7 12-9" stroke="#fff" stroke-width="1.6" fill="none"/></svg></div>
+          <div><h3>Good for local growers</h3><p>Your order helps keep South Australian farmers producing.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="section" id="contact" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>Start your office fruit delivery.</h2>
+          <p>Tell us your team size and how often you want fresh fruit. We'll put together a box that fits, with no contract to sign.</p>
+          <p style="margin-top:26px"><span class="btn btn--primary" role="button" aria-disabled="true">Get a fruit box quote</span></p>
+          <p class="cta__meta">Or call 1300 579 124, Monday to Friday, 8am to 4pm.</p>
+        </div>
+        <div class="cta__art" aria-hidden="true">
+          <svg viewBox="0 0 200 200"><circle cx="100" cy="110" r="70" fill="#f2a541"/><circle cx="78" cy="90" r="12" fill="#f8c27a"/><path d="M100 40c6-22 28-30 44-24-8 20-28 28-44 24z" fill="#9fd08f"/><path d="M100 40v-12" stroke="#5b3a1e" stroke-width="6" stroke-linecap="round"/></svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr__cols">
+      <div>
+        <h3>The Fruit Run</h3>
+        <p>Fresh fruit and nuts delivered to South Australian workplaces. Packed the morning of delivery.</p>
+      </div>
+      <div>
+        <h3>Fruit boxes</h3>
+        <ul><li><a href="#services">Office fruit and nuts</a></li><li><a href="#services">Certified organic</a></li><li><a href="#services">Corporate gift baskets</a></li></ul>
+      </div>
+      <div>
+        <h3>Visit</h3>
+        <ul><li>18 Cawthorne St</li><li>Southwark SA 5031</li><li>Mon to Fri, 8am to 4pm</li></ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul><li>1300 579 124</li><li>admin@thefruitrun.com.au</li></ul>
+      </div>
+    </div>
+    <div class="disclosure">
+      Homepage concept prepared by Wolf IQ for The Fruit Run. Illustrative preview only. Not affiliated with or endorsed by The Fruit Run.
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var b=document.getElementById('burger'), n=document.getElementById('nav');
+  b.addEventListener('click',function(){
+    var open=n.getAttribute('data-open')==='true';
+    n.setAttribute('data-open',String(!open));
+    b.setAttribute('aria-expanded',String(!open));
+  });
+  n.addEventListener('click',function(e){
+    var a=e.target.closest('a');
+    if(a&&a.getAttribute('href')){n.setAttribute('data-open','false');b.setAttribute('aria-expanded','false');}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){n.setAttribute('data-open','false');b.setAttribute('aria-expanded','false');}});
+})();
+</script>
+</body>
+</html>

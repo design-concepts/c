@@ -166,6 +166,22 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
 .back{display:inline-block;margin-bottom:22px;color:var(--sage);text-decoration:none;font-weight:600}
 @media(max-width:900px){.phero__grid,.spaces{grid-template-columns:1fr}.list{columns:1}}
 </style>
+<style>
+.fq{display:grid;gap:20px;grid-template-columns:repeat(3,1fr);margin-top:36px}
+.fq .quote{background:#fff;border:1px solid var(--line)}.fq .quote p{color:var(--ink)}.fq .quote footer{color:var(--ink-soft)}
+.detail{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));margin-top:36px}
+.detail .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.detail .card h3{font-size:1.15rem;margin-bottom:.4em}.detail .card p,.detail .card li{font-size:.95rem}
+.detail .card ul{margin:0;padding-left:18px;color:var(--ink-soft)}
+.pk{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin-top:36px}
+.pk .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.pk .tag{font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--terra)}
+.steps{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-top:36px;counter-reset:s}
+.step{counter-increment:s;border-top:3px solid var(--terra);padding-top:14px}
+.step::before{content:"0" counter(s);font-family:var(--font-display);font-size:1.6rem;color:var(--terra);display:block}
+.fields{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:18px 0 0}.fields li{background:rgba(255,255,255,.14);border-radius:999px;padding:6px 14px;font-size:.88rem;color:#fff}
+@media(max-width:900px){.fq{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -204,24 +220,22 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
       <a class="back" href="../">&larr; Home</a>
       <p class="eyebrow" style="color:var(--sage)">Functions at The Garden Feast</p>
       <h1>Function venue in Werribee for up to 120 guests</h1>
-      <p class="lede">Weddings, engagements, milestone birthdays, christenings, wakes and corporate events, surrounded by plants under a cathedral-style ceiling. No venue hire fee.</p>
-      <div class="hero__cta"><span class="btn btn--primary" role="button" aria-disabled="true">Check your date</span></div>
-      <p class="rating"><span><span class="rating__stars" aria-hidden="true">★★★★★</span>Rated 4.7 on OpenTable</span></p>
+      <p class="lede">Cafe by day, function venue by night. Weddings, engagements, milestone birthdays, christenings, memorials, wakes, corporate events and community groups, surrounded by hanging plants, fairy lights and festoon-lit greenery. No venue hire fee.</p>
+      <div class="hero__cta"><span class="btn btn--primary" role="button" aria-disabled="true">Check your date</span><span class="btn btn--ghost" role="button" aria-disabled="true">Call 03 9741 3100</span></div>
+      <p class="rating"><span><span class="rating__stars" aria-hidden="true">★★★★★</span>Rated 4.6 on Google</span><span class="sep" aria-hidden="true">|</span><span>4.7 on OpenTable</span></p>
     </div>
-    <div class="ph"><img src="https://gardenfeast.com.au/wp-content/uploads/2022/03/9X4A7129-2.jpg" alt="Function setting at The Garden Feast" onerror="this.remove()"></div>
+    <div class="ph"><img src="https://gardenfeast.com.au/wp-content/uploads/2022/03/9X4A7129-2.jpg" alt="The Garden Feast cafe set for a function" onerror="this.remove()"></div>
   </div>
 </section>
 
 <section class="section">
   <div class="wrap">
-    <p class="eyebrow">Ways to celebrate</p>
-    <h2>Pick the style that suits your crowd</h2>
-    <div class="styles">
-      <div class="card"><h3>Feasting buffets</h3><p>Our specialty. Generous shared spreads for relaxed celebrations.</p></div>
-      <div class="card"><h3>Sit-down dinners</h3><p>Two or three courses for weddings and milestone dinners.</p></div>
-      <div class="card"><h3>Finger food &amp; cocktail</h3><p>Roaming food and drinks for engagements and corporate evenings.</p></div>
-      <div class="card"><h3>High tea</h3><p>Daytime high tea or premium high tea, made by our chef on-site.</p></div>
-      <div class="card"><h3>Bubbly brunch</h3><p>A daytime celebration with brunch and bubbles.</p></div>
+    <p class="eyebrow">From people who've celebrated here</p>
+    <h2>Generous food, friendly people, a space that feels like a garden</h2>
+    <div class="fq">
+      <blockquote class="quote"><div class="quote__stars" aria-hidden="true">★★★★★</div><p>"I performed here yesterday for a micro wedding. From the get go Maree and her staff were friendly and a pleasure to deal with. The food was flavoursome and generous portions."</p><footer>Gideon K., Google</footer></blockquote>
+      <blockquote class="quote"><div class="quote__stars" aria-hidden="true">★★★★★</div><p>"Had a special high tea here with the family and it was lovely! The table was beautifully decorated, the sandwiches and cakes were delicious... It was nice to have a walk through the nursery afterwards as well."</p><footer>Francesca B., Google</footer></blockquote>
+      <blockquote class="quote"><div class="quote__stars" aria-hidden="true">★★★★★</div><p>"The service, food and space were exceptional. The greenery gives the place a really nice feel."</p><footer>Teana K., Google</footer></blockquote>
     </div>
   </div>
 </section>
@@ -231,25 +245,72 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
     <p class="eyebrow">The spaces</p>
     <h2>Indoors, outdoors or both</h2>
     <div class="spaces">
-      <div class="space"><div class="ph"><img src="https://gardenfeast.com.au/wp-content/uploads/2021/01/Cafe-Venue.jpg" alt="Indoor venue with hanging plants" loading="lazy" onerror="this.remove()"></div><div class="b"><h3>The indoor venue</h3><p>Cathedral-style ceiling, hanging indoor plants and an upside-down branch strung with fairy lights.</p><div class="stats"><div class="stat"><strong>60 to 120</strong><span>guests, evening (4 hours from 6pm)</span></div></div></div></div>
-      <div class="space"><div class="ph"><img src="https://gardenfeast.com.au/wp-content/uploads/2019/06/The-Garden-Feast-Nursery.jpg" alt="Plants surrounding the outdoor terrace" loading="lazy" onerror="this.remove()"></div><div class="b"><h3>The terrace</h3><p>An outdoor terrace under festoon lighting, surrounded by plants. Semi-exclusive areas are available for daytime functions.</p><div class="stats"><div class="stat"><strong>Up to 60</strong><span>guests, daytime (2 hours)</span></div></div></div></div>
+      <div class="space"><div class="ph"><img src="https://gardenfeast.com.au/wp-content/uploads/2021/01/Cafe-Venue.jpg" alt="Indoor venue with hanging plants" loading="lazy" onerror="this.remove()"></div><div class="b"><h3>Evening functions</h3><p>Exclusive use of the indoor venue: a cathedral-style ceiling, hanging indoor plants and an upside-down branch strung with fairy lights.</p><div class="stats"><div class="stat"><strong>60 to 120</strong><span>guests, 4 hours, from 6pm</span></div></div></div></div>
+      <div class="space"><div class="ph"><img src="https://gardenfeast.com.au/wp-content/uploads/2019/06/The-Garden-Feast-Nursery.jpg" alt="Plants surrounding the outdoor terrace" loading="lazy" onerror="this.remove()"></div><div class="b"><h3>Daytime functions</h3><p>During cafe service, with semi-exclusive areas inside or on the outdoor terrace under festoon lighting, surrounded by plants.</p><div class="stats"><div class="stat"><strong>Up to 60</strong><span>guests, 2 hours</span></div></div></div></div>
+    </div>
+    <p style="margin-top:22px">Kids aged 5 to 12 are welcome and don't count toward adult minimum numbers. Extensions can be booked in advance.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <p class="eyebrow">Food</p>
+    <h2>Pick the style that suits your crowd</h2>
+    <p class="lede">Fresh, small-batch food cooked from scratch on-site with seasonal produce. Per-person pricing for every option is in our functions pack.</p>
+    <div class="styles">
+      <div class="card"><h3>Feasting buffets</h3><p>Our signature. Generous shared spreads for relaxed celebrations.</p></div>
+      <div class="card"><h3>Sit-down dinners</h3><p>Two or three courses for weddings and milestone dinners.</p></div>
+      <div class="card"><h3>Finger food &amp; cocktail</h3><p>Roaming food and drinks for engagements and corporate evenings.</p></div>
+      <div class="card"><h3>High tea &amp; premium high tea</h3><p>A daytime favourite, baked by our chef on-site.</p></div>
+      <div class="card"><h3>Bubbly brunch</h3><p>A daytime celebration with brunch and bubbles.</p></div>
+      <div class="card"><h3>Special diets &amp; allergies</h3><p>We cater for dietary needs wherever we can. Confirm requirements with us before your function.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="wrap">
+    <p class="eyebrow">Drinks</p>
+    <h2>Three ways to run the bar</h2>
+    <div class="pk">
+      <div class="card"><div class="tag">Package 1 &middot; 4 hours</div><h3>The classic</h3><p>House sparkling, white and red. Carlton Draft and James Boag's Light. Coke, lemonade and lemon squash.</p></div>
+      <div class="card"><div class="tag">Package 2 &middot; 4 hours</div><h3>The full spread</h3><p>Sparkling and Moscato, Sauvignon Blanc and Chardonnay, Shiraz and Cab Merlot. Corona, Furphy and James Boag's Light, apple cider, mineral water, soft drinks and orange juice.</p></div>
+      <div class="card"><div class="tag">Your way</div><h3>Consumption or cash bar</h3><p>Run a tab with waiter service, charged by the bottle, glass or carafe and settled at the end of the night. Or let guests buy their own at standard bar prices. Kids' soft drink package available.</p></div>
     </div>
   </div>
 </section>
 
 <section class="section">
   <div class="wrap">
-    <p class="eyebrow">Made easy</p>
-    <h2>The details, taken care of</h2>
-    <ul class="list">
-      <li>No venue hire fee</li><li>Beverage packages, bar tab or cash bar</li><li>Cakes cut and plated for you</li><li>Styling, florist and celebrant referrals</li><li>Projector, screen and microphone available</li><li>Bands, DJs and entertainers by arrangement</li><li>Kids welcome</li><li>Hold your date for 7 days while you decide</li>
-    </ul>
+    <p class="eyebrow">The details</p>
+    <h2>Everything else, taken care of</h2>
+    <div class="detail">
+      <div class="card"><h3>Styling</h3><p>Bring your own decorations with approval from our functions manager, or ask about in-house styling. We can refer local florists, celebrants and stylists.</p></div>
+      <div class="card"><h3>Cakes</h3><p>Bring your own cake and we'll cut and plate it for you.</p></div>
+      <div class="card"><h3>Entertainment</h3><p>Bands, DJs and entertainers welcome with prior approval. We can recommend local artists and DJs.</p></div>
+      <div class="card"><h3>Audio &amp; AV</h3><p>Mood speakers for your own playlist. HD projector, screen and microphone available to hire.</p></div>
+      <div class="card"><h3>Security</h3><p>We book security for every function and add it to your account. Two guards for over 100 guests, and for 18ths and 21sts.</p></div>
+      <div class="card"><h3>Hold your date</h3><p>Not quite ready? We'll hold your date for 7 days while you decide.</p></div>
+    </div>
   </div>
 </section>
 
-<section class="section section--alt" id="contact">
+<section class="section section--alt">
   <div class="wrap">
-    <div class="cta"><div class="cta__col"><h2>Check your date</h2><p>Tell us the occasion, date and guest numbers, and we'll come back with options.</p><p style="margin-top:22px"><span class="btn btn--light" role="button" aria-disabled="true">Check your date</span></p></div><div class="cta__col"><h2>Prefer to talk?</h2><p>Call 03 9741 3100 or visit us at 63 Railway Avenue, Werribee.</p></div></div>
+    <p class="eyebrow">How to book</p>
+    <h2>Four steps to your date</h2>
+    <div class="steps">
+      <div class="step"><h3>Enquire</h3><p>Send your date, occasion and guest numbers, or call us.</p></div>
+      <div class="step"><h3>Hold</h3><p>We hold your date for 7 days.</p></div>
+      <div class="step"><h3>Confirm</h3><p>Return the booking form with your deposit to lock it in.</p></div>
+      <div class="step"><h3>Plan</h3><p>Finalise menu, drinks, styling and timings with our team.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="wrap">
+    <div class="cta"><div class="cta__col"><h2>Check your date</h2><p>Tell us a little about your celebration and we'll come back with options.</p><ul class="fields"><li>Date</li><li>Occasion</li><li>Number of guests</li><li>Name &amp; phone</li></ul><p style="margin-top:22px"><span class="btn btn--light" role="button" aria-disabled="true">Start your enquiry</span></p></div><div class="cta__col"><h2>Prefer to talk?</h2><p>Call 03 9741 3100, email nursery@gardenfeast.com.au or visit us at 63 Railway Avenue, Werribee.</p></div></div>
   </div>
 </section>
 </main>

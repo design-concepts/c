@@ -135,10 +135,29 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
 /* Clients */
 .clients{padding:46px 0;border-bottom:1px solid var(--line)}
 .clients__label{text-align:center;text-transform:uppercase;letter-spacing:.16em;font-size:.78rem;font-weight:600;color:var(--ink-soft);margin-bottom:26px}
-.logos{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:22px 46px}
-.logo{height:46px;display:flex;align-items:center}
-.logo img{max-height:46px;max-width:170px;width:auto;filter:grayscale(1) contrast(1.1);opacity:.75}
-.logo span{font-weight:600;font-size:1.02rem;color:#666;letter-spacing:.02em;white-space:nowrap}
+.logos{overflow:hidden;position:relative}
+.logos__track{display:flex;flex-wrap:nowrap;align-items:center;justify-content:space-between;gap:28px}
+.logos__track .dup{display:none}
+.logo{flex:0 1 auto;min-width:0;height:48px;display:flex;align-items:center;justify-content:center}
+.logo img{height:36px;width:auto;max-width:100%;object-fit:contain;filter:grayscale(1);mix-blend-mode:multiply;opacity:.72;transition:opacity .2s,filter .2s}
+.logo img.inv{filter:brightness(0);opacity:.6}
+.logo img:hover{opacity:1;filter:none}
+.logo img.inv:hover{filter:brightness(0);opacity:.85}
+.logo span{font-weight:600;font-size:1rem;color:#666;white-space:nowrap}
+@media (max-width:1000px){
+  .logo{flex:0 0 auto}
+  .logo img{max-width:160px}
+  .logos{-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+  .logos__track{justify-content:flex-start;width:max-content;animation:marq 32s linear infinite}
+  .logos__track .dup{display:flex}
+  .logo{margin-right:0}
+}
+@keyframes marq{from{transform:translateX(0)}to{transform:translateX(calc(-50% - 22px))}}
+@media (prefers-reduced-motion:reduce){.logos__track{animation:none}}
+
+/* ISO seal in stats band */
+.stat--iso b{display:flex;align-items:center;gap:12px}
+.stat--iso svg{width:46px;height:46px;flex:0 0 auto}
 
 /* Services */
 .split-head{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:end;margin-bottom:48px}
@@ -274,23 +293,31 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
     <div class="stat"><b>1993</b><span>Building the ACT since</span></div>
     <div class="stat"><b>70+</b><span>Full-time staff</span></div>
     <div class="stat"><b>7&ndash;30t</b><span>Excavators in our own fleet</span></div>
-    <div class="stat"><b>ISO 9001</b><span>Based quality system, certified since 2002</span></div>
+    <div class="stat stat--iso"><b><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#111" d="M24 2l4.6 3.4 5.7-.4 2.2 5.3 5.1 2.6-.9 5.6 3 4.9-3 4.9.9 5.6-5.1 2.6-2.2 5.3-5.7-.4L24 46l-4.6-3.4-5.7.4-2.2-5.3-5.1-2.6.9-5.6-3-4.9 3-4.9-.9-5.6 5.1-2.6 2.2-5.3 5.7.4z"/><circle cx="24" cy="24" r="13.5" fill="none" stroke="#C2A303" stroke-width="2"/><path d="M17.5 24.5l4.5 4.5 8.5-9" fill="none" stroke="#C2A303" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>ISO 9001</b><span>Based quality system, certified since 2002</span></div>
   </div>
 </div>
 
 <div class="clients">
   <div class="wrap">
     <p class="clients__label">Projects and plant hire for</p>
-    <div class="logos">
-      <div class="logo"><span>Infrastructure Canberra</span></div>
-      <div class="logo"><img src="https://www.suburbanland.act.gov.au/images/default-source/logos/20230518-actgov-sla-logo-master-suite_black-inline.svg?sfvrsn=c12b4c81_3" alt="Suburban Land Agency" onerror="this.outerHTML='<span>Suburban Land Agency</span>'"></div>
-      <div class="logo"><span>Icon Water</span></div>
-      <div class="logo"><span>Essential Energy</span></div>
-      <div class="logo"><img src="https://www.qprc.nsw.gov.au/files/assets/public/templateimages/print-header.png" alt="Queanbeyan-Palerang Regional Council" onerror="this.outerHTML='<span>Queanbeyan-Palerang Regional Council</span>'"></div>
-      <div class="logo"><span>Australian National University</span></div>
-      <div class="logo"><img src="https://www.radford.act.edu.au/wp-content/uploads/2026/07/Radford-Logo_Rev-scaled-e1783918963833.png" alt="Radford College" onerror="this.outerHTML='<span>Radford College</span>'"></div>
-      <div class="logo"><span>Manteena</span></div>
-    </div>
+    <div class="logos"><div class="logos__track">
+      <div class="logo"><img src="https://www.act.gov.au/__data/assets/file/0016/2222602/act-govt-black-horizontal.svg" alt="Infrastructure Canberra, ACT Government" width="150" height="40" loading="lazy" onerror="this.outerHTML='&lt;span&gt;Infrastructure Canberra, ACT Government&lt;/span&gt;'"></div>
+      <div class="logo"><img src="https://www.suburbanland.act.gov.au/images/default-source/logos/20230518-actgov-sla-logo-master-suite_black-inline.svg?sfvrsn=c12b4c81_3" alt="Suburban Land Agency" width="170" height="40" loading="lazy" onerror="this.outerHTML='&lt;span&gt;Suburban Land Agency&lt;/span&gt;'"></div>
+      <div class="logo"><img src="https://upload.wikimedia.org/wikipedia/en/7/75/Icon_Water_Logo.png" alt="Icon Water" width="110" height="40" loading="lazy" onerror="this.outerHTML='&lt;span&gt;Icon Water&lt;/span&gt;'"></div>
+      <div class="logo"><img src="https://www.essentialenergy.com.au/-/media/Project/EssentialEnergy/shared/logo.svg?h=80&amp;iar=0&amp;w=157&amp;rev=925606df76504085aff1409a92286cf5&amp;hash=D6C3FD15E19E68C6E18B41E553560CAF" alt="Essential Energy" width="130" height="40" loading="lazy" onerror="this.outerHTML='&lt;span&gt;Essential Energy&lt;/span&gt;'"></div>
+      <div class="logo"><img src="https://profile.id.com.au/Assets/profile/queanbeyan-palerang/images/608-logo.png" alt="Queanbeyan-Palerang Regional Council" width="130" height="40" loading="lazy" onerror="this.outerHTML='&lt;span&gt;Queanbeyan-Palerang Regional Council&lt;/span&gt;'"></div>
+      <div class="logo"><img src="https://logotyp.us/file/anu-au.svg" alt="Australian National University" width="130" height="40" loading="lazy" onerror="this.outerHTML='&lt;span&gt;Australian National University&lt;/span&gt;'"></div>
+      <div class="logo"><img src="https://www.radford.act.edu.au/wp-content/uploads/2026/09/Radford-Logo_RGB-scaled.png" alt="Radford College" width="130" height="40" loading="lazy" onerror="this.outerHTML='&lt;span&gt;Radford College&lt;/span&gt;'"></div>
+      <div class="logo"><img class="inv" src="https://manteena.com.au/wp-content/uploads/2024/10/Manteena-Website-Logo-White-1.svg" alt="Manteena" width="140" height="40" loading="lazy" onerror="this.outerHTML='&lt;span&gt;Manteena&lt;/span&gt;'"></div>
+      <div class="logo dup" aria-hidden="true"><img src="https://www.act.gov.au/__data/assets/file/0016/2222602/act-govt-black-horizontal.svg" alt="" width="150" height="40" loading="lazy" onerror="this.outerHTML='&lt;span&gt;Infrastructure Canberra, ACT Government&lt;/span&gt;'"></div>
+      <div class="logo dup" aria-hidden="true"><img src="https://www.suburbanland.act.gov.au/images/default-source/logos/20230518-actgov-sla-logo-master-suite_black-inline.svg?sfvrsn=c12b4c81_3" alt="" width="170" height="40" loading="lazy" onerror="this.outerHTML='&lt;span&gt;Suburban Land Agency&lt;/span&gt;'"></div>
+      <div class="logo dup" aria-hidden="true"><img src="https://upload.wikimedia.org/wikipedia/en/7/75/Icon_Water_Logo.png" alt="" width="110" height="40" loading="lazy" onerror="this.outerHTML='&lt;span&gt;Icon Water&lt;/span&gt;'"></div>
+      <div class="logo dup" aria-hidden="true"><img src="https://www.essentialenergy.com.au/-/media/Project/EssentialEnergy/shared/logo.svg?h=80&amp;iar=0&amp;w=157&amp;rev=925606df76504085aff1409a92286cf5&amp;hash=D6C3FD15E19E68C6E18B41E553560CAF" alt="" width="130" height="40" loading="lazy" onerror="this.outerHTML='&lt;span&gt;Essential Energy&lt;/span&gt;'"></div>
+      <div class="logo dup" aria-hidden="true"><img src="https://profile.id.com.au/Assets/profile/queanbeyan-palerang/images/608-logo.png" alt="" width="130" height="40" loading="lazy" onerror="this.outerHTML='&lt;span&gt;Queanbeyan-Palerang Regional Council&lt;/span&gt;'"></div>
+      <div class="logo dup" aria-hidden="true"><img src="https://logotyp.us/file/anu-au.svg" alt="" width="130" height="40" loading="lazy" onerror="this.outerHTML='&lt;span&gt;Australian National University&lt;/span&gt;'"></div>
+      <div class="logo dup" aria-hidden="true"><img src="https://www.radford.act.edu.au/wp-content/uploads/2026/09/Radford-Logo_RGB-scaled.png" alt="" width="130" height="40" loading="lazy" onerror="this.outerHTML='&lt;span&gt;Radford College&lt;/span&gt;'"></div>
+      <div class="logo dup" aria-hidden="true"><img class="inv" src="https://manteena.com.au/wp-content/uploads/2024/10/Manteena-Website-Logo-White-1.svg" alt="" width="140" height="40" loading="lazy" onerror="this.outerHTML='&lt;span&gt;Manteena&lt;/span&gt;'"></div>
+    </div></div>
   </div>
 </div>
 

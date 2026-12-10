@@ -107,16 +107,16 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
 .trust li small{display:block;color:rgba(255,255,255,.7);font-weight:400;font-size:.78rem}
 
 /* Services */
-.svc{display:grid;gap:24px;grid-template-columns:repeat(4,1fr)}
-@media(max-width:1020px){.svc{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:560px){.svc{grid-template-columns:1fr}}
+.svc{display:grid;gap:30px;grid-template-columns:repeat(2,1fr)}
+@media(max-width:760px){.svc{grid-template-columns:1fr}}
 .svc__card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
 .svc__card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(12,36,112,.12)}
-.svc__img{aspect-ratio:16/10;background:linear-gradient(135deg,#10339e,#518ff5);position:relative;overflow:hidden}
+.svc__img{aspect-ratio:16/8;background:linear-gradient(135deg,#10339e,#518ff5);position:relative;overflow:hidden}
 .svc__img img{width:100%;height:100%;object-fit:cover}
-.svc__tag{position:absolute;left:14px;top:14px;background:rgba(255,255,255,.95);color:var(--brand);font-size:.72rem;font-weight:600;text-transform:uppercase;letter-spacing:.08em;padding:5px 10px;border-radius:999px}
-.svc__body{padding:22px 22px 26px}
-.svc__body p{font-size:.93rem;margin:0}
+.svc__tag{position:absolute;left:18px;top:18px;background:rgba(255,255,255,.96);color:var(--brand);font-size:.8rem;font-weight:600;text-transform:uppercase;letter-spacing:.08em;padding:7px 14px;border-radius:999px}
+.svc__body{padding:30px 32px 34px}
+.svc__body h3{font-size:1.5rem;margin-bottom:.4em}
+.svc__body p{font-size:1.06rem;line-height:1.65;margin:0;color:#3d4866}
 .chips{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:34px}
 .chips span{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 16px;font-size:.88rem;font-weight:500;color:var(--ink)}
 .chips span b{color:var(--gold-dark)}
@@ -149,8 +149,9 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
 .team{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
 @media(max-width:860px){.team{grid-template-columns:1fr;max-width:420px;margin:0 auto}}
 .person{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;text-align:center}
-.person__img{background:linear-gradient(160deg,#e9eefb,#cfdaf6);height:300px;display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
-.person__img img{height:100%;width:auto;object-fit:contain}
+.person__img{background:linear-gradient(160deg,#eef2fb,#d6e0f7);height:380px;display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
+.person__img img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.person__img img.native{width:auto;height:auto;max-height:200px;object-fit:contain;align-self:center;border-radius:12px;box-shadow:0 10px 30px rgba(12,36,112,.15)}
 .person__img .init{display:none;font-size:3rem;font-weight:700;color:var(--brand);align-self:center}
 .person__img.noimg img{display:none}.person__img.noimg .init{display:block}
 .person__body{padding:22px 22px 26px}
@@ -232,7 +233,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
     <div class="rating">
       <svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>
       <span class="rating__stars" aria-hidden="true">★★★★★</span>
-      <span>Rated 5.0 on Google</span>
+      <a href="https://maps.app.goo.gl/YLFZvw31E1S8MtB26" target="_blank" rel="noopener" style="color:#fff">Rated 5.0 on Google</a>
     </div>
   </div>
   <div class="trust" aria-label="Awards">
@@ -291,7 +292,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
       <h2>What Perth buyers say</h2>
     </div>
     <div class="proof__top">
-      <span class="gbadge"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg><span class="stars" aria-hidden="true">★★★★★</span> Rated 5.0 on Google</span>
+      <span class="gbadge"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg><span class="stars" aria-hidden="true">★★★★★</span> <a href="https://maps.app.goo.gl/YLFZvw31E1S8MtB26" target="_blank" rel="noopener" style="color:var(--ink)">Rated 5.0 on Google</a></span>
     </div>
     <div class="quotes">
       <blockquote class="quote">
@@ -334,7 +335,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
     </div>
     <div class="team">
       <article class="person">
-        <div class="person__img"><img src="https://propertywizards.com.au/wp-content/uploads/2024/12/Trevor-Dunkley-233x300-1-e1754460436250.png" alt="Trevor Dunkley" loading="lazy" onerror="this.parentNode.classList.add('noimg')"><span class="init">TD</span></div>
+        <div class="person__img"><img src="https://imagecdn.reiwa.com.au/realtor-c/60832.png?maxwidth=720&amp;maxheight=900&amp;quality=90" data-fallback="https://propertywizards.com.au/wp-content/uploads/2024/12/Trevor-Dunkley-233x300-1-e1754460436250.png" alt="Trevor Dunkley" loading="lazy" onerror="pwImg(this)"><span class="init">TD</span></div>
         <div class="person__body">
           <h3>Trevor Dunkley</h3>
           <p class="role">Director and Senior Buyer's Agent</p>
@@ -342,7 +343,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
         </div>
       </article>
       <article class="person">
-        <div class="person__img"><img src="https://propertywizards.com.au/wp-content/uploads/2024/12/Liz-Sterzel-236x300-1-e1754460547883.png" alt="Liz Sterzel" loading="lazy" onerror="this.parentNode.classList.add('noimg')"><span class="init">LS</span></div>
+        <div class="person__img"><img src="https://imagecdn.reiwa.com.au/realtor-c/60833.png?maxwidth=720&amp;maxheight=900&amp;quality=90" data-fallback="https://propertywizards.com.au/wp-content/uploads/2024/12/Liz-Sterzel-236x300-1-e1754460547883.png" alt="Liz Sterzel" loading="lazy" onerror="pwImg(this)"><span class="init">LS</span></div>
         <div class="person__body">
           <h3>Liz Sterzel</h3>
           <p class="role">Director and Senior Property Strategist</p>
@@ -350,7 +351,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
         </div>
       </article>
       <article class="person">
-        <div class="person__img"><img src="https://propertywizards.com.au/wp-content/uploads/2026/09/Mikki-Wells-166x193-1.png" alt="Michaela (Mikki) Wells" loading="lazy" onerror="this.parentNode.classList.add('noimg')"><span class="init">MW</span></div>
+        <div class="person__img"><img src="https://imagecdn.reiwa.com.au/realtor-c/563589.png?maxwidth=720&amp;maxheight=900&amp;quality=90" data-fallback="https://propertywizards.com.au/wp-content/uploads/2026/09/Mikki-Wells-166x193-1.png" alt="Michaela (Mikki) Wells" loading="lazy" onerror="pwImg(this)"><span class="init">MW</span></div>
         <div class="person__body">
           <h3>Michaela (Mikki) Wells</h3>
           <p class="role">Senior Buyer's Agent, REIWA Accredited</p>
@@ -370,17 +371,17 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
         <h2>Talk to a buyer's agent before your next inspection</h2>
         <p>Tell us what you're looking for. We'll explain how we'd find it and how we'd negotiate it.</p>
         <div class="cta__meta">
-          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>121 Churchill Avenue, Subiaco WA 6008<small>Mon to Fri, 9am to 5pm</small></span></div>
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>121 Churchill Avenue, Subiaco WA 6008<small>Mon to Fri, 9am to 5pm · <a href="https://maps.app.goo.gl/YLFZvw31E1S8MtB26" target="_blank" rel="noopener" style="color:var(--gold)">View our Google Business Profile ★ 5.0</a></small></span></div>
           <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span>(08) 9381 7450<small>International: +61 8 9381 7450</small></span></div>
           <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>info@propertywizards.com.au</span></div>
         </div>
         <div class="cta__btns">
           <span class="btn btn--gold" role="button" tabindex="0">Book a buying strategy call</span>
-          <span class="btn btn--ghost" role="button" tabindex="0">Get directions</span>
+          <a class="btn btn--ghost" style="cursor:pointer" href="https://www.google.com/maps/dir/?api=1&amp;destination=Property%20Wizards%20Buyer%27s%20Agents%2C%20121%20Churchill%20Ave%2C%20Subiaco%20WA%206008&amp;destination_place_id=ChIJ97CFUzylMioRZweguhLLVDM" target="_blank" rel="noopener">Get directions</a>
         </div>
       </div>
       <div class="cta__map">
-        <iframe title="Map: Property Wizards, 121 Churchill Avenue, Subiaco" loading="lazy" src="https://maps.google.com/maps?q=121%20Churchill%20Ave%2C%20Subiaco%20WA%206008&amp;z=15&amp;output=embed"></iframe>
+        <iframe title="Map: Property Wizards, 121 Churchill Avenue, Subiaco" loading="lazy" src="https://maps.google.com/maps?q=Property%20Wizards%20Buyer%27s%20Agents%2C%20121%20Churchill%20Ave%2C%20Subiaco%20WA%206008&amp;z=16&amp;output=embed"></iframe>
       </div>
     </div>
   </div>
@@ -412,6 +413,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
 </footer>
 
 <script>
+function pwImg(i){var f=i.getAttribute('data-fallback');if(f&&i.src!==f){i.removeAttribute('data-fallback');i.classList.add('native');i.src=f;}else{i.parentNode.classList.add('noimg');}}
 (function(){
   var b=document.getElementById('burger'), n=document.getElementById('nav');
   b.addEventListener('click',function(){

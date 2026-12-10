@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Food & Beverage Insurance and Risk Specialists | Victual</title>
+<meta name="description" content="Specialist insurance and risk advice for Australian food and beverage businesses. Product recall cover, brewery and winery insurance, safety and risk consulting.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2363a696'/%3E%3Cpath d='M17 18h8l7 20 7-20h8L36 46h-8z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"InsuranceAgency","name":"Victual","legalName":"RAI Commercial Pty Ltd","url":"https://www.victual.com.au/","telephone":"1300 732 255","email":"enquiries@victual.com.au","slogan":"Creating value for the Food and Beverage industry via innovative risk and insurance solutions.","address":{"@type":"PostalAddress","streetAddress":"Level 10, 100 Arthur Street","addressLocality":"North Sydney","addressRegion":"NSW","postalCode":"2060","addressCountry":"AU"},"openingHours":"Mo-Fr 08:30-18:00","areaServed":"AU","founder":[{"@type":"Person","name":"Peter McGee","jobTitle":"Director"},{"@type":"Person","name":"David Goodall","jobTitle":"Director"}],"knowsAbout":["Food and beverage insurance","Product recall insurance","Brewery insurance","Winery insurance","Risk management","Workplace health and safety"]},
+{"@type":"Service","name":"Victual Recall","serviceType":"Product recall management and insurance","provider":{"@type":"InsuranceAgency","name":"Victual"}},
+{"@type":"Service","name":"BrewSafe","serviceType":"Risk and safety for independent brewers","provider":{"@type":"InsuranceAgency","name":"Victual"}},
+{"@type":"Service","name":"HotWorks","serviceType":"Hot work safety training for food and beverage","provider":{"@type":"InsuranceAgency","name":"Victual"}}
+]}
+</script>
+<style>
+:root{--teal:#63a696;--teal-d:#3f7d6e;--teal-l:#e8f3f0;--ink:#0f2421;--ink-2:#1a3531;--text:#26302e;--muted:#5d6b68;--line:#dfe7e5;--bg:#f7faf9;--cream:#f4efe6;--r:14px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'PT Sans',system-ui,sans-serif;color:var(--text);background:#fff;line-height:1.6;font-size:17px}
+h1,h2,h3,h4{font-family:'Montserrat',sans-serif;line-height:1.15;color:var(--ink);letter-spacing:-.01em}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.eyebrow{font-family:'Montserrat';font-weight:700;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal-d)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:'Montserrat';font-weight:700;font-size:15px;padding:15px 26px;border-radius:999px;border:2px solid transparent;cursor:pointer;transition:.2s;text-decoration:none;white-space:nowrap}
+.btn--primary{background:var(--teal);color:#fff}
+.btn--primary:hover{background:var(--teal-d)}
+.btn--ghost{border-color:rgba(255,255,255,.5);color:#fff}
+.btn--ghost:hover{background:rgba(255,255,255,.1)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #f5c96a;outline-offset:3px}
+
+/* header */
+.hdr{position:fixed;inset:0 0 auto 0;z-index:50;transition:.25s}
+.hdr.scrolled{background:rgba(15,36,33,.96);backdrop-filter:blur(8px);box-shadow:0 4px 20px rgba(0,0,0,.15)}
+.hdr__in{display:flex;align-items:center;justify-content:space-between;height:84px}
+.logo img{height:40px;width:auto}
+.logo .wm{display:none;font-family:'Montserrat';font-weight:800;color:#fff;font-size:26px;letter-spacing:.02em}
+.nav{display:flex;align-items:center;gap:34px}
+.nav__list{display:flex;gap:30px;list-style:none;align-items:center}
+.nav__list>li{position:relative}
+.nav__link,.nav__trigger{font-family:'Montserrat';font-weight:600;font-size:15px;color:#fff;text-decoration:none;background:none;border:0;cursor:pointer;display:flex;align-items:center;gap:6px;padding:10px 0}
+.nav__link:hover,.nav__trigger:hover{color:#bfe3d9}
+.nav__trigger svg{transition:.2s}
+.dd{position:absolute;top:100%;left:-20px;background:#fff;border-radius:12px;box-shadow:0 18px 50px rgba(0,0,0,.18);padding:10px;min-width:280px;list-style:none;opacity:0;visibility:hidden;transform:translateY(8px);transition:.2s}
+.has-dd:hover .dd,.has-dd.open .dd,.has-dd:focus-within .dd{opacity:1;visibility:visible;transform:none}
+.has-dd:hover .nav__trigger svg,.has-dd.open .nav__trigger svg{transform:rotate(180deg)}
+.dd a{display:block;padding:11px 14px;border-radius:8px;color:var(--ink);font-family:'Montserrat';font-weight:600;font-size:14.5px;text-decoration:none;cursor:pointer}
+.dd a:hover{background:var(--teal-l);color:var(--teal-d)}
+.burger{display:none;background:none;border:0;color:#fff;cursor:pointer;padding:8px}
+.mnav{display:none}
+
+/* hero */
+.hero{position:relative;min-height:92vh;display:flex;align-items:center;color:#fff;background:var(--ink);overflow:hidden}
+.hero__bg{position:absolute;inset:0;background:url('https://www.victual.com.au/wp-content/uploads/2017/03/slider-image-1.jpg') center/cover no-repeat}
+.hero__bg::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(15,36,33,.96) 0%,rgba(15,36,33,.88) 45%,rgba(15,36,33,.55) 100%)}
+.hero__in{position:relative;padding:150px 24px 90px;max-width:1200px;margin:0 auto;width:100%}
+.hero .eyebrow{color:#9fd4c5}
+.hero h1{color:#fff;font-size:clamp(36px,5.2vw,64px);font-weight:800;max-width:860px;margin:18px 0 22px}
+.hero h1 em{font-style:normal;color:var(--teal)}
+.hero p.lead{font-size:clamp(18px,1.6vw,21px);max-width:640px;color:#d7e5e1}
+.hero__cta{display:flex;gap:14px;flex-wrap:wrap;margin:34px 0 46px}
+.trust{display:flex;flex-wrap:wrap;gap:12px 30px;padding-top:28px;border-top:1px solid rgba(255,255,255,.15);max-width:900px}
+.trust span{display:flex;align-items:center;gap:9px;font-size:15px;color:#cfe0db}
+.trust svg{flex:none;color:var(--teal)}
+
+/* sections */
+section{padding:100px 0}
+.sec-head{max-width:720px;margin-bottom:54px}
+.sec-head h2{font-size:clamp(30px,3.4vw,44px);margin:12px 0 16px;font-weight:800}
+.sec-head p{color:var(--muted);font-size:18.5px}
+
+/* solutions */
+.solutions{background:var(--bg)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:34px;transition:.25s;position:relative;overflow:hidden}
+.card:hover{transform:translateY(-4px);box-shadow:0 20px 40px rgba(15,36,33,.08);border-color:#c6dcd6}
+.card--feature{grid-row:span 2;background:var(--ink);color:#d7e5e1;border:0;display:flex;flex-direction:column}
+.card--feature h3{color:#fff}
+.card--feature .tag{align-self:flex-start;background:rgba(99,166,150,.2);color:#9fd4c5}
+.ico{width:54px;height:54px;border-radius:14px;background:var(--teal-l);color:var(--teal-d);display:grid;place-items:center;margin-bottom:20px}
+.card--feature .ico{background:var(--teal);color:#fff}
+.card h3{font-size:22px;margin-bottom:10px}
+.card p{color:var(--muted)}
+.card--feature p{color:#bcd0cb}
+.tag{display:inline-block;font-size:12px;font-family:'Montserrat';font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--teal-l);color:var(--teal-d);padding:5px 11px;border-radius:999px;margin-bottom:16px}
+.pillars{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:26px 0}
+.pillars div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:14px 16px}
+.pillars b{display:block;color:#fff;font-family:'Montserrat';font-size:15px;margin-bottom:2px}
+.pillars small{font-size:14px;color:#a9c1bb;line-height:1.4;display:block}
+.card--feature .shot{margin-top:auto;border-radius:10px;overflow:hidden;background:#fff;max-height:210px}
+.card--feature .shot img{width:100%;object-fit:cover;object-position:top}
+.more{display:inline-flex;gap:8px;align-items:center;margin-top:18px;font-family:'Montserrat';font-weight:700;font-size:14.5px;color:var(--teal-d);cursor:pointer}
+.card--feature .more{color:#9fd4c5}
+.partner{display:flex;align-items:center;gap:10px;margin-top:16px;font-size:14px;color:var(--muted)}
+.partner img{height:26px;width:auto}
+
+/* approach */
+.approach{background:#fff}
+.ap{display:grid;grid-template-columns:1.05fr 1fr;gap:70px;align-items:center}
+.steps{list-style:none;counter-reset:s;display:grid;gap:16px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:56px 1fr;gap:18px;padding:22px;border:1px solid var(--line);border-radius:var(--r);background:#fff}
+.steps li::before{content:counter(s,decimal-leading-zero);font-family:'Montserrat';font-weight:800;font-size:22px;color:var(--teal);background:var(--teal-l);border-radius:12px;display:grid;place-items:center;height:56px}
+.steps h3{font-size:18px;margin-bottom:4px}
+.steps p{color:var(--muted);font-size:16px}
+.ap__panel{background:var(--ink);border-radius:20px;padding:44px;color:#d7e5e1;position:relative;overflow:hidden}
+.ap__panel::before{content:"";position:absolute;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(99,166,150,.35),transparent 70%);top:-120px;right:-120px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:26px;position:relative}
+.stat b{display:block;font-family:'Montserrat';font-weight:800;font-size:54px;color:#fff;line-height:1}
+.stat b span{color:var(--teal)}
+.stat small{display:block;margin-top:8px;font-size:15px;color:#a9c1bb;line-height:1.4}
+.cats{display:flex;flex-wrap:wrap;gap:8px;margin-top:32px;position:relative}
+.cats span{border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:7px 14px;font-size:14px;color:#fff}
+.ap__panel blockquote{position:relative;margin-top:34px;padding-top:28px;border-top:1px solid rgba(255,255,255,.12);font-family:'Montserrat';font-weight:600;font-size:19px;color:#fff;line-height:1.4}
+
+/* team / credibility */
+.cred{background:var(--cream)}
+.cred__grid{display:grid;grid-template-columns:1fr 1fr 1.1fr;gap:24px}
+.person{background:#fff;border-radius:var(--r);padding:30px;display:flex;flex-direction:column}
+.person img{width:110px;height:110px;border-radius:50%;object-fit:cover;filter:grayscale(1);margin-bottom:18px;border:4px solid var(--teal-l)}
+.person .ph{width:110px;height:110px;border-radius:50%;background:var(--teal-l);color:var(--teal-d);font-family:'Montserrat';font-weight:800;font-size:34px;display:none;place-items:center;margin-bottom:18px}
+.person h3{font-size:21px}
+.person .role{color:var(--teal-d);font-family:'Montserrat';font-weight:700;font-size:13.5px;letter-spacing:.04em;margin:4px 0 12px}
+.person p{color:var(--muted);font-size:16px}
+.creds{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:18px}
+.creds span{font-size:12.5px;font-family:'Montserrat';font-weight:700;background:var(--bg);border:1px solid var(--line);padding:4px 10px;border-radius:6px;color:var(--ink-2)}
+.proofs{display:grid;gap:16px}
+.proof{background:var(--ink);color:#d7e5e1;border-radius:var(--r);padding:24px;display:grid;grid-template-columns:76px 1fr;gap:18px;align-items:center}
+.proof img{width:76px;height:auto;border-radius:4px}
+.proof .pi{width:64px;height:64px;border-radius:14px;background:var(--teal);color:#fff;display:grid;place-items:center}
+.proof b{display:block;color:#fff;font-family:'Montserrat';font-size:16px;margin-bottom:3px}
+.proof small{font-size:14.5px;color:#a9c1bb;line-height:1.45;display:block}
+
+/* cta */
+.cta{background:var(--teal);color:#fff;padding:90px 0}
+.cta__in{display:grid;grid-template-columns:1.3fr 1fr;gap:50px;align-items:center}
+.cta h2{color:#fff;font-size:clamp(30px,3.4vw,44px);font-weight:800;margin-bottom:14px}
+.cta p{font-size:19px;color:#eaf5f2}
+.cta__box{background:var(--ink);border-radius:20px;padding:36px}
+.cta__box .btn{width:100%;justify-content:center}
+.cta__box .btn--ghost{margin-top:12px}
+.cta__line{display:flex;gap:12px;align-items:center;margin-top:22px;color:#cfe0db;font-size:15.5px}
+.cta__line svg{color:var(--teal);flex:none}
+
+/* footer */
+footer{background:#0a1917;color:#97aaa5;padding:70px 0 34px;font-size:15px}
+.ft{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;padding-bottom:44px;border-bottom:1px solid rgba(255,255,255,.08)}
+footer h4{color:#fff;font-size:14px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:16px}
+footer ul{list-style:none;display:grid;gap:9px}
+footer .logo img{height:36px;margin-bottom:18px}
+.legal{padding-top:26px;font-size:13.5px;line-height:1.6;display:grid;gap:10px}
+.disclosure{background:rgba(99,166,150,.12);border:1px solid rgba(99,166,150,.3);color:#cfe0db;padding:12px 16px;border-radius:8px}
+
+@media(max-width:1000px){
+ .nav__list,.nav>.btn{display:none}
+ .burger{display:block}
+ .mnav{position:fixed;inset:84px 0 0 0;background:var(--ink);padding:24px;z-index:49;overflow:auto}
+ .mnav.open{display:block}
+ .mnav a,.mnav summary{display:block;color:#fff;font-family:'Montserrat';font-weight:600;font-size:18px;padding:15px 0;border-bottom:1px solid rgba(255,255,255,.1);text-decoration:none;cursor:pointer;list-style:none}
+ .mnav details a{font-size:16px;padding-left:16px;color:#bfe3d9}
+ .mnav .btn{margin-top:24px;width:100%;justify-content:center;border:0}
+ .grid,.ap,.cred__grid,.cta__in{grid-template-columns:1fr}
+ .card--feature{grid-row:auto}
+ .ft{grid-template-columns:1fr 1fr}
+ .ap{gap:40px}
+}
+@media(max-width:560px){
+ body{font-size:16px}
+ section{padding:70px 0}
+ .hero__in{padding:120px 20px 60px}
+ .hero__cta .btn{width:100%;justify-content:center}
+ .pillars,.stats{grid-template-columns:1fr}
+ .card,.ap__panel{padding:26px}
+ .ft{grid-template-columns:1fr}
+ .stat b{font-size:44px}
+}
+</style>
+</head>
+<body>
+
+<header class="hdr" id="top">
+ <div class="wrap hdr__in">
+  <a class="logo" href="#top" aria-label="Victual home">
+   <img src="https://www.victual.com.au/wp-content/uploads/2017/03/logo-white.png" alt="Victual" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+   <span class="wm">VICTUAL</span>
+  </a>
+  <nav class="nav" aria-label="Main">
+   <ul class="nav__list">
+    <li class="has-dd">
+     <button class="nav__trigger" aria-expanded="false" aria-haspopup="true">Solutions
+      <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 4l4 4 4-4"/></svg></button>
+     <ul class="dd">
+      <li><a href="#solutions">Product recall insurance</a></li>
+      <li><a href="#solutions">Brewery insurance &amp; BrewSafe</a></li>
+      <li><a href="#solutions">Winery &amp; vineyard insurance</a></li>
+      <li><a href="#solutions">Risk &amp; safety consulting</a></li>
+      <li><a href="#solutions">HotWorks training</a></li>
+     </ul>
+    </li>
+    <li><a class="nav__link" href="#approach">Our approach</a></li>
+    <li><a class="nav__link" tabindex="0">Insights</a></li>
+    <li><a class="nav__link" href="#about">About</a></li>
+   </ul>
+   <a class="btn btn--primary" tabindex="0">Book a free consultation</a>
+  </nav>
+  <button class="burger" aria-label="Open menu" aria-expanded="false">
+   <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+  </button>
+ </div>
+</header>
+<div class="mnav" id="mnav">
+ <details><summary>Solutions</summary>
+  <a href="#solutions">Product recall insurance</a>
+  <a href="#solutions">Brewery insurance &amp; BrewSafe</a>
+  <a href="#solutions">Winery &amp; vineyard insurance</a>
+  <a href="#solutions">Risk &amp; safety consulting</a>
+  <a href="#solutions">HotWorks training</a>
+ </details>
+ <a href="#approach">Our approach</a>
+ <a tabindex="0">Insights</a>
+ <a href="#about">About</a>
+ <a class="btn btn--primary" tabindex="0">Book a free consultation</a>
+</div>
+
+<main>
+<section class="hero" aria-labelledby="h1">
+ <div class="hero__bg" aria-hidden="true"></div>
+ <div class="hero__in">
+  <span class="eyebrow">Food &amp; beverage risk and insurance specialists</span>
+  <h1 id="h1">Food and beverage insurance, built by people who <em>know your plant floor.</em></h1>
+  <p class="lead">Product recall, property, liability and safety advice for Australian brewers, winemakers and food producers. We are not generalists. We are specialists.</p>
+  <div class="hero__cta">
+   <a class="btn btn--primary" tabindex="0">Book a free consultation
+    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+   <a class="btn btn--ghost" tabindex="0">Take the Risk Maturity Survey</a>
+  </div>
+  <div class="trust">
+   <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg>55+ years combined experience</span>
+   <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg>Co-authors of the AFGC Product Recall Survey</span>
+   <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg>In partnership with Steadfast Group</span>
+  </div>
+ </div>
+</section>
+
+<section class="solutions" id="solutions" aria-labelledby="sol-h">
+ <div class="wrap">
+  <div class="sec-head">
+   <span class="eyebrow">What we protect</span>
+   <h2 id="sol-h">Cover and advice shaped around how food and drink actually gets made</h2>
+   <p>Off-the-shelf policies miss the risks unique to your operation. We start with your risks, then place insurance that covers no more or less than you need.</p>
+  </div>
+  <div class="grid">
+   <article class="card card--feature">
+    <span class="tag">Victual Recall</span>
+    <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+    <h3>Product recall insurance and response</h3>
+    <p>Your single-source recall management partner. An always-on program that gets your team ready, keeps them sharp, and backs them when it counts.</p>
+    <div class="pillars">
+     <div><b>We plan</b><small>Recall and crisis plan review and best practice education</small></div>
+     <div><b>We maintain</b><small>Annual mock recalls, plan reviews and an advice line</small></div>
+     <div><b>We respond</b><small>Hotline and triage with a panel of subject matter experts</small></div>
+     <div><b>We insure</b><small>Recall cover sized to your actual exposure</small></div>
+    </div>
+    <div class="shot"><img src="https://www.victual.com.au/wp-content/uploads/2021/09/Victual-Recall-Brochure-Picture.png" alt="Victual Recall program brochure" onerror="this.parentNode.style.display='none'"></div>
+   </article>
+   <article class="card">
+    <span class="tag">Breweries</span>
+    <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 8h10v11a2 2 0 01-2 2H8a2 2 0 01-2-2z"/><path d="M16 11h2a2 2 0 012 2v2a2 2 0 01-2 2h-2"/><path d="M7 8a3 3 0 015-2.5A3 3 0 0116 8"/></svg></div>
+    <h3>Brewery insurance and BrewSafe</h3>
+    <p>Risk and safety for independent brewers. BrewSafe is a safety management system built for brewing, delivered with the Independent Brewers Association.</p>
+    <span class="more">Explore brewery cover <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+   </article>
+   <article class="card">
+    <span class="tag">Wineries</span>
+    <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 2h8l-1 7a3 3 0 01-6 0z"/><path d="M12 12v8M8 22h8"/></svg></div>
+    <h3>Winery and vineyard insurance</h3>
+    <p>From the vineyard to bottling and distribution: stock, contamination, equipment breakdown, bushfire and storm interruption, WHS and compliance.</p>
+    <span class="more">Explore winery cover <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+   </article>
+   <article class="card">
+    <span class="tag">Risk &amp; safety</span>
+    <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div>
+    <h3>Risk, safety and claims consulting</h3>
+    <p>Business continuity, contracts and claims support, fire and risk engineering, governance and board reporting, and M&amp;A risk advice.</p>
+    <span class="more">See all services <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+   </article>
+   <article class="card">
+    <span class="tag">Training</span>
+    <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2c1 4 5 5 5 10a5 5 0 01-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-6 1-9z"/></svg></div>
+    <h3>HotWorks safety training</h3>
+    <p>A certified food and beverage hot work course covering hazard analysis, permits, site preparation and fire watch. On site or online.</p>
+    <div class="partner"><img src="https://www.victual.com.au/wp-content/uploads/2021/09/SiteTrain.png" alt="Sitetrain" onerror="this.style.display='none'"> Delivered with Sitetrain (RTO 41466)</div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="approach" id="approach" aria-labelledby="ap-h">
+ <div class="wrap">
+  <div class="ap">
+   <div>
+    <div class="sec-head" style="margin-bottom:34px">
+     <span class="eyebrow">Our approach</span>
+     <h2 id="ap-h">Risk first. Insurance second.</h2>
+     <p>Most brokers start with a policy. We start with your objectives, so the cover you buy is one part of a plan that actually lowers your risk.</p>
+    </div>
+    <ol class="steps">
+     <li><div><h3>Understand your objectives</h3><p>What you are building, and what could get in the way.</p></div></li>
+     <li><div><h3>Profile your risks</h3><p>We assess your business against our Food and Beverage Risk Library.</p></div></li>
+     <li><div><h3>Close the gaps</h3><p>Agree the control gaps and build a practical risk management plan.</p></div></li>
+     <li><div><h3>Insure what remains, then review</h3><p>Place the right cover, then benchmark and review regularly.</p></div></li>
+    </ol>
+   </div>
+   <div class="ap__panel">
+    <div class="stats">
+     <div class="stat"><b>75</b><small>risks in the Victual Food and Beverage Risk Library</small></div>
+     <div class="stat"><b>4</b><small>risk categories assessed for every client</small></div>
+     <div class="stat"><b>55<span>+</span></b><small>years of combined director experience in Australia and the UK</small></div>
+     <div class="stat"><b>1</b><small>sector. Food and beverage is all we do</small></div>
+    </div>
+    <div class="cats"><span>Food safety</span><span>Commercial</span><span>Operational</span><span>Financial</span></div>
+    <blockquote>"Creating value and opportunity by rethinking and better managing risk."</blockquote>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="cred" id="about" aria-labelledby="ab-h">
+ <div class="wrap">
+  <div class="sec-head">
+   <span class="eyebrow">Who you'll work with</span>
+   <h2 id="ab-h">Specialists you deal with directly</h2>
+   <p>Victual was founded by two risk and insurance specialists who work with food and beverage businesses every day.</p>
+  </div>
+  <div class="cred__grid">
+   <article class="person">
+    <img src="https://www.victual.com.au/wp-content/uploads/2013/09/Peter-McGee-BW.jpg" alt="Peter McGee, Director" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+    <span class="ph" aria-hidden="true">PM</span>
+    <h3>Peter McGee</h3>
+    <div class="role">CO-FOUNDER &amp; DIRECTOR</div>
+    <p>20 years in risk and insurance, pairing technical risk and fire engineering knowledge with commercial business skills.</p>
+    <div class="creds"><span>MBA</span><span>ME (Fire)</span><span>GDip (Ins)</span><span>BE (Env)</span></div>
+   </article>
+   <article class="person">
+    <img src="https://www.victual.com.au/wp-content/uploads/2013/09/David-Goodall-BW.jpg" alt="David Goodall, Director" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+    <span class="ph" aria-hidden="true">DG</span>
+    <h3>David Goodall</h3>
+    <div class="role">CO-FOUNDER &amp; DIRECTOR</div>
+    <p>20 years in risk and insurance, helping food and beverage companies create value by understanding and managing risk better.</p>
+    <div class="creds"><span>ANZIIF</span><span>CIP</span><span>AAICD</span></div>
+   </article>
+   <div class="proofs">
+    <div class="proof">
+     <div class="pi"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M8 14v3M12 10v7M16 7v10"/></svg></div>
+     <div><b>AFGC Product Recall Survey</b><small>Co-authored with the Australian Food and Grocery Council, surveying recall readiness across the industry.</small></div>
+    </div>
+    <div class="proof">
+     <div><img src="https://www.victual.com.au/wp-content/uploads/2017/03/Book-Cover-3d2-crop-1.png" alt="Unlocking profits through rethinking risk and insurance book cover" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="pi" style="display:none"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h12a4 4 0 014 4v12H8a4 4 0 01-4-4z"/><path d="M8 8h8M8 12h6"/></svg></div></div>
+     <div><b>Unlocking profits through rethinking risk and insurance</b><small>Our book on turning risk management into a commercial advantage.</small></div>
+    </div>
+    <div class="proof">
+     <div class="pi"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="10" r="2.5"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5M15 20c0-2 1.5-3.5 4-3.5"/></svg></div>
+     <div><b>In partnership with Steadfast Group</b><small>Steadfast took a controlling interest in 2026. Our sister agency @Risk Underwriting specialises in recall cover.</small></div>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="cta" aria-labelledby="cta-h">
+ <div class="wrap cta__in">
+  <div>
+   <h2 id="cta-h">How does your risk stack up?</h2>
+   <p>Book a free consultation with a food and beverage specialist. We'll review your current cover, flag the gaps, and show you where you may be paying for risk you could manage.</p>
+  </div>
+  <div class="cta__box">
+   <a class="btn btn--primary" tabindex="0">Book a free consultation</a>
+   <a class="btn btn--ghost" tabindex="0">Take the Risk Maturity Survey</a>
+   <div class="cta__line"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8 9.9a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg>1300 732 255</div>
+   <div class="cta__line"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6 7-12a7 7 0 00-14 0c0 6 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Level 10, 100 Arthur Street, North Sydney NSW 2060</div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="ft">
+   <div>
+    <span class="logo"><img src="https://www.victual.com.au/wp-content/uploads/2017/03/logo-white.png" alt="Victual" onerror="this.style.display='none'"></span>
+    <p>Creating value for the food and beverage industry via innovative risk and insurance solutions.</p>
+   </div>
+   <div><h4>Solutions</h4><ul><li>Product recall insurance</li><li>Brewery insurance</li><li>Winery insurance</li><li>Risk &amp; safety consulting</li><li>HotWorks training</li></ul></div>
+   <div><h4>Company</h4><ul><li>About us</li><li>Our approach</li><li>Insights</li><li>Risk Maturity Survey</li><li>Contact</li></ul></div>
+   <div><h4>Contact</h4><ul><li>1300 732 255</li><li>enquiries@victual.com.au</li><li>Level 10, 100 Arthur Street<br>North Sydney NSW 2060</li><li>Mon to Fri, 8:30am to 6pm</li></ul></div>
+  </div>
+  <div class="legal">
+   <p>RAI Commercial Pty Ltd trading as Victual is a Corporate Authorised Representative (No 1254696) of RAIGLIS Pty Ltd, AFSL 510066.</p>
+   <p class="disclosure">Homepage concept prepared by Wolf IQ for Victual Risk &amp; Insurance. Illustrative preview only. Not affiliated with or endorsed by Victual Risk &amp; Insurance.</p>
+  </div>
+ </div>
+</footer>
+
+<script>
+const hdr=document.querySelector('.hdr');
+const onS=()=>hdr.classList.toggle('scrolled',scrollY>30);onS();addEventListener('scroll',onS);
+document.querySelectorAll('.has-dd').forEach(li=>{
+ const t=li.querySelector('.nav__trigger');
+ t.addEventListener('click',e=>{e.stopPropagation();const o=li.classList.toggle('open');t.setAttribute('aria-expanded',o)});
+ li.addEventListener('keydown',e=>{if(e.key==='Escape'){li.classList.remove('open');t.setAttribute('aria-expanded','false');t.focus()}});
+});
+document.addEventListener('click',()=>document.querySelectorAll('.has-dd.open').forEach(l=>l.classList.remove('open')));
+const b=document.querySelector('.burger'),m=document.getElementById('mnav');
+b.addEventListener('click',()=>{const o=m.classList.toggle('open');b.setAttribute('aria-expanded',o);hdr.classList.add('scrolled')});
+m.querySelectorAll('a[href]').forEach(a=>a.addEventListener('click',()=>{m.classList.remove('open');b.setAttribute('aria-expanded','false')}));
+</script>
+</body>
+</html>

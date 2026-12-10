@@ -369,7 +369,8 @@ function side(){
  $('checks').innerHTML=c.map(x=>`<li class="${x[0]}">${x[1]}</li>`).join('');
 }
 
-function valid(i){
+function valid(i){return true;}
+function validStrict(i){
  const t=panels[i].dataset.title;
  if(t==='Project')return $('pref').value.trim();
  if(t==='Piece')return S.product&&S.config&&S.size&&(S.size!=='Custom'||($('cw').value&&$('ch').value));

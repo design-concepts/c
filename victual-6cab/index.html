@@ -179,6 +179,26 @@ footer .logo img{height:36px;margin-bottom:18px}
  .ft{grid-template-columns:1fr}
  .stat b{font-size:44px}
 }
+
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.grid4 .card{padding:30px;display:flex;flex-direction:column}
+.grid4 .card h3{font-size:21px}
+.grid4 .card p{font-size:16px;flex:1}
+.grid4 .card--feature{grid-row:auto;background:var(--ink)}
+.center{text-align:center;margin-left:auto;margin-right:auto}
+.steps4{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:28px;position:relative}
+.steps4::before{content:"";position:absolute;top:28px;left:12%;right:12%;height:2px;background:var(--line)}
+.steps4 li{text-align:center;position:relative}
+.num{display:grid;place-items:center;width:56px;height:56px;margin:0 auto 18px;border-radius:50%;background:var(--teal);color:#fff;font-family:'Montserrat';font-weight:800;font-size:18px;box-shadow:0 0 0 8px #fff}
+.steps4 h3{font-size:20px;margin-bottom:6px}
+.steps4 p{color:var(--muted);font-size:16px;max-width:240px;margin:0 auto}
+.team2{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:24px}
+.team2 .person{flex-direction:row;gap:28px;align-items:flex-start;padding:34px}
+.team2 .person img,.team2 .person .ph{width:140px;height:140px;flex:none;margin:0}
+.team2 .person .creds{margin-top:0;padding-top:14px}
+.proofs3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media(max-width:1000px){.grid4{grid-template-columns:1fr 1fr}.steps4{grid-template-columns:1fr 1fr;row-gap:40px}.steps4::before{display:none}.team2,.proofs3{grid-template-columns:1fr}}
+@media(max-width:560px){.grid4,.steps4{grid-template-columns:1fr}.team2 .person{flex-direction:column;padding:26px}.team2 .person img,.team2 .person .ph{width:110px;height:110px}}
 </style>
 </head>
 <body>
@@ -251,82 +271,29 @@ footer .logo img{height:36px;margin-bottom:18px}
  <div class="wrap">
   <div class="sec-head">
    <span class="eyebrow">What we protect</span>
-   <h2 id="sol-h">Cover and advice shaped around how food and drink actually gets made</h2>
-   <p>Off-the-shelf policies miss the risks unique to your operation. We start with your risks, then place insurance that covers no more or less than you need.</p>
+   <h2 id="sol-h">Specialist cover for food and drink businesses</h2>
   </div>
-  <div class="grid">
-   <article class="card card--feature">
-    <span class="tag">Victual Recall</span>
-    <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
-    <h3>Product recall insurance and response</h3>
-    <p>Your single-source recall management partner. An always-on program that gets your team ready, keeps them sharp, and backs them when it counts.</p>
-    <div class="pillars">
-     <div><b>We plan</b><small>Recall and crisis plan review and best practice education</small></div>
-     <div><b>We maintain</b><small>Annual mock recalls, plan reviews and an advice line</small></div>
-     <div><b>We respond</b><small>Hotline and triage with a panel of subject matter experts</small></div>
-     <div><b>We insure</b><small>Recall cover sized to your actual exposure</small></div>
-    </div>
-    <div class="shot"><img src="https://www.victual.com.au/wp-content/uploads/2021/09/Victual-Recall-Brochure-Picture.png" alt="Victual Recall program brochure" onerror="this.parentNode.style.display='none'"></div>
-   </article>
-   <article class="card">
-    <span class="tag">Breweries</span>
-    <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 8h10v11a2 2 0 01-2 2H8a2 2 0 01-2-2z"/><path d="M16 11h2a2 2 0 012 2v2a2 2 0 01-2 2h-2"/><path d="M7 8a3 3 0 015-2.5A3 3 0 0116 8"/></svg></div>
-    <h3>Brewery insurance and BrewSafe</h3>
-    <p>Risk and safety for independent brewers. BrewSafe is a safety management system built for brewing, delivered with the Independent Brewers Association.</p>
-    <span class="more">Explore brewery cover <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
-   </article>
-   <article class="card">
-    <span class="tag">Wineries</span>
-    <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 2h8l-1 7a3 3 0 01-6 0z"/><path d="M12 12v8M8 22h8"/></svg></div>
-    <h3>Winery and vineyard insurance</h3>
-    <p>From the vineyard to bottling and distribution: stock, contamination, equipment breakdown, bushfire and storm interruption, WHS and compliance.</p>
-    <span class="more">Explore winery cover <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
-   </article>
-   <article class="card">
-    <span class="tag">Risk &amp; safety</span>
-    <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div>
-    <h3>Risk, safety and claims consulting</h3>
-    <p>Business continuity, contracts and claims support, fire and risk engineering, governance and board reporting, and M&amp;A risk advice.</p>
-    <span class="more">See all services <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
-   </article>
-   <article class="card">
-    <span class="tag">Training</span>
-    <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2c1 4 5 5 5 10a5 5 0 01-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-6 1-9z"/></svg></div>
-    <h3>HotWorks safety training</h3>
-    <p>A certified food and beverage hot work course covering hazard analysis, permits, site preparation and fire watch. On site or online.</p>
-    <div class="partner"><img src="https://www.victual.com.au/wp-content/uploads/2021/09/SiteTrain.png" alt="Sitetrain" onerror="this.style.display='none'"> Delivered with Sitetrain (RTO 41466)</div>
-   </article>
+  <div class="grid4">
+   <article class="card card--feature"><div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Product recall</h3><p>Plan, practise, respond and insure. One partner for the whole recall.</p><span class="more">Learn more <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></article>
+   <article class="card"><div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 8h10v11a2 2 0 01-2 2H8a2 2 0 01-2-2z"/><path d="M16 11h2a2 2 0 012 2v2a2 2 0 01-2 2h-2"/><path d="M7 8a3 3 0 015-2.5A3 3 0 0116 8"/></svg></div><h3>Breweries</h3><p>Brewery cover plus BrewSafe, built with the Independent Brewers Association.</p><span class="more">Learn more <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></article>
+   <article class="card"><div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 2h8l-1 7a3 3 0 01-6 0z"/><path d="M12 12v8M8 22h8"/></svg></div><h3>Wineries</h3><p>From vineyard to bottling: stock, contamination, bushfire and storm.</p><span class="more">Learn more <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></article>
+   <article class="card"><div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div><h3>Risk &amp; safety</h3><p>Safety systems, HotWorks training, claims and continuity advice.</p><span class="more">Learn more <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></article>
   </div>
  </div>
 </section>
 
 <section class="approach" id="approach" aria-labelledby="ap-h">
  <div class="wrap">
-  <div class="ap">
-   <div>
-    <div class="sec-head" style="margin-bottom:34px">
-     <span class="eyebrow">Our approach</span>
-     <h2 id="ap-h">Risk first. Insurance second.</h2>
-     <p>Most brokers start with a policy. We start with your objectives, so the cover you buy is one part of a plan that actually lowers your risk.</p>
-    </div>
-    <ol class="steps">
-     <li><div><h3>Understand your objectives</h3><p>What you are building, and what could get in the way.</p></div></li>
-     <li><div><h3>Profile your risks</h3><p>We assess your business against our Food and Beverage Risk Library.</p></div></li>
-     <li><div><h3>Close the gaps</h3><p>Agree the control gaps and build a practical risk management plan.</p></div></li>
-     <li><div><h3>Insure what remains, then review</h3><p>Place the right cover, then benchmark and review regularly.</p></div></li>
-    </ol>
-   </div>
-   <div class="ap__panel">
-    <div class="stats">
-     <div class="stat"><b>75</b><small>risks in the Victual Food and Beverage Risk Library</small></div>
-     <div class="stat"><b>4</b><small>risk categories assessed for every client</small></div>
-     <div class="stat"><b>55<span>+</span></b><small>years of combined director experience in Australia and the UK</small></div>
-     <div class="stat"><b>1</b><small>sector. Food and beverage is all we do</small></div>
-    </div>
-    <div class="cats"><span>Food safety</span><span>Commercial</span><span>Operational</span><span>Financial</span></div>
-    <blockquote>"Creating value and opportunity by rethinking and better managing risk."</blockquote>
-   </div>
+  <div class="sec-head center">
+   <span class="eyebrow">Our approach</span>
+   <h2 id="ap-h">Risk first. Insurance second.</h2>
   </div>
+  <ol class="steps4">
+   <li><span class="num">01</span><h3>Understand</h3><p>Your objectives and operations.</p></li>
+   <li><span class="num">02</span><h3>Profile</h3><p>Your risks against our 75-risk food and beverage library.</p></li>
+   <li><span class="num">03</span><h3>Improve</h3><p>Close the gaps with a practical plan.</p></li>
+   <li><span class="num">04</span><h3>Insure</h3><p>Cover what remains, then review each year.</p></li>
+  </ol>
  </div>
 </section>
 
@@ -337,24 +304,25 @@ footer .logo img{height:36px;margin-bottom:18px}
    <h2 id="ab-h">Specialists you deal with directly</h2>
    <p>Victual was founded by two risk and insurance specialists who work with food and beverage businesses every day.</p>
   </div>
-  <div class="cred__grid">
+  <div class="team2">
    <article class="person">
     <img src="https://www.victual.com.au/wp-content/uploads/2013/09/Peter-McGee-BW.jpg" alt="Peter McGee, Director" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
     <span class="ph" aria-hidden="true">PM</span>
-    <h3>Peter McGee</h3>
+    <div><h3>Peter McGee</h3>
     <div class="role">CO-FOUNDER &amp; DIRECTOR</div>
     <p>20 years in risk and insurance, pairing technical risk and fire engineering knowledge with commercial business skills.</p>
-    <div class="creds"><span>MBA</span><span>ME (Fire)</span><span>GDip (Ins)</span><span>BE (Env)</span></div>
+    <div class="creds"><span>MBA</span><span>ME (Fire)</span><span>GDip (Ins)</span><span>BE (Env)</span></div></div>
    </article>
    <article class="person">
     <img src="https://www.victual.com.au/wp-content/uploads/2013/09/David-Goodall-BW.jpg" alt="David Goodall, Director" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
     <span class="ph" aria-hidden="true">DG</span>
-    <h3>David Goodall</h3>
+    <div><h3>David Goodall</h3>
     <div class="role">CO-FOUNDER &amp; DIRECTOR</div>
     <p>20 years in risk and insurance, helping food and beverage companies create value by understanding and managing risk better.</p>
-    <div class="creds"><span>ANZIIF</span><span>CIP</span><span>AAICD</span></div>
+    <div class="creds"><span>ANZIIF</span><span>CIP</span><span>AAICD</span></div></div>
    </article>
-   <div class="proofs">
+  </div>
+  <div class="proofs3">
     <div class="proof">
      <div class="pi"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M8 14v3M12 10v7M16 7v10"/></svg></div>
      <div><b>AFGC Product Recall Survey</b><small>Co-authored with the Australian Food and Grocery Council, surveying recall readiness across the industry.</small></div>
@@ -367,7 +335,6 @@ footer .logo img{height:36px;margin-bottom:18px}
      <div class="pi"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="10" r="2.5"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5M15 20c0-2 1.5-3.5 4-3.5"/></svg></div>
      <div><b>In partnership with Steadfast Group</b><small>Steadfast took a controlling interest in 2026. Our sister agency @Risk Underwriting specialises in recall cover.</small></div>
     </div>
-   </div>
   </div>
  </div>
 </section>

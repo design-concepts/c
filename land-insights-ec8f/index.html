@@ -34,7 +34,6 @@
   ]}
 }
 </script>
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
 <style>
 :root{
   --teal:#297870;--teal-dk:#1d5a54;--teal-xdk:#123c38;--teal-lt:#3cb1a5;
@@ -184,21 +183,6 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
 .team p{margin:0 0 0 12px;font-size:.92rem}
 @media(max-width:900px){.why{grid-template-columns:1fr}}
 
-/* Project map */
-.map-wrap{margin-top:56px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
-.map-head{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding:22px 26px;border-bottom:1px solid var(--line)}
-.map-head h3{margin:0;font-size:1.25rem}
-.map-head p{margin:2px 0 0;font-size:.92rem}
-.chips{display:flex;gap:8px;flex-wrap:wrap}
-.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;font:inherit;font-size:.85rem;font-weight:600;color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;gap:7px}
-.chip i{width:10px;height:10px;border-radius:50%;display:inline-block}
-.chip[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
-#map{height:520px;background:#e8eef0}
-.leaflet-popup-content{font-family:var(--font);margin:14px 16px}
-.pop strong{display:block;color:var(--ink);font-size:.98rem;line-height:1.3;margin-bottom:4px}
-.pop span{color:var(--ink-soft);font-size:.85rem}
-.pop em{display:inline-block;font-style:normal;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--teal);margin-bottom:6px}
-@media(max-width:700px){#map{height:420px}}
 /* Team */
 .team-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:20px;margin-top:64px}
 .tm{text-align:left}
@@ -360,22 +344,6 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
       </div>
     </div>
 
-    <div class="map-wrap">
-      <div class="map-head">
-        <div><h3>Projects across Western Australia</h3><p>From the Kimberley to the south coast. Select a pin to see the project.</p></div>
-        <div class="chips" id="chips" role="group" aria-label="Filter projects by service">
-          <button class="chip" aria-pressed="true" data-cat="all">All</button>
-          <button class="chip" aria-pressed="false" data-cat="renewables"><i style="background:#d97d29"></i>Renewables</button>
-          <button class="chip" aria-pressed="false" data-cat="coastal"><i style="background:#2b8cbe"></i>Coastal</button>
-          <button class="chip" aria-pressed="false" data-cat="extractive"><i style="background:#8c6d46"></i>Extractive</button>
-          <button class="chip" aria-pressed="false" data-cat="localgov"><i style="background:#297870"></i>Local government</button>
-          <button class="chip" aria-pressed="false" data-cat="rezoning"><i style="background:#455560"></i>Rezoning</button>
-          <button class="chip" aria-pressed="false" data-cat="licensing"><i style="background:#7a9a3a"></i>Licensing</button>
-          <button class="chip" aria-pressed="false" data-cat="gis"><i style="background:#3cb1a5"></i>Mapping &amp; GIS</button>
-        </div>
-      </div>
-      <div id="map" role="region" aria-label="Map of Land Insights projects"></div>
-    </div>
   </div>
 </section>
 
@@ -457,33 +425,6 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
   items.forEach(function(it){var t=it.querySelector('.nav__trigger');t.addEventListener('click',function(e){e.stopPropagation();var o=it.getAttribute('data-open')==='true';closeAll();it.setAttribute('data-open',String(!o));t.setAttribute('aria-expanded',String(!o));});});
   document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll();});
   document.addEventListener('click',function(e){if(!n.contains(e.target))closeAll();});
-})();
-</script>
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
-<script>
-(function(){
-  if(!window.L)return;
-  var P=[[-24.87535, 113.63212, "coastal", "Carnarvon and Coral Bay Coastal Hazard Risk Management and Adaptation Plan", "Babbage Island WA, Australia"], [-31.55034, 118.22269, "renewables", "Ngaangk Boodja Battery & Solar Farm", "C6XF+V3 Nangeenan WA, Australia"], [-17.96143, 122.23585, "localgov", "Shire of Broome State of the Environment 2025", "Broome WA, Australia"], [-31.76224, 116.02717, "extractive", "Upper Swan clay quarry approvals secure 10-year extraction licence", "3 Apple St, Upper Swan WA 6069, Australia"], [-32.93101, 117.17815, "renewables", "Narrogin Solar and Battery Hybrid Project", "Narrogin WA, Australia"], [-35.0211, 117.27028, "coastal", "Denmark Coastal Reserves Management Plan", "Lights Beach, Western Australia, Australia"], [-17.96921, 122.23681, "coastal", "Town Beach Foreshore Management Plan", "Town Beach, Robinson Street, Broome WA, Australia"], [-31.55, 116.46382, "rezoning", "Toodyay Housing Scheme Amendment and Subdivision Concept", "Toodyay WA, Australia"], [-20.73823, 116.84347, "localgov", "Gap Ridge Solid Waste Depot – Change of Use Approval", "Karratha WA, Australia"], [-15.77835, 128.7439, "localgov", "Kununurra Gravel and Landfill Access – Scoping Study for SWEK", "Kununurra WA, Australia"], [-32.38945, 117.83114, "renewables", "Corrigin Meteorological Mast Approval | Wind Monitoring WA", "Shire of Corrigin, WA, Australia"], [-31.48438, 118.27553, "renewables", "Merredin Battery Energy Storage System (BESS) Development Approval", "Merredin WA, Australia"], [-33.58174, 120.04707, "localgov", "Ravensthorpe and Hopetoun Town Centre Revitalisation Study", "Ravensthorpe WA, Australia"], [-31.47041, 116.05262, "gis", "Austral Bricks Drone Survey Data and Quarry Monitoring", "G3H3+R2 Chittering WA, Australia"], [-31.27657, 115.44093, "gis", "Gingin Coastal Drone Monitoring for Erosion Management", "8 Turner St, Seabird WA 6042, Australia"], [-31.99791, 115.76199, "gis", "Cottesloe Town Centre GIS mapping", "26 Napoleon St, Cottesloe WA 6011, Australia"], [-32.02513, 116.07271, "rezoning", "Masonmill Café Planning Approvals in Kalamunda", "40 Masonmill Rd, Carmel WA 6076, Australia"], [-31.93242, 115.93121, "rezoning", "Ascot Inn Redevelopment Approvals – Swan River Hotel Planning", "Second Floor, 1 Epsom Ave, Ascot WA 6104, Australia"], [-31.93097, 115.91089, "rezoning", "Bayswater Riverside Subdivision Planning – 25-Lot Approval", "73 Stone St, Bayswater WA 6053, Australia"], [-33.6836, 117.55821, "rezoning", "Katanning Structure Plans – Residential and Industrial Precincts", "8H85+H7 Katanning WA, Australia"], [-31.77193, 115.9978, "rezoning", "Aveley Rezoning and Environmental Study for Urban Land", "6XHX+64 Aveley WA, Australia"], [-31.54539, 118.23813, "renewables", "Merredin Solar Farm: 100MW Renewable Energy Approvals in WA's Wheatbelt", "F63Q+R7 Merredin WA, Australia"], [-34.73445, 117.93361, "licensing", "CM Farms outdoor piggery environmental management", "7W8M+6C Narrikup WA, Australia"], [-32.494, 115.83773, "licensing", "CM Farms piggery Nambeelup compliance support", "GR4Q+C3 Nambeelup WA, Australia"], [-31.28795, 115.60677, "licensing", "CM Farms groundwater monitoring compliance", "95 Telephone Rd, Neergabby WA 6503, Australia"], [-31.77193, 115.9978, "licensing", "Aveley groundwater monitoring", "6XHX+64 Aveley WA, Australia"], [-31.75784, 116.04, "licensing", "Austral Bricks Water Monitoring Ellenbrook", "62RR+V2 Upper Swan WA, Australia"], [-35.02926, 117.33069, "coastal", "Ocean Beach and Peaceful Bay CHRMAP", "X8CJ+77 Ocean Beach WA, Australia"], [-33.84918, 121.90187, "coastal", "Esperance Coastal Management Plan", "2 Jetty Rd, Chadwick WA 6450, Australia"], [-25.93226, 113.54284, "coastal", "Gascoyne Local Government Coastal Planning Study", "149 Knight Terrace, Denham WA 6537, Australia"], [-28.19062, 114.24943, "coastal", "Shire of Northampton Coastal Management Strategy", "35 Port St, Gregory WA 6535, Australia"], [-29.2557, 114.9211, "coastal", "Shire of Irwin Coastal Management Plan", "PWVC+PC Dongara WA, Australia"], [-24.88204, 113.63901, "localgov", "Babbage & Whitlock Islands Structure Plan", "4J9Q+5J Babbage Island WA, Australia"], [-30.3044, 115.04052, "localgov", "Land Rationalisation Strategy", "49 State Route 60, Jurien Bay WA 6516, Australia"], [-33.64627, 115.34589, "localgov", "Future Busselton - Planning Scenarios for Busselton & Dunsborough", "Esplanade Hotel, 30-38 Marine Terrace, Busselton WA 6280, Australia"], [-33.58173, 120.04673, "localgov", "Shire of Ravensthorpe Local Planning Strategy", "68 Morgans St, Ravensthorpe WA 6346, Australia"], [-32.2941, 115.98694, "localgov", "Shire of Serpentine-Jarrahdale Rural Land Strategy", "38 Paterson St, Mundijong WA 6123, Australia"], [-32.78044, 115.83126, "extractive", "Austral Bricks Coolup Clay Quarry", "6R9J+RG West Coolup WA, Australia"], [-31.58356, 116.01997, "extractive", "Midland Brick Muchea Clay Quarry", "C289+HX Muchea WA, Australia"], [-31.77637, 116.0309, "extractive", "Midland Brick Upper Swan (Hallatts) Clay Quarry", "62FJ+F9 Upper Swan WA, Australia"], [-31.60075, 116.32567, "extractive", "Austral Bricks Morangup Clay Quarry", "98XG+P7 Morangup WA, Australia"]];
-  var C={renewables:'#d97d29',coastal:'#2b8cbe',extractive:'#8c6d46',localgov:'#297870',rezoning:'#455560',licensing:'#7a9a3a',gis:'#3cb1a5'};
-  var N={renewables:'Renewables',coastal:'Coastal management',extractive:'Extractive industry',localgov:'Local government',rezoning:'Rezoning & subdivision',licensing:'Licensing & compliance',gis:'Mapping & GIS'};
-  var map=L.map('map',{scrollWheelZoom:false,zoomControl:true}).setView([-26.5,121],5);
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png',{attribution:'&copy; OpenStreetMap contributors &copy; CARTO',subdomains:'abcd',maxZoom:18}).addTo(map);
-  var layers=[];
-  function esc(t){var d=document.createElement('div');d.textContent=t;return d.innerHTML;}
-  P.forEach(function(p){
-    var m=L.circleMarker([p[0],p[1]],{radius:8,color:'#fff',weight:2,fillColor:C[p[2]]||'#297870',fillOpacity:.95});
-    m.bindPopup('<div class="pop"><em>'+esc(N[p[2]]||'')+'</em><strong>'+esc(p[3])+'</strong><span>'+esc(p[4])+'</span></div>');
-    m._cat=p[2];m.addTo(map);layers.push(m);
-  });
-  var b=L.featureGroup(layers).getBounds();map.fitBounds(b,{padding:[30,30]});
-  document.getElementById('chips').addEventListener('click',function(e){
-    var c=e.target.closest('.chip');if(!c)return;
-    var cat=c.getAttribute('data-cat');
-    this.querySelectorAll('.chip').forEach(function(x){x.setAttribute('aria-pressed',String(x===c));});
-    var vis=[];
-    layers.forEach(function(m){var on=cat==='all'||m._cat===cat;if(on){m.addTo(map);vis.push(m);}else{map.removeLayer(m);}});
-    if(vis.length)map.fitBounds(L.featureGroup(vis).getBounds(),{padding:[40,40],maxZoom:8});
-  });
 })();
 </script>
 </body>

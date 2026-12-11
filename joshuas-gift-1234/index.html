@@ -32,7 +32,7 @@
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth}
 html,body{overflow-x:clip}
-body{margin:0;font-family:var(--font);color:var(--ink);background:var(--surface);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{margin:0;font-family:var(--font);color:var(--ink);background:var(--surface);line-height:1.65;-webkit-font-smoothing:antialiased}
 img{max-width:100%;height:auto;display:block}
 h1,h2,h3{font-family:var(--font-display);line-height:1.1;margin:0 0 .45em;font-weight:600;letter-spacing:-0.01em}
 h1{font-size:clamp(2.4rem,5.6vw,4.3rem)}
@@ -64,7 +64,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--heart);outline-offs
 @keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.25)}30%{transform:scale(1)}45%{transform:scale(1.18)}}
 
 /* Header */
-.hdr{position:sticky;top:0;z-index:100;background:rgba(255,250,243,.86);backdrop-filter:blur(10px);transition:box-shadow .3s,background .3s}
+.hdr{position:sticky;position:-webkit-sticky;top:0;z-index:100;background:rgba(255,250,243,.86);backdrop-filter:blur(10px);transition:box-shadow .3s,background .3s}
 .hdr.is-scrolled{box-shadow:0 6px 24px -14px rgba(22,33,63,.35);background:rgba(255,250,243,.96)}
 .hdr__in{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:82px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--navy)}

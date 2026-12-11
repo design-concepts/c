@@ -366,6 +366,11 @@ blockquote span{color:var(--heart)}
 .pg[data-page="impact"] .pban__bear{bottom:auto;top:70px}
 @media(max-width:600px){.pban__bear{display:none}}
 
+a.btn{cursor:pointer;text-decoration:none}
+.chips li{padding:0;transition:transform .3s var(--ease),border-color .3s,box-shadow .3s}
+.chips a{display:block;padding:7px 14px;color:var(--navy);text-decoration:none}
+.chips li:hover{transform:translateY(-3px);border-color:var(--blue);box-shadow:0 10px 20px -12px rgba(22,33,63,.45)}
+.way{display:block;color:#fff;text-decoration:none;cursor:pointer}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
   .hero [data-in],.pg [data-in],.js .reveal{opacity:1!important;transform:none!important}
@@ -418,7 +423,7 @@ blockquote span{color:var(--heart)}
           <li><a href="#donate">Donate</a></li>
         </ul>
       </div>
-      <span class="btn btn--primary" role="button" aria-disabled="true"><span class="heart" aria-hidden="true">&#9829;</span> Donate</span>
+      <a class="btn btn--primary" href="#donate"><span class="heart" aria-hidden="true">&#9829;</span> Donate</a>
     </nav>
   </div>
 </header>
@@ -435,11 +440,11 @@ blockquote span{color:var(--heart)}
         <h1 data-in style="animation-delay:.18s">No family should navigate autism <span class="hl">alone<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 14 C 50 4, 120 4, 197 12" stroke="#ab1a2d" stroke-width="5" fill="none" stroke-linecap="round"/></svg></span>.</h1>
         <p class="lede" data-in style="animation-delay:.32s">Joshua's Gift supports families of people with autism and intellectual and developmental disabilities (IDD) through community, resources, education, advocacy and direct support.</p>
         <div class="hero__cta" data-in style="animation-delay:.46s">
-          <span class="btn btn--blue" role="button" aria-disabled="true">Find support for your family</span>
-          <span class="btn btn--ghost" role="button" aria-disabled="true">Ways to give</span>
+          <a class="btn btn--blue" href="#programs">Find support for your family</a>
+          <a class="btn btn--ghost" href="#donate">Ways to give</a>
         </div>
         <ul class="chips" data-in style="animation-delay:.6s" aria-label="What we offer">
-          <li>Social Outings</li><li>Code Joshua</li><li>Financial Support</li><li>Drives</li>
+          <li><a href="#programs">Social Outings</a></li><li><a href="#code-joshua">Code Joshua</a></li><li><a href="#programs">Financial Support</a></li><li><a href="#programs">Drives</a></li>
         </ul>
       </div>
       <div class="hero__art" data-in style="animation-delay:.3s">
@@ -506,7 +511,7 @@ blockquote span{color:var(--heart)}
         <ul class="responders" aria-label="Who is trained">
           <li>Police</li><li>Firefighters</li><li>Paramedics &amp; EMTs</li><li>Health care workers</li>
         </ul>
-        <span class="btn btn--primary" role="button" aria-disabled="true">Register your family</span><br><a class="more" href="#code-joshua">Learn how Code Joshua works</a>
+        <a class="btn btn--primary" href="#code-joshua">Register your family</a><br><a class="more" href="#code-joshua">Learn how Code Joshua works</a>
       </div>
       <ol class="steps">
         <li class="step reveal" data-d="1"><h3>Families register</h3><p>Families and individuals voluntarily add their details to a secure database.</p></li>
@@ -539,15 +544,15 @@ blockquote span{color:var(--heart)}
           <h2>Be part of the Joshua's Gift community</h2>
           <p>Every outing, drive and Code Joshua training is powered by friends and supporters like you.</p>
           <div class="hero__cta">
-            <span class="btn btn--primary" role="button" aria-disabled="true"><span class="heart" aria-hidden="true">&#9829;</span> Donate</span>
-            <span class="btn btn--ghost" role="button" aria-disabled="true">Contact us</span>
+            <a class="btn btn--primary" href="#donate"><span class="heart" aria-hidden="true">&#9829;</span> Donate</a>
+            <a class="btn btn--ghost" href="#contact">Contact us</a>
           </div>
           <div class="news" aria-label="Newsletter sign up preview"><span>Your email address</span><span class="btn btn--blue" role="button" aria-disabled="true">Stay in the loop</span></div>
         </div>
         <div class="ways">
-          <div class="way" data-d="1"><b>Annual Gala</b><small>Join us at our signature fundraising night.</small></div>
-          <div class="way" data-d="2"><b>Support a drive</b><small>Back-to-school and holiday toy drives.</small></div>
-          <div class="way" data-d="3"><b>Partner with Code Joshua</b><small>Trainings for police, fire and EMS teams.</small></div>
+          <a class="way" href="#gala-2026"><b>Annual Gala</b><small>Join us at our signature fundraising night.</small></a>
+          <a class="way" href="#programs"><b>Support a drive</b><small>Back-to-school and holiday toy drives.</small></a>
+          <a class="way" href="#partners"><b>Partner with Code Joshua</b><small>Trainings for police, fire and EMS teams.</small></a>
         </div>
       </div>
     </div>

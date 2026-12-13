@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Building Cost Estimator Perth | West Coast Estimating</title>
+<meta name="description" content="Independent building cost estimates, quantity take-offs and builder quote checks for new homes, extensions and renovations across Perth and WA. Rated 5.0 on Google.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23E1251B'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' fill='white' text-anchor='middle'%3EWCE%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--red:#E1251B;--red-d:#B81C14;--ink:#15181D;--ink-2:#2A2F37;--soft:#5B636E;--line:#E3E5E8;--bg:#F6F5F2;--white:#fff;
+--r:14px;--shadow:0 18px 40px -18px rgba(21,24,29,.35)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--white);line-height:1.6;font-size:17px}
+h1,h2,h3,h4{font-family:Archivo,Inter,sans-serif;line-height:1.12;letter-spacing:-.015em;margin:0 0 .5em}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.eyebrow{font-family:Archivo,sans-serif;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--red);font-weight:700;margin:0 0 14px;display:flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:22px;height:2px;background:var(--red)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:1rem;padding:15px 26px;border-radius:999px;background:var(--red);color:#fff;cursor:default;border:2px solid var(--red);transition:background .2s}
+.btn:hover{background:var(--red-d);border-color:var(--red-d)}
+.btn--ghost{background:transparent;border-color:rgba(255,255,255,.55);color:#fff}
+.btn--ghost:hover{background:rgba(255,255,255,.1);border-color:#fff}
+.btn--dark{background:var(--ink);border-color:var(--ink)}
+:focus-visible{outline:3px solid #FFB000;outline-offset:3px;border-radius:6px}
+/* header */
+.hdr{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hdr__in{display:flex;align-items:center;justify-content:space-between;height:78px;gap:20px}
+.logo{display:flex;align-items:center;text-decoration:none}
+.logo img{height:46px;width:auto}
+.logo__txt{display:none;font-family:Archivo,sans-serif;font-weight:800;font-size:1.15rem}
+.logo__txt b{color:var(--red)}
+.nav{display:flex;align-items:center;gap:30px}
+.nav__list{display:flex;gap:28px;list-style:none;margin:0;padding:0;align-items:center}
+.nav__list>li>a,.nav__trigger{text-decoration:none;font-weight:500;font-size:.97rem;color:var(--ink);background:none;border:0;padding:8px 0;font-family:inherit;cursor:pointer;display:flex;align-items:center;gap:7px}
+.nav__list>li>a:hover,.nav__trigger:hover{color:var(--red)}
+.nav__trigger::after{content:"";width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .2s}
+.nav__item{position:relative}
+.nav__drop{position:absolute;top:100%;left:-18px;min-width:270px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);padding:10px;list-style:none;margin:8px 0 0;opacity:0;visibility:hidden;transform:translateY(6px);transition:.18s}
+.nav__item:hover .nav__drop,.nav__item:focus-within .nav__drop,.nav__item[data-open="true"] .nav__drop{opacity:1;visibility:visible;transform:none}
+.nav__item:hover .nav__trigger::after,.nav__item[data-open="true"] .nav__trigger::after{transform:rotate(225deg)}
+.nav__drop a{display:block;padding:10px 14px;border-radius:8px;text-decoration:none;font-size:.95rem}
+.nav__drop a:hover,.nav__drop a:focus{background:var(--bg);color:var(--red)}
+.nav__drop a.new::after{content:"New page";margin-left:8px;font-size:.68rem;background:var(--red);color:#fff;padding:2px 7px;border-radius:99px;vertical-align:2px}
+.hdr__cta{display:flex;align-items:center;gap:18px}
+.hdr__phone{font-weight:600;text-decoration:none;font-size:.95rem;white-space:nowrap}
+.hdr__phone span{color:var(--red)}
+.hdr .btn{padding:12px 20px;font-size:.95rem}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer;padding:10px}
+.burger span{display:block;height:2px;background:var(--ink);margin:6px 0;transition:.2s}
+@media(max-width:1020px){
+ .burger{display:block}.hdr__phone{display:none}.hdr__cta>.btn{display:none}
+ .nav{position:fixed;inset:78px 0 0 0;background:#fff;flex-direction:column;align-items:stretch;padding:20px 24px;gap:0;transform:translateX(100%);transition:transform .25s;overflow:auto}
+ .nav[data-open="true"]{transform:none}
+ .nav__list{flex-direction:column;align-items:stretch;gap:0}
+ .nav__list>li>a,.nav__trigger{width:100%;justify-content:space-between;padding:16px 0;border-bottom:1px solid var(--line);font-size:1.05rem}
+ .nav__drop{position:static;box-shadow:none;border:0;opacity:1;visibility:visible;transform:none;display:none;padding:4px 0 10px;margin:0}
+ .nav__item[data-open="true"] .nav__drop{display:block}
+ .nav__item:hover .nav__drop{display:none}.nav__item[data-open="true"]:hover .nav__drop{display:block}
+ .nav .btn{margin-top:22px;justify-content:center}
+}
+@media(min-width:1021px){.nav .btn--mob{display:none}}
+/* hero */
+.hero{position:relative;color:#fff;background:#0f1218;overflow:hidden}
+.hero__bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,18,24,.35) 0%,rgba(15,18,24,.55) 55%,rgba(15,18,24,.92) 100%)}
+.hero__in{position:relative;z-index:2;text-align:center;padding:120px 0 70px;max-width:920px;margin:0 auto}
+.hero .eyebrow{justify-content:center;color:#ff6b62}.hero .eyebrow::before{background:#ff6b62}
+.hero h1{font-size:clamp(2.3rem,5.4vw,4.1rem);font-weight:800;margin-bottom:22px}
+.hero h1 em{font-style:normal;color:#ff6b62}
+.hero__lede{font-size:clamp(1.05rem,1.6vw,1.25rem);color:#E7E9EC;max-width:720px;margin:0 auto 34px}
+.hero__ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.rating{display:inline-flex;align-items:center;gap:10px;margin-top:26px;font-size:.95rem;color:#E7E9EC;text-decoration:none;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);padding:8px 16px;border-radius:99px}
+.rating .stars{color:#FFB000;letter-spacing:2px}
+.trust{position:relative;z-index:2;border-top:1px solid rgba(255,255,255,.14)}
+.trust ul{list-style:none;margin:0 auto;padding:22px 24px;display:flex;justify-content:center;gap:14px 38px;flex-wrap:wrap;max-width:1200px;font-size:.93rem;color:#D5D9DE}
+.trust li{display:flex;align-items:center;gap:9px;white-space:nowrap}
+.trust li::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--red);transform:rotate(45deg)}
+/* sections */
+section{padding:96px 0}
+.sec-head{max-width:760px;margin-bottom:48px}
+.sec-head h2{font-size:clamp(1.9rem,3.4vw,2.7rem);font-weight:800}
+.sec-head p{color:var(--soft);font-size:1.1rem;margin:0}
+.center{text-align:center;margin-left:auto;margin-right:auto}.center .eyebrow{justify-content:center}
+/* services */
+.svc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+.svc{position:relative;border-radius:var(--r);overflow:hidden;background:var(--ink);color:#fff;min-height:330px;display:flex;flex-direction:column;justify-content:flex-end;text-decoration:none;box-shadow:var(--shadow)}
+.svc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.svc:hover img{transform:scale(1.04)}
+.svc::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,18,24,0) 20%,rgba(15,18,24,.9) 100%)}
+.svc__body{position:relative;z-index:2;padding:30px}
+.svc h3{font-size:1.55rem;margin-bottom:8px}
+.svc p{margin:0 0 14px;color:#DCE0E5;font-size:.98rem;max-width:480px}
+.svc .more{font-weight:600;color:#ff8a83;font-size:.95rem}
+.svc-row{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:26px}
+.mini{background:var(--bg);border-radius:var(--r);padding:30px;border:1px solid var(--line);position:relative}
+.mini .ico{width:50px;height:50px;border-radius:12px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;margin-bottom:18px;color:var(--red)}
+.mini h3{font-size:1.25rem}
+.mini p{color:var(--soft);margin:0;font-size:.97rem}
+.tag{position:absolute;top:22px;right:22px;font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--red);color:#fff;padding:4px 9px;border-radius:99px}
+/* audiences */
+.aud{background:var(--ink);color:#fff}
+.aud .sec-head p{color:#B9C0C9}
+.aud-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.aud-card{background:var(--ink-2);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;border:1px solid rgba(255,255,255,.08)}
+.aud-card img{height:230px;object-fit:cover;width:100%}
+.aud-card__b{padding:32px}
+.aud-card h3{font-size:1.6rem}
+.aud-card ul{list-style:none;padding:0;margin:18px 0 24px}
+.aud-card li{padding:10px 0 10px 30px;border-bottom:1px solid rgba(255,255,255,.08);position:relative;color:#DCE0E5}
+.aud-card li::before{content:"";position:absolute;left:4px;top:18px;width:12px;height:7px;border-left:2px solid #ff6b62;border-bottom:2px solid #ff6b62;transform:rotate(-45deg)}
+.aud-card blockquote{margin:auto 0 0;padding:20px 22px;background:rgba(255,255,255,.05);border-left:3px solid var(--red);border-radius:0 10px 10px 0;font-size:.97rem;color:#E7E9EC}
+.aud-card cite{display:block;margin-top:10px;font-style:normal;font-size:.85rem;color:#9AA3AE}
+/* reviews */
+.rev-top{display:flex;align-items:flex-end;justify-content:space-between;gap:30px;flex-wrap:wrap;margin-bottom:44px}
+.gbadge{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:16px 22px;text-decoration:none;box-shadow:0 8px 24px -16px rgba(0,0,0,.3)}
+.gbadge__score{font-family:Archivo,sans-serif;font-size:2.4rem;font-weight:800;line-height:1}
+.gbadge .stars{color:#FFB000;font-size:1.1rem;letter-spacing:2px}
+.gbadge small{display:block;color:var(--soft);font-size:.85rem}
+.rev-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.rev{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:30px;display:flex;flex-direction:column}
+.rev .stars{color:#FFB000;letter-spacing:2px;margin-bottom:12px}
+.rev p{margin:0 0 20px;font-size:1.04rem}
+.rev footer{margin-top:auto;display:flex;align-items:center;gap:12px;font-size:.92rem}
+.av{width:42px;height:42px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:700;font-family:Archivo,sans-serif}
+.rev footer b{display:block}.rev footer span{color:var(--soft)}
+/* process + cta */
+.cta{background:var(--bg)}
+.cta-box{display:grid;grid-template-columns:1.05fr 1fr;gap:50px;align-items:center}
+.steps{list-style:none;padding:0;margin:28px 0 34px;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:52px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.steps li::before{content:counter(s,decimal-leading-zero);font-family:Archivo,sans-serif;font-weight:800;color:var(--red);font-size:1.4rem}
+.steps b{display:block;font-size:1.08rem}.steps span{color:var(--soft);font-size:.97rem}
+.cta-card{background:var(--ink);color:#fff;border-radius:20px;padding:42px;box-shadow:var(--shadow)}
+.cta-card h3{font-size:1.9rem}
+.cta-card p{color:#C4CAD2}
+.cta-card .row{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.contact-list{list-style:none;padding:0;margin:26px 0 0;border-top:1px solid rgba(255,255,255,.12)}
+.contact-list li{padding:13px 0;border-bottom:1px solid rgba(255,255,255,.12);display:flex;justify-content:space-between;gap:14px;font-size:.96rem}
+.contact-list span{color:#9AA3AE}
+/* footer */
+.ftr{background:#0F1218;color:#C4CAD2;padding:70px 0 0;font-size:.95rem}
+.ftr__grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1.4fr;gap:40px}
+.ftr h4{color:#fff;font-size:1rem;margin-bottom:16px}
+.ftr ul{list-style:none;padding:0;margin:0}.ftr li{padding:5px 0}
+.ftr a{text-decoration:none}.ftr a:hover{color:#fff}
+.ftr .flogo{background:#fff;display:inline-block;padding:10px 14px;border-radius:10px;margin-bottom:16px}
+.ftr .flogo img{height:36px}
+.map{border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,.12);height:190px;background:#1d222b}
+.map iframe{width:100%;height:100%;border:0;filter:grayscale(.2)}
+.dir{display:inline-block;margin-top:10px;color:#ff8a83!important;font-weight:600}
+.legal{margin-top:56px;border-top:1px solid rgba(255,255,255,.1);padding:22px 0;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:.86rem;color:#8B94A0}
+.disclosure{background:#1A1F27;color:#E7E9EC;padding:18px 0;font-size:.92rem;text-align:center;border-top:2px solid var(--red)}
+/* key page */
+.phero{background:var(--ink);color:#fff;padding:90px 0 80px;position:relative;overflow:hidden}
+.phero__grid{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.phero h1{font-size:clamp(2.1rem,4.4vw,3.4rem);font-weight:800}
+.phero p.lede{color:#C4CAD2;font-size:1.15rem}
+.phero img{border-radius:18px;height:400px;width:100%;object-fit:cover;box-shadow:0 30px 60px -20px rgba(0,0,0,.6)}
+.crumbs{font-size:.88rem;color:#9AA3AE;margin-bottom:22px}.crumbs a{color:#C4CAD2}
+.check-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}
+.flag{background:#fff;border:1px solid var(--line);border-left:4px solid var(--red);border-radius:12px;padding:22px 24px;margin-bottom:16px}
+.flag b{display:block;font-family:Archivo,sans-serif;font-size:1.1rem;margin-bottom:4px}
+.flag span{color:var(--soft);font-size:.97rem}
+.faq details{border-bottom:1px solid var(--line);padding:18px 0}
+.faq summary{font-weight:600;cursor:pointer;font-size:1.08rem;list-style:none;display:flex;justify-content:space-between;gap:20px}
+.faq summary::after{content:"+";color:var(--red);font-size:1.4rem;line-height:1}
+.faq details[open] summary::after{content:"\2013"}
+.faq p{color:var(--soft);margin:12px 0 0}
+@media(max-width:900px){
+ section{padding:70px 0}
+ .svc-grid,.aud-grid,.rev-grid,.cta-box,.phero__grid,.split{grid-template-columns:1fr}
+ .svc-row,.check-grid{grid-template-columns:1fr}
+ .ftr__grid{grid-template-columns:1fr 1fr}
+ .hero__in{padding:90px 0 50px}
+ .phero img{height:260px}
+}
+@media(max-width:560px){
+ body{font-size:16px}.wrap{padding:0 18px}
+ .ftr__grid{grid-template-columns:1fr}
+ .svc{min-height:290px}.cta-card{padding:30px}
+ .hero__ctas .btn{width:100%;justify-content:center}
+ .trust ul{justify-content:flex-start;gap:10px 22px}
+ .logo img{height:38px}
+}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"West Coast Estimating","url":"https://westcoastestimating.com.au/",
+"telephone":"+61403417627","email":"jason@westcoastestimating.com.au","founder":{"@type":"Person","name":"Jason Dodds"},
+"address":{"@type":"PostalAddress","streetAddress":"2B Hobart St","addressLocality":"Bayswater","addressRegion":"WA","postalCode":"6053","addressCountry":"AU"},
+"areaServed":["Perth","South West WA","Geraldton"],
+"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"07:00","closes":"18:00"},
+"aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","ratingCount":"27","bestRating":"5"},
+"hasOfferCatalog":{"@type":"OfferCatalog","name":"Estimating services","itemListElement":[
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"New home cost estimates"}},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Extension and renovation estimates"}},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Builder quote analysis"}},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Trade-by-trade quantity take-offs and BOQs"}},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Pre-tender cost estimates"}}]}}
+</script>
+</head>
+<body id="top">
+
+<header class="hdr">
+ <div class="wrap hdr__in">
+  <a class="logo" href="./#top" aria-label="West Coast Estimating home">
+   <img src="https://westcoastestimating.com.au/wp-content/uploads/2022/10/WESTCOASTESTIMATING-logo.png" alt="West Coast Estimating" width="483" height="124" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+   <span class="logo__txt"><b>WCE</b> West Coast Estimating</span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Main">
+   <ul class="nav__list">
+    <li class="nav__item">
+     <button class="nav__trigger" aria-expanded="false" aria-haspopup="true">Services</button>
+     <ul class="nav__drop">
+      <li><a href="./#services">New home estimates</a></li>
+      <li><a href="./#services">Extension and renovation estimates</a></li>
+      <li><a href="build-quote-check/">Builder quote check</a></li>
+      <li><a href="./#services" class="new">Take-offs and BOQs</a></li>
+      <li><a href="./#services" class="new">Pre-tender estimates</a></li>
+     </ul>
+    </li>
+    <li><a href="./#who">Who we help</a></li>
+    <li><a href="./#reviews">Reviews</a></li>
+    <li><a href="./#contact">Contact</a></li>
+   </ul>
+   <span class="btn btn--mob" role="button" tabindex="0">Request an estimate</span>
+  </nav>
+  <div class="hdr__cta">
+   <a class="hdr__phone" href="tel:0403417627"><span>Call</span> 0403 417 627</a>
+   <span class="btn" role="button" tabindex="0">Request an estimate</span>
+   <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+  </div>
+ </div>
+</header>
+<main>
+
+<section class="hero" style="padding:0" aria-labelledby="h1">
+ <img class="hero__bg" src="https://westcoastestimating.com.au/wp-content/uploads/2026/12/West-coast-Estimators.jpg" alt="Perth city skyline at dusk" loading="lazy" onerror="this.onerror=null;this.style.background='linear-gradient(135deg,#2A2F37,#15181D)';this.removeAttribute('src')" loading="eager">
+ <div class="wrap hero__in">
+  <p class="eyebrow">Perth building cost estimator</p>
+  <h1 id="h1">Know what your build will cost <em>before you sign</em></h1>
+  <p class="hero__lede">Independent building cost estimates, quantity take-offs and builder quote checks for new homes, extensions and renovations across Perth and WA. Priced trade by trade, with current local rates.</p>
+  <div class="hero__ctas">
+   <span class="btn" role="button" tabindex="0">Request an estimate</span>
+   <span class="btn btn--ghost" role="button" tabindex="0">Get my builder's quote checked</span>
+  </div>
+  <a class="rating" href="#reviews"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span> Rated 5.0 on Google</a>
+ </div>
+ <div class="trust"><ul>
+  <li>Builders, architects, designers and owner builders</li>
+  <li>Perth, the South West and Geraldton</li>
+  <li>Local trade and supplier pricing</li>
+  <li>Fast turnaround</li>
+ </ul></div>
+</section>
+
+<section id="services" aria-labelledby="svc-h">
+ <div class="wrap">
+  <div class="sec-head">
+   <p class="eyebrow">Services</p>
+   <h2 id="svc-h">Residential cost estimating, done properly</h2>
+   <p>Every estimate accounts for the direct and indirect costs of building, so your budget holds up when the quotes come in.</p>
+  </div>
+  <div class="svc-grid">
+   <a class="svc" href="#contact"><img src="https://westcoastestimating.com.au/wp-content/uploads/2026/12/Home-Build-estimating.jpg" alt="Modern single-storey home exterior" loading="lazy" onerror="this.onerror=null;this.style.background='linear-gradient(135deg,#2A2F37,#15181D)';this.removeAttribute('src')">
+    <div class="svc__body"><h3>New home estimates</h3><p>Comprehensive cost estimates for new homes across Perth and Western Australia, including the costs people forget.</p><span class="more">Request a new home estimate</span></div></a>
+   <a class="svc" href="build-quote-check/"><img src="https://westcoastestimating.com.au/wp-content/uploads/2026/12/house-builder-estimation.jpg" alt="Two-storey home exterior" loading="lazy" onerror="this.onerror=null;this.style.background='linear-gradient(135deg,#2A2F37,#15181D)';this.removeAttribute('src')">
+    <div class="svc__body"><h3>Builder quote check</h3><p>Got a builder's quote? We analyse it line by line so you know what is included, what is missing and whether it is fair.</p><span class="more">See how the quote check works</span></div></a>
+  </div>
+  <div class="svc-row">
+   <div class="mini"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></div><h3>Extensions and renovations</h3><p>Accurately researched estimates for alterations and additions, so your extension stays on budget.</p></div>
+   <div class="mini"><span class="tag">New page</span><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 17 17 3l4 4L7 21z"/><path d="m7 13 2 2M10 10l2 2M13 7l2 2"/></svg></div><h3>Take-offs and BOQs</h3><p>Trade-by-trade quantity take-offs and bills of quantities that help builders quote with confidence.</p></div>
+   <div class="mini"><span class="tag">New page</span><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M8 11l2 2 4-4"/></svg></div><h3>Pre-tender estimates</h3><p>Know what a project will cost before it goes to tender, so designers and their clients can make the call early.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="aud" id="who" aria-labelledby="who-h">
+ <div class="wrap">
+  <div class="sec-head">
+   <p class="eyebrow">Who we help</p>
+   <h2 id="who-h">Two kinds of clients. One standard of accuracy.</h2>
+   <p>Prepared with a practical, real-world understanding of construction, not just software outputs.</p>
+  </div>
+  <div class="aud-grid">
+   <article class="aud-card"><img src="https://westcoastestimating.com.au/wp-content/uploads/2026/12/Home-Build-estimation-contractor.jpg" alt="Contemporary rendered two-storey home" loading="lazy" onerror="this.onerror=null;this.style.background='linear-gradient(135deg,#2A2F37,#15181D)';this.removeAttribute('src')">
+    <div class="aud-card__b">
+     <h3>Builders, architects and designers</h3>
+     <ul><li>Trade-by-trade take-offs and BOQs</li><li>Pre-tender cost estimates for your clients</li><li>Value engineering options when budgets are tight</li><li>Consistent, dependable turnaround</li></ul>
+     <blockquote>"We've used Jason for over a decade now, and consider him to be an essential member of our design team on our residential projects."<cite>Philip Stejskal, Google review</cite></blockquote>
+    </div></article>
+   <article class="aud-card"><img src="https://westcoastestimating.com.au/wp-content/uploads/2026/12/Home-Build-estimator.jpg" alt="Brick family home with double garage" loading="lazy" onerror="this.onerror=null;this.style.background='linear-gradient(135deg,#2A2F37,#15181D)';this.removeAttribute('src')">
+    <div class="aud-card__b">
+     <h3>Owner builders and homeowners</h3>
+     <ul><li>Compare owner building against using a builder</li><li>A detailed cost guide for every stage of the build</li><li>An independent check on your builder's quote</li><li>Follow-up questions answered along the way</li></ul>
+     <blockquote>"Now, every time we get a quote, we have some comparison, and we can try to save money by bettering his estimates which have been very accurate so far."<cite>Gill Youngleson, Google review</cite></blockquote>
+    </div></article>
+  </div>
+ </div>
+</section>
+
+<section id="reviews" aria-labelledby="rev-h" style="background:var(--bg)">
+ <div class="wrap">
+  <div class="rev-top">
+   <div class="sec-head" style="margin:0">
+    <p class="eyebrow">Reviews</p>
+    <h2 id="rev-h">Trusted by Perth builders, architects and owner builders</h2>
+   </div>
+   <a class="gbadge" href="https://www.google.com/maps/search/?api=1&amp;query=West+Coast+Estimating&amp;query_place_id=ChIJy-Pt-fO5MioRFza8Xg_71us"><span class="gbadge__score">5.0</span><span><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><small>Rated on Google &middot; Read reviews</small></span></a>
+  </div>
+  <div class="rev-grid">
+   <article class="rev"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"...Jason does a thorough and efficient job which I have used over the past 3 years. I am very happy with the service."</p><footer><span class="av">TK</span><span><b>Tim Keogh</b><span>Perth Precision Construction, Google</span></span></footer></article>
+   <article class="rev"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"I know that no estimate will be exactly match the actual cost or even the builder's price for a range of factors, but I needed an independent eye. And that was Jason."</p><footer><span class="av">GL</span><span><b>Greg Lewis</b><span>Google</span></span></footer></article>
+   <article class="rev"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"We are Owner Builders and reached out to Jason for help with our new build. From the get go, Jason was helpful, communicative, professional and happy to clarify and answer any questions we had."</p><footer><span class="av">RM</span><span><b>Rachel McMurray</b><span>Google</span></span></footer></article>
+   <article class="rev"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"Jason's service is always efficient, accurate and thorough. He has been doing estimates of our projects for many years and is always willing to do that little bit extra which our work often demands."</p><footer><span class="av">SA</span><span><b>Steelehouse Architecture</b><span>Google</span></span></footer></article>
+  </div>
+ </div>
+</section>
+
+<section class="cta" id="contact" aria-labelledby="cta-h">
+ <div class="wrap cta-box">
+  <div>
+   <p class="eyebrow">How it works</p>
+   <h2 id="cta-h" style="font-size:clamp(1.9rem,3.4vw,2.7rem)">No hidden surprises in your build</h2>
+   <ol class="steps">
+    <li><span><b>Send your plans</b><span>Plans, specifications or the builder's quote you want checked.</span></span></li>
+    <li><span><b>Priced trade by trade</b><span>Using current pricing and labour rates from trades and suppliers in your area.</span></span></li>
+    <li><span><b>Get a clear, detailed estimate</b><span>An easy-to-read guide you can compare every quote against.</span></span></li>
+   </ol>
+  </div>
+  <div class="cta-card">
+   <h3>Request an estimate</h3>
+   <p>Talk to Jason Dodds about your project. New homes, extensions, renovations, take-offs or a quote check.</p>
+   <div class="row"><span class="btn" role="button" tabindex="0">Request an estimate</span><span class="btn btn--ghost" role="button" tabindex="0">Call 0403 417 627</span></div>
+   <ul class="contact-list">
+    <li><span>Email</span>jason@westcoastestimating.com.au</li>
+    <li><span>Office</span>2B Hobart St, Bayswater WA</li>
+    <li><span>Hours</span>Mon to Fri, 7am to 6pm</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<footer class="ftr" id="contact-footer">
+ <div class="wrap">
+  <div class="ftr__grid">
+   <div>
+    <span class="flogo"><img src="https://westcoastestimating.com.au/wp-content/uploads/2022/10/WESTCOASTESTIMATING-logo.png" alt="West Coast Estimating" loading="lazy" onerror="this.onerror=null;this.style.background='linear-gradient(135deg,#2A2F37,#15181D)';this.removeAttribute('src')"></span>
+    <p>Residential building cost estimates, quantity take-offs and builder quote checks for Perth, the South West and Geraldton.</p>
+   </div>
+   <div>
+    <h4>Services</h4>
+    <ul><li><a href="./#services">New home estimates</a></li><li><a href="./#services">Extensions and renovations</a></li><li><a href="build-quote-check/">Builder quote check</a></li><li><a href="./#services">Take-offs and BOQs</a></li><li><a href="./#services">Pre-tender estimates</a></li></ul>
+   </div>
+   <div>
+    <h4>Contact</h4>
+    <ul><li>Jason Dodds</li><li><a href="tel:0403417627">0403 417 627</a></li><li><a href="mailto:jason@westcoastestimating.com.au">jason@westcoastestimating.com.au</a></li><li>Mon to Fri, 7am to 6pm</li></ul>
+   </div>
+   <div>
+    <h4>Find us</h4>
+    <div class="map"><iframe title="Map: 2B Hobart St, Bayswater WA" loading="lazy" src="https://www.google.com/maps?q=West+Coast+Estimating,+2B+Hobart+St,+Bayswater+WA+6053&amp;output=embed"></iframe></div>
+    <a class="dir" href="https://www.google.com/maps/dir/?api=1&amp;destination=2B+Hobart+St+Bayswater+WA+6053">2B Hobart St, Bayswater WA 6053 &middot; Get directions</a>
+   </div>
+  </div>
+  <div class="legal"><span>&copy; West Coast Estimating</span><span>Privacy &middot; Sitemap</span></div>
+ </div>
+ <div class="disclosure"><div class="wrap">Homepage concept prepared by Wolf IQ for West Coast Estimating. Illustrative preview only. Not affiliated with or endorsed by West Coast Estimating.</div></div>
+</footer>
+<script>
+(function(){
+ var b=document.getElementById('burger'),n=document.getElementById('nav');
+ b.addEventListener('click',function(){var o=n.getAttribute('data-open')==='true';n.setAttribute('data-open',String(!o));b.setAttribute('aria-expanded',String(!o));});
+ n.addEventListener('click',function(e){var a=e.target.closest('a');if(a&&a.getAttribute('href')){n.setAttribute('data-open','false');b.setAttribute('aria-expanded','false');}});
+ var items=n.querySelectorAll('.nav__item');
+ function closeAll(){items.forEach(function(o){o.setAttribute('data-open','false');o.querySelector('.nav__trigger').setAttribute('aria-expanded','false');});}
+ items.forEach(function(it){var t=it.querySelector('.nav__trigger');t.addEventListener('click',function(){var o=it.getAttribute('data-open')==='true';closeAll();it.setAttribute('data-open',String(!o));t.setAttribute('aria-expanded',String(!o));});});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll();});
+ document.addEventListener('click',function(e){if(!n.contains(e.target))closeAll();});
+})();
+</script>
+</body>
+</html>

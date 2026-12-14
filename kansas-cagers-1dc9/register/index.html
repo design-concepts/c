@@ -79,7 +79,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
 .hero h1 em{font-style:normal;color:#ff4a63}
 .hero .lede{color:rgba(255,255,255,.86)}
 .hero .eyebrow{color:#ff8a9b}
-.hero__court{position:absolute;inset:0;pointer-events:none;opacity:.16}
+
 .hero__grid{position:relative;display:grid;grid-template-columns:1.25fr .9fr;gap:48px;align-items:center}
 .hero__cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
 .tryout{background:#fff;color:var(--ink);border-radius:18px;padding:30px;box-shadow:0 30px 60px rgba(5,10,35,.4);position:relative}
@@ -152,7 +152,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
 @keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(226,24,56,.55)}50%{box-shadow:0 0 0 10px rgba(226,24,56,0)}}
 @keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
 @keyframes spin{to{transform:rotate(360deg)}}
-.hero__court g *{stroke-dasharray:2400;animation:draw 2.4s ease-out both}
+
 .hero .eyebrow,.hero h1,.hero .lede,.hero__cta{animation:fadeUp .8s cubic-bezier(.2,.7,.2,1) both}
 .hero h1{animation-delay:.12s}.hero .lede{animation-delay:.26s}.hero__cta{animation-delay:.4s}
 .tryout{animation:slideIn .9s .35s cubic-bezier(.2,.7,.2,1) both}
@@ -168,6 +168,39 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
 .js .reveal.in{opacity:1;transform:none}
 .js .reveal.d1{transition-delay:.1s}.js .reveal.d2{transition-delay:.2s}.js .reveal.d3{transition-delay:.3s}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .reveal{opacity:1;transform:none}}
+
+/* Court lines + play diagram */
+.hero__court{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero__court .lines{fill:none;stroke:rgba(255,255,255,.2);stroke-width:2.2}
+.hero__court .dl{stroke-dasharray:1;stroke-dashoffset:1;animation:dl 1.6s var(--d) cubic-bezier(.6,0,.2,1) forwards}
+@keyframes dl{to{stroke-dashoffset:0}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes march{to{stroke-dashoffset:-19}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes floaty{from{transform:translateY(0) rotate(0)}to{transform:translateY(-24px) rotate(3deg)}}
+.hero__court .key{fill:rgba(226,24,56,.16);stroke:none;opacity:0;animation:fadeIn 1.2s 1.1s forwards}
+.hero__court .dash{stroke-dasharray:8 8;opacity:0;animation:fadeIn 1s 1.3s forwards}
+.hero__court .board{stroke:rgba(255,255,255,.5);stroke-width:5;opacity:0;animation:fadeIn 1s 1.2s forwards}
+.hero__court .rim{fill:none;stroke:#ff8a3d;stroke-width:3;opacity:0;animation:fadeIn 1s 1.4s forwards}
+.hero__court .o circle{fill:none;stroke:rgba(255,255,255,.5);stroke-width:2.5}
+.hero__court .x path{fill:none;stroke:rgba(255,138,155,.75);stroke-width:3;stroke-linecap:round}
+.hero__court .o,.hero__court .x{opacity:0;animation:fadeIn .6s var(--d) forwards}
+.hero__court .pass{fill:none;stroke:rgba(255,255,255,.45);stroke-width:2.5;stroke-dasharray:10 9;opacity:0;animation:fadeIn .8s 2.3s forwards,march 1.1s linear infinite}
+.hero__court .arrow{fill:none;stroke:rgba(255,255,255,.6);stroke-width:2.5;stroke-linejoin:round;opacity:0;animation:fadeIn .6s 2.5s forwards}
+.hero__court .ball{fill:#f26b1d}
+@media(max-width:760px){.hero__court .play{display:none}}
+/* Section backgrounds */
+.section{position:relative;overflow:hidden}
+.section>.wrap{position:relative;z-index:1}
+.section--alt::before{content:"";position:absolute;width:440px;height:440px;top:-130px;right:-130px;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23223f95%22%20stroke-width%3D%222.2%22%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2247%22/%3E%3Cpath%20d%3D%22M3%2050h94M50%203v94M16%2017c18%2016%2018%2050%200%2066M84%2017c-18%2016-18%2050%200%2066%22/%3E%3C/svg%3E") center/contain no-repeat;opacity:.07;animation:spin 80s linear infinite;pointer-events:none}
+.section:not(.section--alt)::before{content:"";position:absolute;width:560px;height:560px;left:-230px;bottom:-150px;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%22-10%20-10%20520%20520%22%20fill%3D%22none%22%20stroke%3D%22%23223f95%22%20stroke-width%3D%223%22%3E%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22470%22%20height%3D%22500%22/%3E%3Crect%20x%3D%220%22%20y%3D%22190%22%20width%3D%22190%22%20height%3D%22120%22/%3E%3Cpath%20d%3D%22M190%20190%20A60%2060%200%200%201%20190%20310%22/%3E%3Cpath%20d%3D%22M0%2059.6%20A197.5%20197.5%200%201%201%200%20440.4%22/%3E%3Cpath%20d%3D%22M52.5%20210%20A40%2040%200%200%201%2052.5%20290%22/%3E%3Cline%20x1%3D%2240%22%20y1%3D%22220%22%20x2%3D%2240%22%20y2%3D%22280%22%20stroke-width%3D%225%22/%3E%3Ccircle%20cx%3D%2252.5%22%20cy%3D%22250%22%20r%3D%227.5%22/%3E%3Cpath%20d%3D%22M470%20190%20A60%2060%200%200%200%20470%20310%22/%3E%3C/svg%3E") center/contain no-repeat;opacity:.06;animation:floaty 9s ease-in-out infinite alternate;pointer-events:none}
+.cta{position:relative;overflow:hidden}
+.cta>*{position:relative;z-index:1}
+.cta::before{content:"";position:absolute;width:360px;height:360px;right:-90px;top:-110px;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222.2%22%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2247%22/%3E%3Cpath%20d%3D%22M3%2050h94M50%203v94M16%2017c18%2016%2018%2050%200%2066M84%2017c-18%2016-18%2050%200%2066%22/%3E%3C/svg%3E") center/contain no-repeat;opacity:.14;animation:spin 50s linear infinite;pointer-events:none}
+.ftr{position:relative;overflow:hidden}
+.ftr::before{content:"";position:absolute;width:620px;height:620px;right:-200px;top:-180px;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%22-10%20-10%20520%20520%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%223%22%3E%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22470%22%20height%3D%22500%22/%3E%3Crect%20x%3D%220%22%20y%3D%22190%22%20width%3D%22190%22%20height%3D%22120%22/%3E%3Cpath%20d%3D%22M190%20190%20A60%2060%200%200%201%20190%20310%22/%3E%3Cpath%20d%3D%22M0%2059.6%20A197.5%20197.5%200%201%201%200%20440.4%22/%3E%3Cpath%20d%3D%22M52.5%20210%20A40%2040%200%200%201%2052.5%20290%22/%3E%3Cline%20x1%3D%2240%22%20y1%3D%22220%22%20x2%3D%2240%22%20y2%3D%22280%22%20stroke-width%3D%225%22/%3E%3Ccircle%20cx%3D%2252.5%22%20cy%3D%22250%22%20r%3D%227.5%22/%3E%3Cpath%20d%3D%22M470%20190%20A60%2060%200%200%200%20470%20310%22/%3E%3C/svg%3E") center/contain no-repeat;opacity:.05;transform:scaleX(-1);pointer-events:none}
+.ftr>.wrap{position:relative}
+@media(prefers-reduced-motion:reduce){.hero__court .dl{stroke-dashoffset:0}.hero__court .key,.hero__court .dash,.hero__court .board,.hero__court .rim,.hero__court .o,.hero__court .x,.hero__court .pass,.hero__court .arrow{opacity:1}}
 
 /* Court band */
 .court{position:relative;overflow:hidden;background:var(--navy);min-height:clamp(420px,44vw,600px);display:flex;align-items:center}
@@ -272,7 +305,28 @@ main .cta a:not(.btn),main .hero a:not(.btn),main .phero a{color:#fff}
   </nav>
 </div></header>
 <main id="main">
-<section class="phero"><svg class="hero__court" viewBox="0 0 1440 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="3"><rect x="40" y="30" width="1360" height="340"/><line x1="720" y1="30" x2="720" y2="370"/><circle cx="720" cy="200" r="80"/><rect x="40" y="120" width="200" height="160"/><rect x="1200" y="120" width="200" height="160"/></g></svg><div class="wrap" style="position:relative">
+<section class="phero"><svg class="hero__court" viewBox="-30 -30 1000 560" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<g class="lines">
+  <rect x="0" y="0" width="940" height="500" pathLength="1" class="dl" style="--d:0s"/>
+  <line x1="470" y1="0" x2="470" y2="500" pathLength="1" class="dl" style="--d:.3s"/>
+  <circle cx="470" cy="250" r="60" pathLength="1" class="dl" style="--d:.5s"/>
+  <circle cx="470" cy="250" r="20" pathLength="1" class="dl" style="--d:.7s"/>
+  <rect x="0" y="190" width="190" height="120" class="key"/><rect x="0" y="190" width="190" height="120" pathLength="1" class="dl" style="--d:0.20s"/><path d="M190 190 A60 60 0 0 1 190 310" pathLength="1" class="dl" style="--d:0.50s"/><path d="M190 190 A60 60 0 0 0 190 310" class="dash"/><line x1="70" y1="190" x2="70" y2="180" pathLength="1" class="dl" style="--d:0.70s"/><line x1="70" y1="310" x2="70" y2="320" pathLength="1" class="dl" style="--d:0.70s"/><line x1="80" y1="190" x2="80" y2="180" pathLength="1" class="dl" style="--d:0.70s"/><line x1="80" y1="310" x2="80" y2="320" pathLength="1" class="dl" style="--d:0.70s"/><line x1="110" y1="190" x2="110" y2="180" pathLength="1" class="dl" style="--d:0.70s"/><line x1="110" y1="310" x2="110" y2="320" pathLength="1" class="dl" style="--d:0.70s"/><line x1="140" y1="190" x2="140" y2="180" pathLength="1" class="dl" style="--d:0.70s"/><line x1="140" y1="310" x2="140" y2="320" pathLength="1" class="dl" style="--d:0.70s"/><path d="M0 59.6 A197.5 197.5 0 1 1 0 440.4" pathLength="1" class="dl" style="--d:0.10s"/><path d="M52.5 210 A40 40 0 0 1 52.5 290" pathLength="1" class="dl" style="--d:0.60s"/><line x1="40" y1="220" x2="40" y2="280" class="board"/><circle cx="52.5" cy="250" r="7.5" class="rim"/>
+  <g transform="translate(940 0) scale(-1 1)"><rect x="0" y="190" width="190" height="120" class="key"/><rect x="0" y="190" width="190" height="120" pathLength="1" class="dl" style="--d:0.35s"/><path d="M190 190 A60 60 0 0 1 190 310" pathLength="1" class="dl" style="--d:0.65s"/><path d="M190 190 A60 60 0 0 0 190 310" class="dash"/><line x1="70" y1="190" x2="70" y2="180" pathLength="1" class="dl" style="--d:0.85s"/><line x1="70" y1="310" x2="70" y2="320" pathLength="1" class="dl" style="--d:0.85s"/><line x1="80" y1="190" x2="80" y2="180" pathLength="1" class="dl" style="--d:0.85s"/><line x1="80" y1="310" x2="80" y2="320" pathLength="1" class="dl" style="--d:0.85s"/><line x1="110" y1="190" x2="110" y2="180" pathLength="1" class="dl" style="--d:0.85s"/><line x1="110" y1="310" x2="110" y2="320" pathLength="1" class="dl" style="--d:0.85s"/><line x1="140" y1="190" x2="140" y2="180" pathLength="1" class="dl" style="--d:0.85s"/><line x1="140" y1="310" x2="140" y2="320" pathLength="1" class="dl" style="--d:0.85s"/><path d="M0 59.6 A197.5 197.5 0 1 1 0 440.4" pathLength="1" class="dl" style="--d:0.25s"/><path d="M52.5 210 A40 40 0 0 1 52.5 290" pathLength="1" class="dl" style="--d:0.75s"/><line x1="40" y1="220" x2="40" y2="280" class="board"/><circle cx="52.5" cy="250" r="7.5" class="rim"/></g>
+</g>
+<defs><marker id="ah-p" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="1.6"/></marker></defs>
+<g class="play">
+  <g class="o" style="--d:1.6s"><circle cx="520" cy="150" r="13"/></g>
+  <g class="o" style="--d:1.8s"><circle cx="722" cy="265" r="13"/></g>
+  <g class="x" style="--d:2s"><path d="M590 360 l18 18 M608 360 l-18 18"/></g>
+  <g class="x" style="--d:2.2s"><path d="M820 150 l18 18 M838 150 l-18 18"/></g>
+  <path id="pass-p" d="M520 150 C 610 105, 715 155, 722 248" class="pass" marker-end="url(#ah-p)"/>
+  <circle r="9" class="ball" opacity="0">
+    <animateMotion dur="2.6s" begin="2.6s;pmp.end+2.4s" id="pmp" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".45 0 .25 1"><mpath href="#pass-p"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.85;1" dur="2.6s" begin="2.6s;pmp.end+2.4s" fill="freeze"/>
+  </circle>
+</g>
+</svg><div class="wrap" style="position:relative">
 <p class="crumb"><a href="../">Home</a> / Register</p>
 <p class="eyebrow">Registration</p><h1>Register for tryouts</h1><p class="lede">One form per player. It takes a couple of minutes and works on any phone.</p></div></section>
 <section class="section"><div class="wrap two">
@@ -340,6 +394,7 @@ main .cta a:not(.btn),main .hero a:not(.btn),main .phero a{color:#fff}
   n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.setAttribute('data-open','false');b.setAttribute('aria-expanded','false');}});
   if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.15,rootMargin:'0px 0px -40px 0px'});document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});}else{document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in');});}
 })();
+if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){document.querySelectorAll('svg').forEach(function(s){s.pauseAnimations&&s.pauseAnimations();});}
 </script>
 </body>
 </html>

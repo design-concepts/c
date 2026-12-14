@@ -169,6 +169,22 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
 .js .reveal.d1{transition-delay:.1s}.js .reveal.d2{transition-delay:.2s}.js .reveal.d3{transition-delay:.3s}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .reveal{opacity:1;transform:none}}
 
+/* Court band */
+.court{position:relative;overflow:hidden;background:var(--navy);min-height:clamp(420px,44vw,600px);display:flex;align-items:center}
+.court img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 55%;transform:scale(1.12);transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
+.court.in img{transform:scale(1)}
+.court::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,26,69,.95) 0%,rgba(14,26,69,.8) 32%,rgba(14,26,69,.15) 62%,rgba(14,26,69,0) 100%)}
+.court__txt{position:relative;z-index:1;width:100%;color:#fff}
+.court__txt>div{max-width:430px}
+.court__txt h2{color:#fff}
+.court__txt p{color:rgba(255,255,255,.88)}
+.js .court.reveal{opacity:1;transform:none}
+@media(max-width:760px){
+  .court{display:block;min-height:0}
+  .court img{position:relative;height:auto;aspect-ratio:16/10;object-position:center 60%}
+  .court::after{display:none}
+  .court__txt{padding:32px 24px 44px}
+}
 /* Inner pages */
 a.btn{text-decoration:none;cursor:pointer}
 .nav a[aria-current="page"]{color:var(--red)}
@@ -295,7 +311,7 @@ main .cta a:not(.btn),main .hero a:not(.btn),main .phero a{color:#fff}
       <p>Youth basketball for boys and girls across Kansas, Missouri and beyond.</p>
     </div>
     <div><h3>Club</h3><ul><li><a href="../tryouts/">Tryouts</a></li><li><a href="../programs/">Programs</a></li><li><a href="../about/">About</a></li><li><a href="../register/">Register</a></li></ul></div>
-    <div><h3>Contact</h3><ul><li><a href="../contact/">Kscagersbasketball@gmail.com</a></li><li>Tonganoxie &amp; Platte Purchase Middle Schools</li></ul></div>
+    <div><h3>Contact</h3><ul><li><a href="../contact/">Kscagersbasketball@gmail.com</a></li><li><a href="tel:8169358922">(816) 935-8922</a></li><li>Tonganoxie &amp; Platte Purchase Middle Schools</li></ul></div>
     <div><h3>Follow</h3>
       <div class="social"><a href="../contact/" aria-label="X (Twitter) @kscagershoops"><svg width="18" height="18" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.3L5.3 21H2.2l7.2-8.3L2 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5z"/></svg></a></div>
       <p style="margin-top:10px;font-size:.9rem">@kscagershoops</p>
